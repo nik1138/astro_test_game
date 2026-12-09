@@ -3,120 +3,240 @@
     "slug": "components",
     "label": "Components",
     "group": "Fundamentals",
-    "docUrl": "https://docs.astro.build/en/basics/astro-components/"
+    "docUrl": "https://docs.astro.build/en/basics/astro-components/",
+    "labels": {
+      "en": "Components",
+      "fr": "Composants",
+      "ru": "Компоненты",
+      "zh": "组件"
+    }
   },
   {
     "slug": "project-structure",
     "label": "Project Structure",
     "group": "Fundamentals",
-    "docUrl": "https://docs.astro.build/en/basics/project-structure/"
+    "docUrl": "https://docs.astro.build/en/basics/project-structure/",
+    "labels": {
+      "en": "Project Structure",
+      "fr": "Structure du projet",
+      "ru": "Структура проекта",
+      "zh": "项目结构"
+    }
   },
   {
     "slug": "routing",
     "label": "Routing",
     "group": "Fundamentals",
-    "docUrl": "https://docs.astro.build/en/basics/astro-pages/"
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "labels": {
+      "en": "Routing",
+      "fr": "Routage",
+      "ru": "Маршрутизация",
+      "zh": "路由"
+    }
   },
   {
     "slug": "layouts",
     "label": "Layouts",
     "group": "Fundamentals",
-    "docUrl": "https://docs.astro.build/en/basics/layouts/"
+    "docUrl": "https://docs.astro.build/en/basics/layouts/",
+    "labels": {
+      "en": "Layouts",
+      "fr": "Mises en page",
+      "ru": "Макеты",
+      "zh": "布局"
+    }
   },
   {
     "slug": "astro-apis",
     "label": "Astro APIs",
     "group": "Fundamentals",
-    "docUrl": "https://docs.astro.build/en/reference/api-reference/"
+    "docUrl": "https://docs.astro.build/en/reference/api-reference/",
+    "labels": {
+      "en": "Astro APIs",
+      "fr": "APIs Astro",
+      "ru": "API Astro",
+      "zh": "Astro API"
+    }
   },
   {
     "slug": "islands-and-hydration",
     "label": "Islands and Hydration",
     "group": "Interactivity",
-    "docUrl": "https://docs.astro.build/en/concepts/islands/"
+    "docUrl": "https://docs.astro.build/en/concepts/islands/",
+    "labels": {
+      "en": "Islands and Hydration",
+      "fr": "Îles et hydratation",
+      "ru": "Острова и гидратация",
+      "zh": "孤岛与水合"
+    }
   },
   {
     "slug": "client-directives",
     "label": "Client Directives",
     "group": "Interactivity",
-    "docUrl": "https://docs.astro.build/en/reference/directives-reference/"
+    "docUrl": "https://docs.astro.build/en/reference/directives-reference/",
+    "labels": {
+      "en": "Client Directives",
+      "fr": "Directives client",
+      "ru": "Клиентские директивы",
+      "zh": "客户端指令"
+    }
   },
   {
     "slug": "content-collections",
     "label": "Content Collections",
     "group": "Content",
-    "docUrl": "https://docs.astro.build/en/guides/content-collections/"
+    "docUrl": "https://docs.astro.build/en/guides/content-collections/",
+    "labels": {
+      "en": "Content Collections",
+      "fr": "Collections de contenu",
+      "ru": "Коллекции контента",
+      "zh": "内容集合"
+    }
   },
   {
     "slug": "markdown-and-mdx",
     "label": "Markdown and MDX",
     "group": "Content",
-    "docUrl": "https://docs.astro.build/en/guides/markdown-content/"
+    "docUrl": "https://docs.astro.build/en/guides/markdown-content/",
+    "labels": {
+      "en": "Markdown and MDX",
+      "fr": "Markdown et MDX",
+      "ru": "Markdown и MDX",
+      "zh": "Markdown 与 MDX"
+    }
   },
   {
     "slug": "data-fetching",
     "label": "Data Fetching",
     "group": "Content",
-    "docUrl": "https://docs.astro.build/en/guides/data-fetching/"
+    "docUrl": "https://docs.astro.build/en/guides/data-fetching/",
+    "labels": {
+      "en": "Data Fetching",
+      "fr": "Récupération de données",
+      "ru": "Получение данных",
+      "zh": "数据获取"
+    }
   },
   {
     "slug": "styling",
     "label": "Styling",
     "group": "UI",
-    "docUrl": "https://docs.astro.build/en/guides/styling/"
+    "docUrl": "https://docs.astro.build/en/guides/styling/",
+    "labels": {
+      "en": "Styling",
+      "fr": "Mise en style",
+      "ru": "Стилизация",
+      "zh": "样式"
+    }
   },
   {
     "slug": "images-and-assets",
     "label": "Images and Assets",
     "group": "UI",
-    "docUrl": "https://docs.astro.build/en/guides/images/"
+    "docUrl": "https://docs.astro.build/en/guides/images/",
+    "labels": {
+      "en": "Images and Assets",
+      "fr": "Images et ressources",
+      "ru": "Изображения и ассеты",
+      "zh": "图片与资源"
+    }
   },
   {
     "slug": "view-transitions",
     "label": "View Transitions",
     "group": "Navigation",
-    "docUrl": "https://docs.astro.build/en/guides/view-transitions/"
+    "docUrl": "https://docs.astro.build/en/guides/view-transitions/",
+    "labels": {
+      "en": "View Transitions",
+      "fr": "Transitions de vue",
+      "ru": "Переходы представлений",
+      "zh": "视图过渡"
+    }
   },
   {
     "slug": "i18n",
     "label": "Internationalization",
     "group": "Navigation",
-    "docUrl": "https://docs.astro.build/en/guides/internationalization/"
+    "docUrl": "https://docs.astro.build/en/guides/internationalization/",
+    "labels": {
+      "en": "Internationalization",
+      "fr": "Internationalisation",
+      "ru": "Интернационализация",
+      "zh": "国际化"
+    }
   },
   {
     "slug": "server-actions",
     "label": "Server Actions",
     "group": "Server",
-    "docUrl": "https://docs.astro.build/en/guides/actions/"
+    "docUrl": "https://docs.astro.build/en/guides/actions/",
+    "labels": {
+      "en": "Server Actions",
+      "fr": "Actions serveur",
+      "ru": "Серверные действия",
+      "zh": "服务器操作"
+    }
   },
   {
     "slug": "endpoints",
     "label": "Endpoints",
     "group": "Server",
-    "docUrl": "https://docs.astro.build/en/basics/astro-pages/"
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "labels": {
+      "en": "Endpoints",
+      "fr": "Endpoints",
+      "ru": "Эндпоинты",
+      "zh": "端点"
+    }
   },
   {
     "slug": "ssr-and-adapters",
     "label": "SSR and Adapters",
     "group": "Server",
-    "docUrl": "https://docs.astro.build/en/guides/server-rendering/"
+    "docUrl": "https://docs.astro.build/en/guides/server-rendering/",
+    "labels": {
+      "en": "SSR and Adapters",
+      "fr": "SSR et adaptateurs",
+      "ru": "SSR и адаптеры",
+      "zh": "SSR 与适配器"
+    }
   },
   {
     "slug": "configuration",
     "label": "Configuration",
     "group": "Tooling",
-    "docUrl": "https://docs.astro.build/en/reference/configuration-reference/"
+    "docUrl": "https://docs.astro.build/en/reference/configuration-reference/",
+    "labels": {
+      "en": "Configuration",
+      "fr": "Configuration",
+      "ru": "Конфигурация",
+      "zh": "配置"
+    }
   },
   {
     "slug": "typescript",
     "label": "TypeScript",
     "group": "Tooling",
-    "docUrl": "https://docs.astro.build/en/basics/astro-with-typescript/"
+    "docUrl": "https://docs.astro.build/en/basics/astro-with-typescript/",
+    "labels": {
+      "en": "TypeScript",
+      "fr": "TypeScript",
+      "ru": "TypeScript",
+      "zh": "TypeScript"
+    }
   },
   {
     "slug": "deployment",
     "label": "Deployment",
     "group": "Tooling",
-    "docUrl": "https://docs.astro.build/en/basics/deploy-your-site/"
+    "docUrl": "https://docs.astro.build/en/basics/deploy-your-site/",
+    "labels": {
+      "en": "Deployment",
+      "fr": "Déploiement",
+      "ru": "Деплой",
+      "zh": "部署"
+    }
   }
 ]
