@@ -1,17 +1,122 @@
 [
   {
-    "slug": "fundamentals",
-    "label": "Fundamentals",
-    "group": "Core"
+    "slug": "components",
+    "label": "Components",
+    "group": "Fundamentals",
+    "docUrl": "https://docs.astro.build/en/basics/astro-components/"
   },
   {
-    "slug": "async",
-    "label": "Async Patterns",
-    "group": "Core"
+    "slug": "project-structure",
+    "label": "Project Structure",
+    "group": "Fundamentals",
+    "docUrl": "https://docs.astro.build/en/basics/project-structure/"
   },
   {
-    "slug": "tooling",
-    "label": "Tooling",
-    "group": "Ecosystem"
+    "slug": "routing",
+    "label": "Routing",
+    "group": "Fundamentals",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/"
+  },
+  {
+    "slug": "layouts",
+    "label": "Layouts",
+    "group": "Fundamentals",
+    "docUrl": "https://docs.astro.build/en/basics/layouts/"
+  },
+  {
+    "slug": "astro-apis",
+    "label": "Astro APIs",
+    "group": "Fundamentals",
+    "docUrl": "https://docs.astro.build/en/reference/api-reference/"
+  },
+  {
+    "slug": "islands-and-hydration",
+    "label": "Islands and Hydration",
+    "group": "Interactivity",
+    "docUrl": "https://docs.astro.build/en/concepts/islands/"
+  },
+  {
+    "slug": "client-directives",
+    "label": "Client Directives",
+    "group": "Interactivity",
+    "docUrl": "https://docs.astro.build/en/reference/directives-reference/"
+  },
+  {
+    "slug": "content-collections",
+    "label": "Content Collections",
+    "group": "Content",
+    "docUrl": "https://docs.astro.build/en/guides/content-collections/"
+  },
+  {
+    "slug": "markdown-and-mdx",
+    "label": "Markdown and MDX",
+    "group": "Content",
+    "docUrl": "https://docs.astro.build/en/guides/markdown-content/"
+  },
+  {
+    "slug": "data-fetching",
+    "label": "Data Fetching",
+    "group": "Content",
+    "docUrl": "https://docs.astro.build/en/guides/data-fetching/"
+  },
+  {
+    "slug": "styling",
+    "label": "Styling",
+    "group": "UI",
+    "docUrl": "https://docs.astro.build/en/guides/styling/"
+  },
+  {
+    "slug": "images-and-assets",
+    "label": "Images and Assets",
+    "group": "UI",
+    "docUrl": "https://docs.astro.build/en/guides/images/"
+  },
+  {
+    "slug": "view-transitions",
+    "label": "View Transitions",
+    "group": "Navigation",
+    "docUrl": "https://docs.astro.build/en/guides/view-transitions/"
+  },
+  {
+    "slug": "i18n",
+    "label": "Internationalization",
+    "group": "Navigation",
+    "docUrl": "https://docs.astro.build/en/guides/internationalization/"
+  },
+  {
+    "slug": "server-actions",
+    "label": "Server Actions",
+    "group": "Server",
+    "docUrl": "https://docs.astro.build/en/guides/actions/"
+  },
+  {
+    "slug": "endpoints",
+    "label": "Endpoints",
+    "group": "Server",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/"
+  },
+  {
+    "slug": "ssr-and-adapters",
+    "label": "SSR and Adapters",
+    "group": "Server",
+    "docUrl": "https://docs.astro.build/en/guides/server-rendering/"
+  },
+  {
+    "slug": "configuration",
+    "label": "Configuration",
+    "group": "Tooling",
+    "docUrl": "https://docs.astro.build/en/reference/configuration-reference/"
+  },
+  {
+    "slug": "typescript",
+    "label": "TypeScript",
+    "group": "Tooling",
+    "docUrl": "https://docs.astro.build/en/basics/astro-with-typescript/"
+  },
+  {
+    "slug": "deployment",
+    "label": "Deployment",
+    "group": "Tooling",
+    "docUrl": "https://docs.astro.build/en/basics/deploy-your-site/"
   }
 ]
