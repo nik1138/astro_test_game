@@ -269,7 +269,7 @@ export const questions = [
     "type": "theoretical",
     "question": "Quel est l'objectif principal d'Astro ?",
     "options": [
-      "Construire des sites axés contenu qui envoient du HTML par défaut et du JavaScript seulement là où l'interactivité est nécessaire",
+      "Construire des sites axés sur le contenu qui envoient du HTML par défaut et du JavaScript seulement là où l'interactivité est nécessaire",
       "Construire des applications mobiles natives",
       "Exécuter une base de données dans le navigateur",
       "Remplacer le CSS pour tous les styles"
@@ -601,7 +601,7 @@ export const questions = [
   {
     "id": 35,
     "type": "theoretical",
-    "question": "Que correspond un paramètre rest [...slug] ?",
+    "question": "À quoi correspond un paramètre rest [...slug] ?",
     "options": [
       "Zéro ou plusieurs segments de chemin restants, y compris des chemins imbriqués",
       "Exactement un segment, comme [slug]",
@@ -880,7 +880,7 @@ export const questions = [
   {
     "id": 51,
     "type": "practical",
-    "question": "Étant donné --- const title = 'Hello'; --- et <h1>{title}</h1>, que se rend-il ?",
+    "question": "Étant donné --- const title = 'Hello'; --- et <h1>{title}</h1>, que rend-il ?",
     "options": [
       "<h1>Hello</h1>",
       "<h1>{title}</h1>",
@@ -914,7 +914,7 @@ export const questions = [
   {
     "id": 53,
     "type": "practical",
-    "question": "Étant donné --- const show = false; --- et {show && <p>Hi</p>}, que se rend-il ?",
+    "question": "Étant donné --- const show = false; --- et {show && <p>Hi</p>}, que rend-il ?",
     "options": [
       "<p>Hi</p>",
       "Le texte false affiché visiblement comme un paragraphe",
@@ -1002,7 +1002,7 @@ export const questions = [
   {
     "id": 58,
     "type": "practical",
-    "question": "Un composant contient <slot>fallback text</slot> et est utilisé comme <Note /> sans enfants. Que se rend-il ?",
+    "question": "Un composant contient <slot>fallback text</slot> et est utilisé comme <Note /> sans enfants. Que rend-il ?",
     "options": [
       "Une sortie vide, le contenu de secours ne se rend jamais",
       "La balise littérale <slot>",
@@ -1235,7 +1235,7 @@ export const questions = [
       "Astro.props.Content"
     ],
     "correctIndex": 1,
-    "explanation": "render(entry) retourne Content (et les en-têtes) ; son rendu produit le balisage compilé de l'entrée.",
+    "explanation": "render(entry) retourne Content (et les titres) ; son rendu produit le balisage compilé de l'entrée.",
     "docUrl": "https://docs.astro.build/en/guides/content-collections/",
     "topics": [
       "content-collections",
@@ -1500,7 +1500,7 @@ export const questions = [
       "La page se rend uniquement en dev"
     ],
     "correctIndex": 2,
-    "explanation": "Le désactivation du pré-rendu par route mélange des pages statiques et rendues côté serveur sous une sortie SSR.",
+    "explanation": "La désactivation du pré-rendu par route mélange des pages statiques et rendues côté serveur sous une sortie SSR.",
     "docUrl": "https://docs.astro.build/en/guides/server-rendering/",
     "topics": [
       "ssr-and-adapters",
@@ -1828,7 +1828,7 @@ export const questions = [
     "question": "Comment appeler une server action depuis du code frontend sans formulaire ?",
     "options": [
       "Uniquement via window.fetch vers une URL écrite à la main",
-      "Importer animations depuis astro:actions et attendre l'appel de l'action, en traitant son résultat data/error",
+      "Importer les actions depuis astro:actions et attendre l'appel de l'action, en traitant son résultat data/error",
       "En dispatchant un CustomEvent",
       "Seuls les formulaires peuvent appeler des actions"
     ],
@@ -2245,7 +2245,7 @@ export const questions = [
   {
     "id": 129,
     "type": "theoretical",
-    "question": "Quel aide-mémoire construit une URL localisée dans le routage i18n d'Astro ?",
+    "question": "Quelle fonction utilitaire construit une URL localisée dans le routage i18n d'Astro ?",
     "options": [
       "Astro.cookies.getLocale()",
       "getRelativeLocaleUrl depuis astro:i18n",
@@ -2253,7 +2253,7 @@ export const questions = [
       "useI18nRouter depuis react-router"
     ],
     "correctIndex": 1,
-    "explanation": "L'aide applique la stratégie de préfixe configurée pour une locale cible.",
+    "explanation": "La fonction utilitaire applique la stratégie de préfixe configurée pour une locale cible.",
     "docUrl": "https://docs.astro.build/en/guides/internationalization/",
     "topics": [
       "i18n",
@@ -2580,7 +2580,7 @@ export const questions = [
     "question": "Pour les sites projet GitHub Pages, quel réglage base est typique ?",
     "options": [
       "base: 'https://github.com/...'",
-      "Aucun base ne fonctionne jamais sur les sites projet",
+      "Aucune base ne fonctionne jamais sur les sites projet",
       "base doit être le port du serveur",
       "base correspondant au sous-chemin du dépôt, ou une base relative './' selon la configuration"
     ],
@@ -2613,7 +2613,7 @@ export const questions = [
   {
     "id": 150,
     "type": "theoretical",
-    "question": "Quelle affirmation sur le frontmatter au build contre à la requête est correcte ?",
+    "question": "Quelle affirmation sur le frontmatter au moment du build par rapport au moment de la requête est correcte ?",
     "options": [
       "Le frontmatter statique s'exécute dans le navigateur",
       "Les deux exécutent du code serveur ; les builds statiques l'exécutent une fois au build, le SSR l'exécute par requête",
@@ -2795,7 +2795,7 @@ export const questions = [
       "Tout le code des composants dupliqué par île"
     ],
     "correctIndex": 2,
-    "explanation": "Les îles plus l'hydratation visible gardent le JS initial proportionnel à l'interactivité.",
+    "explanation": "Les îles, combinées à l'hydratation visible, gardent un JS initial proportionnel à l'interactivité.",
     "docUrl": "https://docs.astro.build/en/concepts/islands/",
     "topics": [
       "islands-and-hydration",
@@ -3545,7 +3545,7 @@ export const questions = [
       "astro dev --prod",
       "astro build, écrivant la sortie dans dist/ par défaut",
       "astro export",
-      "npm start build toujours"
+      "npm start construit toujours"
     ],
     "correctIndex": 1,
     "explanation": "astro build génère une sortie statique ou le bundle serveur selon la configuration.",
@@ -3683,7 +3683,7 @@ export const questions = [
   {
     "id": 211,
     "type": "theoretical",
-    "question": "À quoi vise généralement un comportement de build type compressHTML ?",
+    "question": "Que vise généralement un comportement de build type compressHTML ?",
     "options": [
       "Traduire le contenu",
       "Réduire le HTML statique produit en supprimant les espaces insignifiants des pages générées",
@@ -3722,7 +3722,7 @@ export const questions = [
     "options": [
       "Il convertit .astro en React",
       "Il optimise uniquement les images",
-      "Il conditionne le rendu serveur dans le format/point d'entrée exécutable de la plateforme cible",
+      "Il empaquette le rendu serveur dans le format/point d'entrée exécutable de la plateforme cible",
       "Il remplace les collections de contenu"
     ],
     "correctIndex": 2,
@@ -3810,7 +3810,7 @@ export const questions = [
     "question": "Qu'en est-il de la prise en charge de l'imbrication CSS dans les styles de composants Astro ?",
     "options": [
       "L'imbrication nécessite toujours Sass",
-      "Astro aplati l'imbrication manuellement seulement",
+      "Astro n'aplatit l'imbrication que manuellement",
       "L'imbrication CSS moderne fonctionne dans les blocs <style> scopés tels qu'écrits, compilée par le pipeline CSS",
       "Les règles imbriquées sont invalides"
     ],
@@ -4215,7 +4215,7 @@ export const questions = [
     "question": "Que signale généralement une config expérimentale ou avancée ?",
     "options": [
       "Des API stables uniquement",
-      "Des avis de suppression dépréciée",
+      "Des avis de suppression d'éléments dépréciés",
       "Le stockage de secrets de production",
       "Des fonctionnalités susceptibles de changer entre versions mineures ; à utiliser à bon escient"
     ],
@@ -4497,7 +4497,7 @@ export const questions = [
     "type": "practical",
     "question": "Code de page : const { post } = Astro.props; <h1>{post.data.title}</h1> après getStaticPaths avec props { post }.",
     "options": [
-      "Affiche undefined toujours",
+      "Affiche toujours undefined",
       "Affiche le premier post pour chaque page",
       "Lève : props interdits en SSG",
       "Affiche le titre du post propre à la page générée"
@@ -4939,7 +4939,7 @@ export const questions = [
     "question": "trailingSlash: 'always', build.format: 'directory'. La route /about produit :",
     "options": [
       "dist/about.html uniquement",
-      "dist/about/index.html servi uniquement à /about sans slash jamais",
+      "dist/about/index.html servi uniquement à /about, jamais avec un slash final",
       "dist/about/index.html servi à /about/",
       "public/about/index.html"
     ],
@@ -5245,7 +5245,7 @@ export const questions = [
       "Seuls les éditeurs montrent l'erreur"
     ],
     "correctIndex": 1,
-    "explanation": "La vérification de types est une porte que vous câblez dans la CI pour attraper les erreurs de contrat.",
+    "explanation": "La vérification de types est un garde-fou que vous branchez dans la CI pour attraper les erreurs de contrat.",
     "docUrl": "https://docs.astro.build/en/basics/astro-with-typescript/",
     "topics": [
       "typescript",
