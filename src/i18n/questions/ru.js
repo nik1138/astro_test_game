@@ -183,7 +183,7 @@ export const questions = [
       "Группирует несколько элементов, не добавляя обёрточный элемент в вывод",
       "Создаёт границу shadow DOM",
       "Загружает клиентский компонент",
-      "Повторяет своих дочерних элементов 100 раз"
+      "Повторяет свои дочерние элементы 100 раз"
     ],
     "correctIndex": 0,
     "explanation": "Fragment полезен в результатах getStaticPaths и как обёртка слота; он не создаёт собственный узел DOM.",
@@ -293,7 +293,7 @@ export const questions = [
       "Откладывает гидратацию до бездействия браузера"
     ],
     "correctIndex": 2,
-    "explanation": "client:load — это нетерпеливый вариант, подходящий для меню навигации или поля поиска, нужных сразу.",
+    "explanation": "client:load — это немедленный вариант, подходящий для меню навигации или поля поиска, нужных сразу.",
     "docUrl": "https://docs.astro.build/en/reference/directives-reference/",
     "topics": [
       "client-directives"
@@ -601,7 +601,7 @@ export const questions = [
   {
     "id": 35,
     "type": "theoretical",
-    "question": "Что соответствует rest-параметр [...slug]?",
+    "question": "Чему соответствует rest-параметр [...slug]?",
     "options": [
       "Ноль или более оставшихся сегментов пути, включая вложенные пути",
       "Ровно один сегмент, как [slug]",
@@ -1114,7 +1114,7 @@ export const questions = [
       "Никогда, client:load отключает JS"
     ],
     "correctIndex": 0,
-    "explanation": "client:load нетерпеливо гидратирует при загрузке, что идеально для интерактивных элементов выше сгиба.",
+    "explanation": "client:load сразу гидратирует при загрузке, что идеально для интерактивных элементов выше сгиба.",
     "docUrl": "https://docs.astro.build/en/reference/directives-reference/",
     "topics": [
       "client-directives"
@@ -2673,7 +2673,7 @@ export const questions = [
       "Ошибку"
     ],
     "correctIndex": 1,
-    "explanation": "При show=false выражение с && завершается на короткой схеме, как и раньше.",
+    "explanation": "При show=false выражение с && вычисляется по короткой схеме, как и раньше.",
     "docUrl": "https://docs.astro.build/en/basics/astro-components/",
     "topics": [
       "components"
@@ -3349,7 +3349,7 @@ export const questions = [
       "Оба изображения исчезают",
       "Ошибка дублирующего имени останавливает сборку",
       "Фото анимируется/морфит из позиции в сетке в позицию на странице деталей",
-      "Имена поддерживаются только для текста"
+      "Возможны только переходы для текста"
     ],
     "correctIndex": 2,
     "explanation": "Переходы общего элемента связывают элементы с одинаковыми именами в разных документах.",
@@ -3388,7 +3388,7 @@ export const questions = [
       "https://fr.example.com/about"
     ],
     "correctIndex": 0,
-    "explanation": "Вспомогательная функция добавляет префиксы нестандартным локалям к указанному пути.",
+    "explanation": "Вспомогательная функция добавляет префикс локали к указанному пути для локалей, не являющихся локалью по умолчанию.",
     "docUrl": "https://docs.astro.build/en/guides/internationalization/",
     "topics": [
       "i18n",
@@ -3442,7 +3442,7 @@ export const questions = [
       "Вручную регистрировать маршруты"
     ],
     "correctIndex": 0,
-    "explanation": "Ключ vite сливает дополнительную конфигурацию плагинов/опций Vite со сборкой Astro.",
+    "explanation": "Ключ vite вливает дополнительную конфигурацию плагинов/опций Vite в сборку Astro.",
     "docUrl": "https://docs.astro.build/en/reference/configuration-reference/",
     "topics": [
       "configuration"
@@ -3638,7 +3638,7 @@ export const questions = [
       "Типы только для клиента"
     ],
     "correctIndex": 1,
-    "explanation": "Fence ограждения принимает синтаксис TS, и astro check его проверяет.",
+    "explanation": "Разделитель frontmatter принимает синтаксис TS, и astro check его проверяет.",
     "docUrl": "https://docs.astro.build/en/basics/astro-with-typescript/",
     "topics": [
       "typescript",
@@ -4057,7 +4057,7 @@ export const questions = [
     "question": "Какое реалистичное применение у эндпоинта, возвращающего text/plain?",
     "options": [
       "Рендеринг статей блога",
-      "Проверки здоровья, ответы в стиле robots, подтверждения вебхуков и простые текстовые полезной нагрузки",
+      "Проверки здоровья, ответы в стиле robots, подтверждения вебхуков и простые текстовые полезные нагрузки",
       "Гидратация компонентов",
       "Оформление страниц стилями"
     ],
@@ -4076,7 +4076,7 @@ export const questions = [
       "Сначала выполняется JavaScript браузера, потом сервер",
       "Статичные файлы всегда опережают middleware",
       "Адаптеры обрабатывают запросы до загрузки конфига Astro",
-      "Middleware оборачивает совпадающие обработчик страницы/эндпоинта/действия, который выполняется с APIContext/глобалками Astro"
+      "Middleware оборачивает совпадающий обработчик страницы/эндпоинта/действия, который выполняется с APIContext/глобальными объектами Astro"
     ],
     "correctIndex": 3,
     "explanation": "Серверный конвейер таков: middleware -> обработчик маршрута.",
@@ -4690,7 +4690,7 @@ export const questions = [
     "type": "practical",
     "question": "getRelativeLocaleUrl('en', '/about'), когда en — локаль по умолчанию, а prefixDefaultLocale равен false, возвращает:",
     "options": [
-      "'/about' без префикса локали, потому что en — безпрефиксная локаль по умолчанию",
+      "'/about' без префикса локали, потому что en — беспрефиксная локаль по умолчанию",
       "Всегда '/en/about'",
       "'en/about' как относительный путь без гарантии начального слэша",
       "Абсолютный URL"
@@ -4939,7 +4939,7 @@ export const questions = [
     "question": "trailingSlash: 'always', build.format: 'directory'. Маршрут /about выдаётся как:",
     "options": [
       "Только dist/about.html",
-      "dist/about/index.html, отдаваемый только по адресу /about без слэша никогда",
+      "dist/about/index.html, отдаваемый только по адресу /about, никогда со слэшем в конце",
       "dist/about/index.html, отдаваемый по адресу /about/",
       "public/about/index.html"
     ],
@@ -5167,12 +5167,12 @@ export const questions = [
   {
     "id": 295,
     "type": "practical",
-    "question": "Вторая страница разделяет компонент Card, импортированный из src/components, и передаёт другие заголовки. Каждый из них рендерит:",
+    "question": "Вторая страница использует тот же компонент Card, импортированный из src/components, и передаёт другие заголовки. Каждая страница рендерит:",
     "options": [
       "Независимые экземпляры со своими props внутри собственных страниц",
       "Один глобальный Card, чей заголовок меняется везде",
       "Побеждает первый импортированный заголовок для всех",
-      "Props текут между страницами во время выполнения"
+      "Props утекают между страницами во время выполнения"
     ],
     "correctIndex": 0,
     "explanation": "Компоненты — это шаблоны, создаваемые при каждом использовании с локальными props.",
@@ -5219,7 +5219,7 @@ export const questions = [
   {
     "id": 298,
     "type": "practical",
-    "question": "Эндпоинт в src/pages/api/search.ts с prerender=false и серверное действие оба живы. Выбор поискового UI между вызовом действия и эндпоинта:",
+    "question": "Эндпоинт в src/pages/api/search.ts с prerender=false и серверное действие оба доступны. Выбор поискового UI между вызовом действия и вызовом эндпоинта:",
     "options": [
       "Действия нельзя вызывать из клиентского JavaScript",
       "Эндпоинты не могут проверять вход",

@@ -7,11 +7,11 @@ export const questions = [
     "options": [
       "纯粹的客户端 JavaScript 类组件",
       "由 Tailwind 处理的 CSS 文件",
-      "在单个文件中将服务器运行的前置物质（frontmatter）脚本与类 HTML 模板结合起来的组件",
+      "在单个文件中将服务器运行的frontmatter（frontmatter）脚本与类 HTML 模板结合起来的组件",
       "用于构建的 JSON 配置文件"
     ],
     "correctIndex": 2,
-    "explanation": "'.astro' 文件顶部有一个可选的前置物质分隔符，下面是模板，它在服务器上渲染为 HTML。",
+    "explanation": "'.astro' 文件顶部有一个可选的frontmatter分隔符，下面是模板，它在服务器上渲染为 HTML。",
     "docUrl": "https://docs.astro.build/en/basics/astro-components/",
     "topics": [
       "components"
@@ -20,7 +20,7 @@ export const questions = [
   {
     "id": 2,
     "type": "theoretical",
-    "question": "在 .astro 文件中，前置物质分隔符 --- 起什么作用？",
+    "question": "在 .astro 文件中，frontmatter分隔符 --- 起什么作用？",
     "options": [
       "它标记一个客户端脚本包",
       "它定义一个 CSS 自定义属性块",
@@ -58,7 +58,7 @@ export const questions = [
     "question": ".astro 组件如何接收 props？",
     "options": [
       "通过 React 风格的 useProps 钩子",
-      "通过 Astro.props，通常在前置物质中解构",
+      "通过 Astro.props，通常在frontmatter中解构",
       "通过 window.location props",
       "只能通过 CSS 变量"
     ],
@@ -78,7 +78,7 @@ export const questions = [
       "在模板中添加一个 propTypes 对象",
       "标注每个 HTML 属性",
       "在结束标签上使用 JSDoc",
-      "在前置物质中导出 interface Props 并解构 Astro.props"
+      "在frontmatter中导出 interface Props 并解构 Astro.props"
     ],
     "correctIndex": 3,
     "explanation": "导出 interface Props 可以为该组件接受的 props 提供类型检查。",
@@ -128,7 +128,7 @@ export const questions = [
     "type": "theoretical",
     "question": "组件如何检查是否提供了某个插槽？",
     "options": [
-      "在前置物质中使用 Astro.slots.has('name')",
+      "在frontmatter中使用 Astro.slots.has('name')",
       "对 slot 使用 CSS :has 选择器",
       "使用 document.querySelector('slot')",
       "无法检测插槽"
@@ -221,7 +221,7 @@ export const questions = [
       "因为它们在服务器上完全渲染为普通 HTML，无需客户端运行时"
     ],
     "correctIndex": 3,
-    "explanation": "没有客户端指令就不会发送框架代码，这使初始页面体积保持低廉。",
+    "explanation": "没有客户端指令就不会发送框架代码，这使初始页面体积保持较小。",
     "docUrl": "https://docs.astro.build/en/concepts/islands/",
     "topics": [
       "components",
@@ -414,7 +414,7 @@ export const questions = [
       "一组 API 端点"
     ],
     "correctIndex": 0,
-    "explanation": "内容集合在已定义模式后，将 src/content/（新加载器 API）下的条目组织起来。",
+    "explanation": "内容集合通过已定义的模式管理 src/content/（新加载器 API）下的条目。",
     "docUrl": "https://docs.astro.build/en/guides/content-collections/",
     "topics": [
       "content-collections"
@@ -426,7 +426,7 @@ export const questions = [
     "question": "在当前 Content Layer API 中，内容集合模式定义在哪里？",
     "options": [
       "只在 astro.config.mjs 中",
-      "在每个 Markdown 文件的前置物质中",
+      "在每个 Markdown 文件的frontmatter中",
       "在 src/content.config.ts 中使用 defineCollection，并搭配加载器和模式",
       "在 public/content.json 中"
     ],
@@ -500,10 +500,10 @@ export const questions = [
       "只用于客户端表单验证",
       "自动数据库迁移",
       "CSS 生成",
-      "在构建时对前置物质/数据进行运行时验证并生成 TypeScript 类型，条目无效时构建失败"
+      "在构建时对frontmatter/数据进行运行时验证并生成 TypeScript 类型，条目无效时构建失败"
     ],
     "correctIndex": 3,
-    "explanation": "模式错误会在构建期间暴露，因此格式错误的前置物质会在部署前被发现。",
+    "explanation": "模式错误会在构建期间暴露，因此格式错误的frontmatter会在部署前被发现。",
     "docUrl": "https://docs.astro.build/en/guides/content-collections/",
     "topics": [
       "content-collections",
@@ -516,7 +516,7 @@ export const questions = [
     "question": "与普通 Markdown 相比，Astro 中 MDX 的主要优势是什么？",
     "options": [
       "MDX 编译为原生应用",
-      "MDX 永远不再需要前置物质",
+      "MDX 永远不再需要frontmatter",
       "MDX 文件可以在内容内部导入并使用 .astro 和框架组件",
       "MDX 只能在没有构建步骤时工作"
     ],
@@ -538,7 +538,7 @@ export const questions = [
       "src/components 中的一个组件"
     ],
     "correctIndex": 1,
-    "explanation": "Astro 路由基于文件：src/pages 下的文件映射到 URL 路径。",
+    "explanation": "index 文件对应其所在目录的路径，因此 pages 根目录下的 index.astro 就是 /。",
     "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
     "topics": [
       "routing",
@@ -568,7 +568,7 @@ export const questions = [
     "question": "静态站点生成（SSG）需要动态路由文件（如 src/pages/blog/[slug].astro）做什么？",
     "options": [
       "导出默认 API 处理函数",
-      "在前置物质中添加 trailingSlash",
+      "在frontmatter中添加 trailingSlash",
       "导出 getStaticPaths，为每个生成的页面返回 params（及可选 props）",
       "在 astro.config routes 中注册它"
     ],
@@ -622,7 +622,7 @@ export const questions = [
     "options": [
       "动态路由总是优先",
       "静态路由优先于动态路由",
-      "按字母顺序先创建的任意胜出",
+      "按字母顺序先创建的那个会随意胜出",
       "两者都渲染并合并"
     ],
     "correctIndex": 1,
@@ -635,15 +635,15 @@ export const questions = [
   {
     "id": 37,
     "type": "theoretical",
-    "question": "对于静态站点，在 .astro 前置物质中获取数据何时发生？",
+    "question": "对于静态站点，在 .astro frontmatter中获取数据何时发生？",
     "options": [
       "每次访客请求时",
       "加载后在浏览器中",
       "只有用户点击时",
-      "在构建时，结果被烘焙进生成的 HTML"
+      "在构建时，结果被生成到 HTML 中"
     ],
     "correctIndex": 3,
-    "explanation": "静态输出在 astro build 时运行前置物质；之后不再保留逐请求服务器代码。",
+    "explanation": "静态输出在 astro build 时运行frontmatter；之后不再保留逐请求服务器代码。",
     "docUrl": "https://docs.astro.build/en/guides/data-fetching/",
     "topics": [
       "data-fetching"
@@ -652,7 +652,7 @@ export const questions = [
   {
     "id": 38,
     "type": "theoretical",
-    "question": "前置物质中的顶层 await 有什么作用？",
+    "question": "frontmatter中的顶层 await 有什么作用？",
     "options": [
       "客户端的 suspense 边界",
       "阻塞 CSS 解析器",
@@ -660,7 +660,7 @@ export const questions = [
       "懒加载组件"
     ],
     "correctIndex": 2,
-    "explanation": "前置物质是服务器模块代码，因此 await fetch(...) 可以写在顶层。",
+    "explanation": "frontmatter是服务器模块代码，因此 await fetch(...) 可以写在顶层。",
     "docUrl": "https://docs.astro.build/en/guides/data-fetching/",
     "topics": [
       "data-fetching"
@@ -727,7 +727,7 @@ export const questions = [
       "到处添加 !important",
       "只把样式放在 public/ 中",
       "全局样式不可能",
-      "使用 <style is:global> 块，或在布局/前置物质中导入全局 CSS 文件"
+      "使用 <style is:global> 块，或在布局/frontmatter中导入全局 CSS 文件"
     ],
     "correctIndex": 3,
     "explanation": "is:global（或普通导入的样式表）为重置规则和排版等规则退出作用域限定。",
@@ -884,11 +884,11 @@ export const questions = [
     "options": [
       "<h1>Hello</h1>",
       "<h1>{title}</h1>",
-      "什么都不渲染，因为前置物质不能存放字符串",
+      "什么都不渲染，因为frontmatter不能存放字符串",
       "报错，因为表达式需要 React"
     ],
     "correctIndex": 0,
-    "explanation": "前置物质变量在分隔符下方模板中的表达式作用域内可见。",
+    "explanation": "frontmatter变量在分隔符下方模板中的表达式作用域内可见。",
     "docUrl": "https://docs.astro.build/en/basics/astro-syntax/",
     "topics": [
       "components"
@@ -931,7 +931,7 @@ export const questions = [
   {
     "id": 54,
     "type": "practical",
-    "question": "给定 <Card title='Docs' /> 且前置物质中 const { title } = Astro.props，Card 内部的 title 是什么？",
+    "question": "给定 <Card title='Docs' /> 且frontmatter中 const { title } = Astro.props，Card 内部的 title 是什么？",
     "options": [
       "undefined",
       "<Card>",
@@ -1106,7 +1106,7 @@ export const questions = [
   {
     "id": 64,
     "type": "practical",
-    "question": "对于折叠线以上（首屏）的 React 在 <Counter client:load /> 中，何时它变得可交互？",
+    "question": "对于首屏的 React 计数器 <Counter client:load />，它何时变得可交互？",
     "options": [
       "页面加载后立即",
       "只有滚动到它之后",
@@ -1114,7 +1114,7 @@ export const questions = [
       "永远不会，client:load 禁用 JS"
     ],
     "correctIndex": 0,
-    "explanation": "client:load 在加载时急切水合，适合首屏交互元素。",
+    "explanation": "client:load 在加载时立即水合，适合首屏交互元素。",
     "docUrl": "https://docs.astro.build/en/reference/directives-reference/",
     "topics": [
       "client-directives"
@@ -1192,7 +1192,7 @@ export const questions = [
   {
     "id": 69,
     "type": "practical",
-    "question": "带有前置物质 --- title: Post --- 的 Markdown 文件加入博客内容集合后，如何访问 title？",
+    "question": "带有frontmatter --- title: Post --- 的 Markdown 文件加入博客内容集合后，如何访问 title？",
     "options": [
       "自动通过 Astro.props.title",
       "通过新 API 中的 entry.frontmatter.title",
@@ -1200,7 +1200,7 @@ export const questions = [
       "通过获取条目后 entry.data.title"
     ],
     "correctIndex": 3,
-    "explanation": "集合模式根据前置物质字段为 entry.data 提供类型。",
+    "explanation": "集合模式根据frontmatter字段为 entry.data 提供类型。",
     "docUrl": "https://docs.astro.build/en/guides/content-collections/",
     "topics": [
       "content-collections"
@@ -1213,7 +1213,7 @@ export const questions = [
     "options": [
       "向 URL 添加 ?draft=false",
       "使用内置的 getCollection 选项 {published:true}",
-      "在前置物质或 getStaticPaths 中写 posts.filter(p => !p.data.draft)",
+      "在frontmatter或 getStaticPaths 中写 posts.filter(p => !p.data.draft)",
       "在生产环境用 CSS display:none"
     ],
     "correctIndex": 2,
@@ -1263,7 +1263,7 @@ export const questions = [
   {
     "id": 73,
     "type": "practical",
-    "question": "在前置物质中获取 CMS： const res = await fetch(url); const data = await res.json()。这段代码运行位置：",
+    "question": "在frontmatter中获取 CMS： const res = await fetch(url); const data = await res.json()。这段代码运行位置：",
     "options": [
       "在浏览器中通过服务工作线程",
       "只在开发模式中",
@@ -1271,7 +1271,7 @@ export const questions = [
       "点击链接的那一刻"
     ],
     "correctIndex": 2,
-    "explanation": "前置物质代码是服务器代码，静态输出时访问者收到烘焙好的 HTML。",
+    "explanation": "frontmatter 代码是服务器代码，静态输出时访问者收到预生成的 HTML。",
     "docUrl": "https://docs.astro.build/en/guides/data-fetching/",
     "topics": [
       "data-fetching"
@@ -1323,7 +1323,7 @@ export const questions = [
       "仅 document.title"
     ],
     "correctIndex": 1,
-    "explanation": "每个组件都有其自身前置物质作用域；数据通过 props 跨越。",
+    "explanation": "每个组件都有其自身frontmatter作用域；数据通过 props 跨越。",
     "docUrl": "https://docs.astro.build/en/basics/layouts/",
     "topics": [
       "layouts",
@@ -1333,7 +1333,7 @@ export const questions = [
   {
     "id": 77,
     "type": "practical",
-    "question": ".astro 页面在前置物质中导入全局样式表： import '../styles/global.css'。效果是：",
+    "question": ".astro 页面在frontmatter中导入全局样式表： import '../styles/global.css'。效果是：",
     "options": [
       "它成为单个元素的作用域样式",
       "它被未处理地复制到 public/",
@@ -1341,7 +1341,7 @@ export const questions = [
       "CSS 会被打包，并包含在导入它的页面中"
     ],
     "correctIndex": 3,
-    "explanation": "前置物质中的普通 CSS 导入会被 Astro/Vite 像其他资源一样处理。",
+    "explanation": "frontmatter中的普通 CSS 导入会被 Astro/Vite 像其他资源一样处理。",
     "docUrl": "https://docs.astro.build/en/guides/styling/",
     "topics": [
       "styling",
@@ -1403,15 +1403,15 @@ export const questions = [
   {
     "id": 81,
     "type": "practical",
-    "question": "前置物质中： const links = await (await fetch(api)).json(); console.log(links.length)。静态构建时，这条日志出现在：",
+    "question": "frontmatter中： const links = await (await fetch(api)).json(); console.log(links.length)。静态构建时，这条日志出现在：",
     "options": [
       "每个访客的浏览器控制台",
       "仅点击链接时",
       "astro build 期间的构建终端",
-      "永远不会，因为前置物质无法打印日志"
+      "永远不会，因为frontmatter无法打印日志"
     ],
     "correctIndex": 2,
-    "explanation": "构建时前置物质在构建期间 Node 中运行，因此日志进入构建输出。",
+    "explanation": "构建时frontmatter在构建期间 Node 中运行，因此日志进入构建输出。",
     "docUrl": "https://docs.astro.build/en/guides/data-fetching/",
     "topics": [
       "data-fetching"
@@ -1474,7 +1474,7 @@ export const questions = [
   {
     "id": 85,
     "type": "practical",
-    "question": "Markdown 页面的前置物质设置 layout: ../../layouts/Blog.astro。会发生什么？",
+    "question": "Markdown 页面的frontmatter设置 layout: ../../layouts/Blog.astro。会发生什么？",
     "options": [
       "布局文件被删除",
       "Astro 始终忽略 Markdown 页面的 layout",
@@ -1482,7 +1482,7 @@ export const questions = [
       "Markdown 内容渲染到该布局的插槽内部"
     ],
     "correctIndex": 3,
-    "explanation": "Markdown 页面支持把 layout 前置物质属性应用到其输出。",
+    "explanation": "Markdown 页面支持把 layout frontmatter属性应用到其输出。",
     "docUrl": "https://docs.astro.build/en/basics/layouts/",
     "topics": [
       "layouts",
@@ -1546,7 +1546,7 @@ export const questions = [
   {
     "id": 89,
     "type": "practical",
-    "question": "SSR 前置物质中的 Astro.cookies.set('session', token, { path: '/', httpOnly: true })：",
+    "question": "SSR frontmatter中的 Astro.cookies.set('session', token, { path: '/', httpOnly: true })：",
     "options": [
       "在浏览器中写入 document.cookie",
       "把令牌存入 localStorage",
@@ -1564,7 +1564,7 @@ export const questions = [
   {
     "id": 90,
     "type": "practical",
-    "question": "在受保护页面前置物质中返回 Astro.redirect('/login')：",
+    "question": "在受保护页面frontmatter中返回 Astro.redirect('/login')：",
     "options": [
       "只做客户端历史压栈",
       "在当前页面插槽内渲染 /login",
@@ -2033,10 +2033,10 @@ export const questions = [
   {
     "id": 117,
     "type": "theoretical",
-    "question": "如何在 SSR 前置物质中读取查询参数？",
+    "question": "如何在 SSR frontmatter中读取查询参数？",
     "options": [
       "通过 Astro.url.searchParams.get('q')",
-      "通过前置物质里的 window.location",
+      "通过frontmatter里的 window.location",
       "通过 Astro.params.query",
       "通过内容集合过滤自动获得"
     ],
@@ -2360,7 +2360,7 @@ export const questions = [
       "用 astro check，把 @astrojs/check 和 typescript 作为开发依赖"
     ],
     "correctIndex": 3,
-    "explanation": "astro check 用一个命令检查前置物质、模板和配置。",
+    "explanation": "astro check 用一个命令检查frontmatter、模板和配置。",
     "docUrl": "https://docs.astro.build/en/basics/astro-with-typescript/",
     "topics": [
       "typescript"
@@ -2411,7 +2411,7 @@ export const questions = [
       "所有数据客户端渲染"
     ],
     "correctIndex": 0,
-    "explanation": "页面在构建时一次性烘焙，托管成本只是静态文件。",
+    "explanation": "页面在构建时一次性生成，托管成本只是静态文件。",
     "docUrl": "https://docs.astro.build/en/guides/data-fetching/",
     "topics": [
       "data-fetching",
@@ -2495,7 +2495,7 @@ export const questions = [
       "全局定义 CSS 自定义属性",
       "创建内容集合",
       "加载框架集成",
-      "把前置物质变量序列化注入，从而向该内联脚本/样式暴露它们"
+      "把frontmatter变量序列化注入，从而向该内联脚本/样式暴露它们"
     ],
     "correctIndex": 3,
     "explanation": "对内联脚本，define:vars 把所列值作为变量注入浏览器。",
@@ -2580,7 +2580,7 @@ export const questions = [
     "question": "GitHub Pages 项目站点，典型的 base 设置是什么？",
     "options": [
       "base: 'https://github.com/...'",
-      "任何项目站点上都不设 base 都不行",
+      "在项目站点上，不设置 base 永远行不通",
       "base 必须是服务器端口",
       "与仓库子路径匹配的 base，或依具体设置而定的相对 base './'"
     ],
@@ -2613,12 +2613,12 @@ export const questions = [
   {
     "id": 150,
     "type": "theoretical",
-    "question": "构建时对比请求时前置物质，哪项说法正确？",
+    "question": "构建时对比请求时frontmatter，哪项说法正确？",
     "options": [
-      "静态前置物质在浏览器运行",
+      "静态frontmatter在浏览器运行",
       "两者都是服务器代码；静态构建在构建时运行一次，SSR 逐请求运行",
-      "SSR 前置物质从不在服务器运行",
-      "前置物质只存在于开发模式"
+      "SSR frontmatter从不在服务器运行",
+      "frontmatter只存在于开发模式"
     ],
     "correctIndex": 1,
     "explanation": "时机因输出模式而不同，但执行始终在服务器端。",
@@ -2844,7 +2844,7 @@ export const questions = [
     "options": [
       "idle 永不水合",
       "load 仅在服务端渲染",
-      "idle 在加载后浏览器空闲时才推迟水合，load 则立即水合",
+      "idle 会推迟水合，直到加载后浏览器空闲，load 则立即水合",
       "idle 需要滚动"
     ],
     "correctIndex": 2,
@@ -3088,7 +3088,7 @@ export const questions = [
     "question": "Frontmatter 导入：import posts from '../data/posts.json'；然后映射 posts。静态构建中：",
     "options": [
       "每个访问者都从 /data/posts.json 再次获取",
-      "JSON 在构建时打包并烘焙进生成的页面",
+      "JSON 在构建时打包并嵌入生成的页面",
       "自动作为单独的 public 文件发送",
       "无效；JSON 导入需要 fetch"
     ],
