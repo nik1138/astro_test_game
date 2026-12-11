@@ -1,4 +1,6 @@
-// Astro questions (zh), from the standalone question bank.
+// Translated from i18n/en.js (standalone question bank).
+// type, topics and correctIndex are identical across locales; docUrl is
+// localized only for MDN pages (en-US -> zh-CN), identical otherwise.
 export const questions = [
   {
     "id": 1,
@@ -82,7 +84,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "导出 interface Props 可以为该组件接受的 props 提供类型检查。",
-    "docUrl": "https://docs.astro.build/en/basics/astro-with-typescript/",
+    "docUrl": "https://docs.astro.build/en/guides/typescript/",
     "topics": [
       "components",
       "typescript"
@@ -522,7 +524,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "有了 MDX 集成，内容文件可以嵌入交互组件和类似 JSX 的表达式。",
-    "docUrl": "https://docs.astro.build/en/guides/mdx/",
+    "docUrl": "https://docs.astro.build/en/guides/markdown-content/",
     "topics": [
       "markdown-and-mdx"
     ]
@@ -880,7 +882,7 @@ export const questions = [
   {
     "id": 51,
     "type": "practical",
-    "question": "给定 --- const title = 'Hello'; --- 和 <h1>{title}</h1>，会渲染什么？",
+    "question": "给定\n\n```\nconst title = 'Hello';\n```\n\n和 <h1>{title}</h1>，会渲染什么？",
     "options": [
       "<h1>Hello</h1>",
       "<h1>{title}</h1>",
@@ -897,7 +899,7 @@ export const questions = [
   {
     "id": 52,
     "type": "practical",
-    "question": "给定 --- const items = ['a','b']; --- 和 {items.map(i => <li>{i}</li>)}，输出是什么？",
+    "question": "给定\n\n```\nconst items = ['a','b'];\n```\n\n和 {items.map(i => <li>{i}</li>)}，输出是什么？",
     "options": [
       "数组被打印为 [object Object]",
       "包含 a 和 b 的两个 li 元素",
@@ -914,7 +916,7 @@ export const questions = [
   {
     "id": 53,
     "type": "practical",
-    "question": "给定 --- const show = false; --- 和 {show && <p>Hi</p>}，会渲染什么？",
+    "question": "给定\n\n```\nconst show = false;\n```\n\n和 {show && <p>Hi</p>}，会渲染什么？",
     "options": [
       "<p>Hi</p>",
       "文本 false 作为段落可见打印",
@@ -958,7 +960,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "解构默认值是为 props 提供后备值的惯用方式。",
-    "docUrl": "https://docs.astro.build/en/basics/astro-with-typescript/",
+    "docUrl": "https://docs.astro.build/en/guides/typescript/",
     "topics": [
       "components",
       "typescript"
@@ -1019,7 +1021,7 @@ export const questions = [
   {
     "id": 59,
     "type": "practical",
-    "question": "给定 --- const html = '<b>bold</b>'; --- 和 <div set:html={html} />，插入了什么？",
+    "question": "给定\n\n```\nconst html = '<b>bold</b>';\n```\n\n和 <div set:html={html} />，插入了什么？",
     "options": [
       "渲染为粗体文本的原始 HTML",
       "转义文本 &lt;b&gt;bold&lt;/b&gt;",
@@ -1036,7 +1038,7 @@ export const questions = [
   {
     "id": 60,
     "type": "practical",
-    "question": "给定 --- const html = '<b>bold</b>'; --- 和 <div>{html}</div>，访问者看到什么？",
+    "question": "给定\n\n```\nconst html = '<b>bold</b>';\n```\n\n和 <div>{html}</div>，访问者看到什么？",
     "options": [
       "粗体文本",
       "字面文本 <b>bold</b>",
@@ -1192,7 +1194,7 @@ export const questions = [
   {
     "id": 69,
     "type": "practical",
-    "question": "带有frontmatter --- title: Post --- 的 Markdown 文件加入博客内容集合后，如何访问 title？",
+    "question": "带有frontmatter\n\n```\ntitle: Post\n```\n\n的 Markdown 文件加入博客内容集合后，如何访问 title？",
     "options": [
       "自动通过 Astro.props.title",
       "通过新 API 中的 entry.frontmatter.title",
@@ -1447,7 +1449,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "带集成的 MDX 支持组件和客户端指令，就像 .astro 页面一样。",
-    "docUrl": "https://docs.astro.build/en/guides/mdx/",
+    "docUrl": "https://docs.astro.build/en/guides/markdown-content/",
     "topics": [
       "markdown-and-mdx",
       "client-directives"
@@ -1501,7 +1503,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "逐路由退出预渲染可在 SSR 输出中混合静态和服务器渲染页面。",
-    "docUrl": "https://docs.astro.build/en/guides/server-rendering/",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
     "topics": [
       "ssr-and-adapters",
       "routing"
@@ -1519,7 +1521,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "适配器把 Astro 的服务器渲染接入 Node、Vercel 或 Cloudflare 等运行时。",
-    "docUrl": "https://docs.astro.build/en/guides/server-rendering/",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
     "topics": [
       "ssr-and-adapters",
       "configuration"
@@ -1537,7 +1539,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "中间件包裹请求处理；context.locals 流向匹配的路由。",
-    "docUrl": "https://docs.astro.build/en/guides/server-rendering/",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
     "topics": [
       "ssr-and-adapters",
       "astro-apis"
@@ -1937,7 +1939,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "服务器输出需要 Node、Vercel 或 Cloudflare 等适配器来执行请求。",
-    "docUrl": "https://docs.astro.build/en/guides/server-rendering/",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
     "topics": [
       "ssr-and-adapters",
       "configuration"
@@ -1955,7 +1957,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Astro 默认静态生成；SSR 按站点或按路由选择启用。",
-    "docUrl": "https://docs.astro.build/en/guides/server-rendering/",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
     "topics": [
       "ssr-and-adapters"
     ]
@@ -1972,7 +1974,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "逐路由的 prerender 标记让以静态为主的站点只服务器渲染动态路由。",
-    "docUrl": "https://docs.astro.build/en/guides/server-rendering/",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
     "topics": [
       "ssr-and-adapters",
       "routing"
@@ -1990,7 +1992,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "astro:middleware 的 defineMiddleware 在服务器上、页面和端点之前运行。",
-    "docUrl": "https://docs.astro.build/en/guides/server-rendering/",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
     "topics": [
       "ssr-and-adapters"
     ]
@@ -2343,7 +2345,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "/// <reference types='astro/client' /> 和接口声明放在这里。",
-    "docUrl": "https://docs.astro.build/en/basics/astro-with-typescript/",
+    "docUrl": "https://docs.astro.build/en/guides/typescript/",
     "topics": [
       "typescript",
       "project-structure"
@@ -2361,7 +2363,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "astro check 用一个命令检查frontmatter、模板和配置。",
-    "docUrl": "https://docs.astro.build/en/basics/astro-with-typescript/",
+    "docUrl": "https://docs.astro.build/en/guides/typescript/",
     "topics": [
       "typescript"
     ]
@@ -2569,7 +2571,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "静态输出是普通 HTML/CSS/JS 文件，静态托管即可。",
-    "docUrl": "https://docs.astro.build/en/basics/deploy-your-site/",
+    "docUrl": "https://docs.astro.build/en/guides/deploy/",
     "topics": [
       "deployment"
     ]
@@ -2586,7 +2588,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "资源必须在 /<repo>/ 下解析，所以 base 让输出 URL 与子路径对齐。",
-    "docUrl": "https://docs.astro.build/en/basics/deploy-your-site/",
+    "docUrl": "https://docs.astro.build/en/guides/deploy/",
     "topics": [
       "deployment",
       "configuration"
@@ -2604,7 +2606,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "每个适配器为其平台实现服务器入口点。",
-    "docUrl": "https://docs.astro.build/en/guides/server-rendering/",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
     "topics": [
       "ssr-and-adapters",
       "deployment"
@@ -2622,7 +2624,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "时机因输出模式而不同，但执行始终在服务器端。",
-    "docUrl": "https://docs.astro.build/en/concepts/how-astro-works/",
+    "docUrl": "https://docs.astro.build/en/concepts/why-astro/",
     "topics": [
       "data-fetching",
       "ssr-and-adapters"
@@ -2691,7 +2693,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Astro 模板可以愉快地映射数组，无需 React 风格的 key。",
-    "docUrl": "https://docs.astro.build/en/basics/astro-with-typescript/",
+    "docUrl": "https://docs.astro.build/en/guides/typescript/",
     "topics": [
       "components",
       "typescript"
@@ -2971,7 +2973,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "MDX 支持组件和指令，就像 .astro 模板一样。",
-    "docUrl": "https://docs.astro.build/en/guides/mdx/",
+    "docUrl": "https://docs.astro.build/en/guides/markdown-content/",
     "topics": [
       "markdown-and-mdx",
       "client-directives"
@@ -2989,7 +2991,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "在 MDX 页面中，frontmatter 字段作为 props 提供给页面/layout 链。",
-    "docUrl": "https://docs.astro.build/en/guides/mdx/",
+    "docUrl": "https://docs.astro.build/en/guides/markdown-content/",
     "topics": [
       "markdown-and-mdx",
       "astro-apis"
@@ -3146,7 +3148,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "cookies.has + redirect 是常见的服务端鉴权门模式。",
-    "docUrl": "https://docs.astro.build/en/guides/server-rendering/",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
     "topics": [
       "ssr-and-adapters",
       "astro-apis"
@@ -3164,7 +3166,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "rewrite 在原 URL 下提供另一条路由。",
-    "docUrl": "https://docs.astro.build/en/guides/server-rendering/",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
     "topics": [
       "ssr-and-adapters"
     ]
@@ -3469,7 +3471,7 @@ export const questions = [
   {
     "id": 199,
     "type": "practical",
-    "question": "给定 --- const res = await fetch(url); const data = await res.json(); --- 模板中的 data 是：",
+    "question": "给定\n\n```\nconst res = await fetch(url); const data = await res.json();\n```\n\n模板中的 data 是：",
     "options": [
       "模板自动解析的待处理 promise",
       "浏览器 localStorage 数据",
@@ -3585,7 +3587,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "构建只做转译，不做完整类型检查；astro check 增加类型检查阶段。",
-    "docUrl": "https://docs.astro.build/en/basics/astro-with-typescript/",
+    "docUrl": "https://docs.astro.build/en/guides/typescript/",
     "topics": [
       "typescript",
       "configuration"
@@ -3603,7 +3605,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "每个组件声明自己的 props 约定；调用方必须满足它。",
-    "docUrl": "https://docs.astro.build/en/basics/astro-with-typescript/",
+    "docUrl": "https://docs.astro.build/en/guides/typescript/",
     "topics": [
       "typescript",
       "components"
@@ -3621,7 +3623,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "这行引用是在编辑器/tsc 中获得 Astro 类型的标准方式。",
-    "docUrl": "https://docs.astro.build/en/basics/astro-with-typescript/",
+    "docUrl": "https://docs.astro.build/en/guides/typescript/",
     "topics": [
       "typescript",
       "project-structure"
@@ -3639,7 +3641,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "frontmatter 围栏接受 TS 语法，astro check 会验证它。",
-    "docUrl": "https://docs.astro.build/en/basics/astro-with-typescript/",
+    "docUrl": "https://docs.astro.build/en/guides/typescript/",
     "topics": [
       "typescript",
       "components"
@@ -3709,7 +3711,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "dist 是构建输出；CI/托管会重新生成它。",
-    "docUrl": "https://docs.astro.build/en/basics/deploy-your-site/",
+    "docUrl": "https://docs.astro.build/en/guides/deploy/",
     "topics": [
       "deployment",
       "project-structure"
@@ -3727,7 +3729,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "适配器把 Astro 的服务端运行时桥接到 Node、Vercel、Netlify、Cloudflare 等。",
-    "docUrl": "https://docs.astro.build/en/guides/server-rendering/",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
     "topics": [
       "ssr-and-adapters",
       "deployment"
@@ -3763,7 +3765,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Astro.sessions 用 cookie 为键存储每个访问者的服务端数据。",
-    "docUrl": "https://docs.astro.build/en/guides/server-rendering/",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
     "topics": [
       "ssr-and-adapters",
       "astro-apis"
@@ -4080,7 +4082,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "服务端流水线是 middleware -> 路由处理器。",
-    "docUrl": "https://docs.astro.build/en/guides/server-rendering/",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
     "topics": [
       "ssr-and-adapters"
     ]
@@ -4097,7 +4099,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "重写在同一 URL 下提供不同内容；重定向改变 URL。",
-    "docUrl": "https://docs.astro.build/en/guides/server-rendering/",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
     "topics": [
       "ssr-and-adapters",
       "routing"
@@ -4187,7 +4189,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "中间件可对 next() 返回的 Response 进行后处理。",
-    "docUrl": "https://docs.astro.build/en/guides/server-rendering/",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
     "topics": [
       "ssr-and-adapters"
     ]
@@ -4204,7 +4206,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "export const onRequest = defineMiddleware(...) 是入口点。",
-    "docUrl": "https://docs.astro.build/en/guides/server-rendering/",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
     "topics": [
       "ssr-and-adapters"
     ]
@@ -4292,7 +4294,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "按路由混合渲染让成本与动态程度匹配。",
-    "docUrl": "https://docs.astro.build/en/guides/server-rendering/",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
     "topics": [
       "ssr-and-adapters",
       "deployment"
@@ -4310,7 +4312,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "平台适配器按平台约定塑造输出。",
-    "docUrl": "https://docs.astro.build/en/basics/deploy-your-site/",
+    "docUrl": "https://docs.astro.build/en/guides/deploy/",
     "topics": [
       "deployment",
       "ssr-and-adapters"
@@ -4346,7 +4348,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "预渲染路由避免按请求计算。",
-    "docUrl": "https://docs.astro.build/en/guides/server-rendering/",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
     "topics": [
       "ssr-and-adapters",
       "deployment"
@@ -4391,7 +4393,7 @@ export const questions = [
   {
     "id": 251,
     "type": "practical",
-    "question": "给定 --- const user = { name: 'Ada' }; --- <p>{user.name}</p> 渲染：",
+    "question": "给定\n\n```\nconst user = { name: 'Ada' };\n```\n\n<p>{user.name}</p> 渲染：",
     "options": [
       "字面量 {user.name}",
       "段落内的 Ada",
@@ -4575,7 +4577,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "中间件守卫是标准 SSR 模式。",
-    "docUrl": "https://docs.astro.build/en/guides/server-rendering/",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
     "topics": [
       "ssr-and-adapters",
       "astro-apis"
@@ -4593,7 +4595,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "后处理 next() 返回的响应就是设置 header 的模式。",
-    "docUrl": "https://docs.astro.build/en/guides/server-rendering/",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
     "topics": [
       "ssr-and-adapters"
     ]
@@ -4892,7 +4894,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "服务端 TS 工具在 frontmatter 中是一等公民。",
-    "docUrl": "https://docs.astro.build/en/basics/astro-with-typescript/",
+    "docUrl": "https://docs.astro.build/en/guides/typescript/",
     "topics": [
       "typescript",
       "components"
@@ -4910,7 +4912,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "字面量联合 prop 类型在静态阶段捕获无效值。",
-    "docUrl": "https://docs.astro.build/en/basics/astro-with-typescript/",
+    "docUrl": "https://docs.astro.build/en/guides/typescript/",
     "topics": [
       "typescript"
     ]
@@ -4998,7 +5000,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "感知 base 的 URL 构造避免子路径链接损坏。",
-    "docUrl": "https://docs.astro.build/en/basics/deploy-your-site/",
+    "docUrl": "https://docs.astro.build/en/guides/deploy/",
     "topics": [
       "deployment",
       "configuration"
@@ -5016,7 +5018,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "运行时行为需要匹配的适配器/平台管线。",
-    "docUrl": "https://docs.astro.build/en/basics/deploy-your-site/",
+    "docUrl": "https://docs.astro.build/en/guides/deploy/",
     "topics": [
       "deployment",
       "ssr-and-adapters"
@@ -5034,7 +5036,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Standalone Node 适配器发出可运行的服务端进程。",
-    "docUrl": "https://docs.astro.build/en/guides/server-rendering/",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
     "topics": [
       "ssr-and-adapters",
       "deployment"
@@ -5052,7 +5054,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "选择加入的预渲染是 server 输出项目中的混合机制。",
-    "docUrl": "https://docs.astro.build/en/guides/server-rendering/",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
     "topics": [
       "ssr-and-adapters"
     ]
@@ -5069,7 +5071,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "服务端会话以服务端存储补充 cookie。",
-    "docUrl": "https://docs.astro.build/en/guides/server-rendering/",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
     "topics": [
       "ssr-and-adapters",
       "astro-apis"
@@ -5105,7 +5107,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "MDX 岛屿遵循与 .astro 岛屿相同的集成要求。",
-    "docUrl": "https://docs.astro.build/en/guides/mdx/",
+    "docUrl": "https://docs.astro.build/en/guides/markdown-content/",
     "topics": [
       "markdown-and-mdx",
       "client-directives"
@@ -5246,7 +5248,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "类型检查是你接入 CI 以捕获契约错误的关卡。",
-    "docUrl": "https://docs.astro.build/en/basics/astro-with-typescript/",
+    "docUrl": "https://docs.astro.build/en/guides/typescript/",
     "topics": [
       "typescript",
       "configuration"
@@ -5268,6 +5270,3545 @@ export const questions = [
     "topics": [
       "routing",
       "ssr-and-adapters"
+    ]
+  },
+  {
+    "id": 301,
+    "type": "theoretical",
+    "question": "当 userInput 包含 '<script>alert(1)</script>' 时，为什么在模板中渲染 {userInput} 是安全的？",
+    "options": [
+      "Astro 在沙箱中执行它",
+      "Astro 从模板中去掉所有尖括号",
+      "插值表达式会作为文本转义，这与插入原始 HTML 的 set:html 不同",
+      "frontmatter 会自动净化字符串"
+    ],
+    "correctIndex": 2,
+    "explanation": "普通表达式会以转义文本形式插入，因此标记字符会原样显示。只有 set:html 等指令才是有意插入原始 HTML。",
+    "docUrl": "https://docs.astro.build/en/basics/astro-syntax/",
+    "topics": [
+      "components",
+      "astro-apis"
+    ]
+  },
+  {
+    "id": 302,
+    "type": "theoretical",
+    "question": "为什么 .astro 中服务器渲染的列表标记通常不需要给每项加 key prop？",
+    "options": [
+      "Astro 在服务器上把模板编译成 HTML，而不是协调客户端虚拟 DOM，因此不需要 React 风格的列表 key",
+      "Astro 会暗中添加 key 并对重复项发出警告",
+      "只有超过 100 项时才需要 key",
+      "每个映射的元素都必须是 Web 组件"
+    ],
+    "correctIndex": 0,
+    "explanation": "map 在渲染时运行并输出现成的 HTML。key 解决的是客户端列表协调问题，而纯 .astro 渲染并不执行这种协调。",
+    "docUrl": "https://docs.astro.build/en/basics/astro-components/",
+    "topics": [
+      "components"
+    ]
+  },
+  {
+    "id": 303,
+    "type": "theoretical",
+    "question": "从 Astro.params 读取 [id] 这类路由段的值是什么类型？",
+    "options": [
+      "Astro 自动解析的数字",
+      "当该段为数字时是一个对象",
+      "在路由器转换之前是 undefined",
+      "字符串，即使 URL 段看起来像数字，因此做算术运算时要显式转换"
+    ],
+    "correctIndex": 3,
+    "explanation": "URL 段是字符串。/42 的 Astro.params.id 是 '42'，这会影响严格比较和算术运算。",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "astro-apis",
+      "routing"
+    ]
+  },
+  {
+    "id": 304,
+    "type": "theoretical",
+    "question": "如果 .astro frontmatter 在页面渲染时抛出错误，会发生什么？",
+    "options": [
+      "Astro 静默渲染没有该变量的页面",
+      "渲染/构建失败，错误会出现在开发错误覆盖层或构建日志中，而不是生成页面",
+      "Astro 在客户端重试 frontmatter",
+      "只有样式会被省略"
+    ],
+    "correctIndex": 1,
+    "explanation": "frontmatter 是普通服务器代码，必须先执行完成模板才能渲染。未捕获的抛出会中止该次渲染或构建。",
+    "docUrl": "https://docs.astro.build/en/basics/astro-syntax/",
+    "topics": [
+      "components"
+    ]
+  },
+  {
+    "id": 305,
+    "type": "theoretical",
+    "question": "哪些文件夹对 Astro 本身有特殊意义，而不只是约定？",
+    "options": [
+      "src/layouts/ 和 src/utils/",
+      "src/pages/（路由）和 src/content/（集合），而 src/components/ 和 src/layouts/ 只是约定位置",
+      "public/ 和 src/styles/",
+      "只有 src/components/ 和 src/pages/"
+    ],
+    "correctIndex": 1,
+    "explanation": "Astro 对 pages 和 content 有特殊处理。components 和 layouts 可以放在任何可导入的位置，它们的标准文件夹是项目约定。",
+    "docUrl": "https://docs.astro.build/en/basics/project-structure/",
+    "topics": [
+      "project-structure",
+      "routing"
+    ]
+  },
+  {
+    "id": 306,
+    "type": "theoretical",
+    "question": "构建时 public/ 中的文件如何处理？",
+    "options": [
+      "自动压缩并生成带哈希的文件名",
+      "作为 JavaScript 模块导入",
+      "转换为 .astro 组件",
+      "原样复制到输出的站点根目录，不经处理、不加哈希、也不优化"
+    ],
+    "correctIndex": 3,
+    "explanation": "public/ 中的文件绕过处理管线并按原样提供，这对 robots.txt 或 favicon 很方便，但没有任何优化。",
+    "docUrl": "https://docs.astro.build/en/basics/project-structure/",
+    "topics": [
+      "project-structure",
+      "images-and-assets"
+    ]
+  },
+  {
+    "id": 307,
+    "type": "theoretical",
+    "question": "src/pages/blog/index.astro 创建了哪条路由？",
+    "options": [
+      "/blog，即博客版块的索引",
+      "/blog/index，作为一个可见的额外段",
+      "/index",
+      "在添加重定向之前没有路由"
+    ],
+    "correctIndex": 0,
+    "explanation": "索引文件代表其所在目录，因此 blog/index.astro 就是 /blog 路由。",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "routing",
+      "project-structure"
+    ]
+  },
+  {
+    "id": 308,
+    "type": "theoretical",
+    "question": "src/pages/post/[slug].astro 与 src/pages/post/[slug]/index.astro 是什么关系？",
+    "options": [
+      "它们生成不同的 URL 深度",
+      "Astro 只允许嵌套形式",
+      "两者定义同一条 /post/<slug> 路由，因此一个项目应统一选用一种",
+      "嵌套形式会创建一个自动子路由"
+    ],
+    "correctIndex": 2,
+    "explanation": "以该段命名文件与该段的索引文件解析为同一个 URL。两者并用会是冲突的重复定义。",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "routing"
+    ]
+  },
+  {
+    "id": 309,
+    "type": "theoretical",
+    "question": "Astro 中布局可以导入并包裹另一个布局吗？",
+    "options": [
+      "不可以，只允许一层布局",
+      "只在 Markdown 页面中可以",
+      "只有设置特殊配置标志才可以",
+      "可以，布局是普通组件，因此组合和嵌套布局与嵌套任何组件一样工作"
+    ],
+    "correctIndex": 3,
+    "explanation": "布局是带有 frontmatter、props 和通常一个 slot 的组件。它可以导入基础布局，并把自己的 slot 放进外层布局的 slot 中。",
+    "docUrl": "https://docs.astro.build/en/basics/layouts/",
+    "topics": [
+      "layouts",
+      "components"
+    ]
+  },
+  {
+    "id": 310,
+    "type": "theoretical",
+    "question": "布局要生效，Astro 是否要求存在 src/layouts/？",
+    "options": [
+      "是的，它之外的布局会被忽略",
+      "不是，它只是约定文件夹，放在任何可导入位置的布局只要页面导入它就能工作",
+      "仅 SSR 项目要求",
+      "仅在使用 Markdown 时要求"
+    ],
+    "correctIndex": 1,
+    "explanation": "Astro 按导入路径（或 Markdown frontmatter 的 layout 路径）解析布局，而不是扫描强制规定的 layouts 文件夹。",
+    "docUrl": "https://docs.astro.build/en/basics/project-structure/",
+    "topics": [
+      "layouts",
+      "project-structure"
+    ]
+  },
+  {
+    "id": 311,
+    "type": "theoretical",
+    "question": "来自不同框架的孤岛（islands）能在同一个 Astro 页面上共存，是什么意思？",
+    "options": [
+      "它们共享一棵 React 状态树",
+      "它们都必须转换为 .astro 组件",
+      "每个孤岛用自己的框架运行时独立水合，因此 React 小部件和 Vue 小部件可以并排放置",
+      "每页只有一个孤岛会被水合"
+    ],
+    "correctIndex": 2,
+    "explanation": "孤岛是状态隔离的独立交互区域。Astro 支持在单个页面上混用多个框架集成。",
+    "docUrl": "https://docs.astro.build/en/concepts/islands/",
+    "topics": [
+      "islands-and-hydration",
+      "client-directives"
+    ]
+  },
+  {
+    "id": 312,
+    "type": "theoretical",
+    "question": "client:idle 如何决定何时水合？",
+    "options": [
+      "它等待浏览器空闲（requestIdleCallback，并有超时回退），而不是在加载时立即水合",
+      "只有元素进入视口时才水合",
+      "没有点击就永远不水合",
+      "在任何 HTML 被解析之前水合"
+    ],
+    "correctIndex": 0,
+    "explanation": "client:idle 把非关键的水合推迟到空闲时段，减少与页面初始渲染的争抢。",
+    "docUrl": "https://docs.astro.build/en/reference/directives-reference/",
+    "topics": [
+      "client-directives"
+    ]
+  },
+  {
+    "id": 313,
+    "type": "theoretical",
+    "question": "哪个客户端指令的水合优先级最早？",
+    "options": [
+      "client:load，它在页面加载后就尽快水合",
+      "client:visible",
+      "client:idle",
+      "client:media"
+    ],
+    "correctIndex": 0,
+    "explanation": "client:load 适用于首屏、应立即工作的交互元素；idle 和 visible 则有意推迟水合。",
+    "docUrl": "https://docs.astro.build/en/reference/directives-reference/",
+    "topics": [
+      "client-directives",
+      "islands-and-hydration"
+    ]
+  },
+  {
+    "id": 314,
+    "type": "theoretical",
+    "question": "在 Content Layer API 中，loader 起什么作用？",
+    "options": [
+      "监视开发服务器的文件变化",
+      "把 Markdown 渲染为 HTML 字符串",
+      "从某个来源（文件、glob 或远程 API）填充内容存储，之后用 getCollection/getEntry 统一读取条目",
+      "把内容集合编译为 React 组件"
+    ],
+    "correctIndex": 2,
+    "explanation": "loader 把各个来源归一化到存储中。页面代码随后查询条目，无需关心它们来自磁盘还是 CMS。",
+    "docUrl": "https://docs.astro.build/en/guides/content-collections/",
+    "topics": [
+      "content-collections",
+      "data-fetching"
+    ]
+  },
+  {
+    "id": 315,
+    "type": "theoretical",
+    "question": "内容模式中的 reference() 提供什么？",
+    "options": [
+      "插入到条目中的原始 HTML 链接",
+      "到另一集合中条目的类型化关系，并按该集合的 id 校验",
+      "自动删除被引用的条目",
+      "在磁盘上再复制一份被引用的文件"
+    ],
+    "correctIndex": 1,
+    "explanation": "reference('author') 把一个字段类型化为指向某个作者条目，这样 getEntry 可以解析它，拼写错误也会在校验时失败。",
+    "docUrl": "https://docs.astro.build/en/guides/content-collections/",
+    "topics": [
+      "content-collections",
+      "typescript"
+    ]
+  },
+  {
+    "id": 316,
+    "type": "theoretical",
+    "question": "为什么 .mdx 文件可以嵌入 <Counter client:load />，而普通 .md 页面不可以？",
+    "options": [
+      "纯 Markdown 文件只在服务器上渲染，无法解析导入",
+      "Astro 禁止所有 Markdown 内容出现组件",
+      "MDX 用页面管线处理，Markdown 文件是图片",
+      "MDX 支持在内容中使用 ESM 导入和 JSX 表达式，而 .md 不支持组件或导入"
+    ],
+    "correctIndex": 3,
+    "explanation": "MDX 把内容编译为类似组件的模块，因此导入和客户端指令都能工作。Markdown 内容只支持标记、frontmatter 和布局。",
+    "docUrl": "https://docs.astro.build/en/guides/markdown-content/",
+    "topics": [
+      "markdown-and-mdx",
+      "client-directives"
+    ]
+  },
+  {
+    "id": 317,
+    "type": "theoretical",
+    "question": "在 frontmatter 中用两个相互独立的顺序 await 调用两个 API，会导致什么？",
+    "options": [
+      "两个请求会自动并行运行",
+      "Astro 会拒绝构建",
+      "请求瀑布（fetch waterfall）：第二个请求只有在第一个完成后才开始，两者的延迟相加",
+      "浏览器会预取第二个 URL"
+    ],
+    "correctIndex": 2,
+    "explanation": "相互独立的请求可以用 Promise.all 同时启动，这样总等待时间更接近较慢的那个请求，而不是两者之和。",
+    "docUrl": "https://docs.astro.build/en/guides/data-fetching/",
+    "topics": [
+      "data-fetching"
+    ]
+  },
+  {
+    "id": 318,
+    "type": "theoretical",
+    "question": "在构建时 fetch 后调用 await res.json() 之前，做什么检查能让失败更清楚？",
+    "options": [
+      "假设 404 仍会返回理想数据",
+      "检查 res.ok，在状态不成功时抛出描述性错误",
+      "把所有内容都包在 set:html 中",
+      "去掉 await，让错误在上游暴露"
+    ],
+    "correctIndex": 1,
+    "explanation": "fetch 即使遇到 HTTP 错误也会 resolve。检查 res.ok 能把静默的数据形状问题变成明确的构建或运行时错误，并指出失败的 URL 或状态。",
+    "docUrl": "https://docs.astro.build/en/guides/data-fetching/",
+    "topics": [
+      "data-fetching",
+      "configuration"
+    ]
+  },
+  {
+    "id": 319,
+    "type": "theoretical",
+    "question": "在 .astro 组件中使用 '<style lang=\"scss\">' 需要什么？",
+    "options": [
+      "安装匹配的 Sass 预处理器包，以便 Vite 能编译作用域样式",
+      "把 output 设为 server",
+      "永远只允许纯 CSS",
+      "把样式加到 public/"
+    ],
+    "correctIndex": 0,
+    "explanation": "Astro 通过 Vite 处理样式。Sass（或 Less/Stylus）支持需要安装其包；纯 CSS 则不需要额外东西。",
+    "docUrl": "https://docs.astro.build/en/guides/styling/",
+    "topics": [
+      "styling"
+    ]
+  },
+  {
+    "id": 320,
+    "type": "theoretical",
+    "question": "在作用域样式块中，'<style is:global>' 与 ':global(...)' 有什么区别？",
+    "options": [
+      "两者相同，在任何地方都可互换",
+      ":global 只用于媒体查询",
+      "is:global 会远程加载 CSS",
+      "is:global 让整个块取消作用域，而 :global(...) 只让被包裹的选择器取消作用域"
+    ],
+    "correctIndex": 3,
+    "explanation": "is:global 让该样式标签中的每条规则都成为全局。:global(selector) 保持其余规则有作用域，只把那个选择器公开为全局。",
+    "docUrl": "https://docs.astro.build/en/guides/styling/",
+    "topics": [
+      "styling",
+      "components"
+    ]
+  },
+  {
+    "id": 321,
+    "type": "theoretical",
+    "question": "单个 Image 的 srcset 不容易做到时，Picture 的按来源媒体能力让你能做什么？",
+    "options": [
+      "通过把来源与媒体查询匹配，在不同断点提供不同的裁剪/美术方向",
+      "免除 alt 文本的需要",
+      "让远程图片无需尺寸",
+      "把图片变成组件插槽"
+    ],
+    "correctIndex": 0,
+    "explanation": "Picture 的每个来源可以各自携带媒体条件和裁剪，因此移动端和桌面端可以显示构图不同的美术图，而不只是同一张图的缩放版本。",
+    "docUrl": "https://docs.astro.build/en/guides/images/",
+    "topics": [
+      "images-and-assets"
+    ]
+  },
+  {
+    "id": 322,
+    "type": "theoretical",
+    "question": "同一页面内 transition:name 的值有什么约束？",
+    "options": [
+      "名称必须为空才能动画",
+      "每个名称在页面内应唯一，因为重复的视图过渡名称在导航时会冲突",
+      "名称必须与文件名匹配",
+      "整个站点只允许一个过渡名称"
+    ],
+    "correctIndex": 1,
+    "explanation": "名称是跨页面共享的元素标识。同一页面有重名会使匹配变得含糊，过渡时可能中断或发出警告。",
+    "docUrl": "https://docs.astro.build/en/guides/view-transitions/",
+    "topics": [
+      "view-transitions"
+    ]
+  },
+  {
+    "id": 323,
+    "type": "theoretical",
+    "question": "i18n 路由回退（例如 fallback: { fr: 'en' }）做什么？",
+    "options": [
+      "自动翻译页面文本",
+      "把每个访客重定向到英文",
+      "去掉默认语言环境前缀",
+      "当请求的语言环境版本缺失时提供回退语言环境的页面，而不是 404"
+    ],
+    "correctIndex": 3,
+    "explanation": "回退把某语言环境映射到另一语言环境的内容（当自身页面不存在时），避免部分翻译的站点出现 404。",
+    "docUrl": "https://docs.astro.build/en/guides/internationalization/",
+    "topics": [
+      "i18n",
+      "routing"
+    ]
+  },
+  {
+    "id": 324,
+    "type": "theoretical",
+    "question": "为什么 accept: 'form' 的 action 在禁用 JavaScript 时仍能工作？",
+    "options": [
+      "它只在客户端渲染",
+      "表单不能与 action 一起使用",
+      "表单 POST 到 action 端点，Astro 无需客户端 JavaScript 就能处理表单数据、校验和重定向",
+      "浏览器把处理函数当作内联脚本执行"
+    ],
+    "correctIndex": 2,
+    "explanation": "表单 action 友好于渐进增强：浏览器正常提交，服务器负责校验和响应，有没有 JS 都一样。",
+    "docUrl": "https://docs.astro.build/en/guides/actions/",
+    "topics": [
+      "server-actions"
+    ]
+  },
+  {
+    "id": 325,
+    "type": "theoretical",
+    "question": "为什么 action 处理函数中要抛出带 code 的 ActionError 而不是普通 Error？",
+    "options": [
+      "普通错误会被转换为成功的空响应",
+      "Astro 在构建时拒绝普通错误",
+      "ActionError 把类型化的 code 和消息带回调用方，而意外的普通错误只会显示为通用服务器错误",
+      "ActionError 会禁用模式校验"
+    ],
+    "correctIndex": 2,
+    "explanation": "UNAUTHORIZED 或 BAD_REQUEST 等 ActionError code 让调用方能精确反应，例如在 401 式情况下显示“登录”。",
+    "docUrl": "https://docs.astro.build/en/guides/actions/",
+    "topics": [
+      "server-actions",
+      "astro-apis"
+    ]
+  },
+  {
+    "id": 326,
+    "type": "theoretical",
+    "question": "端点在返回内容上与 .astro 页面有何不同？",
+    "options": [
+      "端点处理函数针对一个请求返回 Response（数据、文本、JSON、XML），而不是把组件模板渲染为 HTML",
+      "端点总是返回 HTML 页面",
+      "端点不能按文件路径路由",
+      "端点只能在浏览器中运行"
+    ],
+    "correctIndex": 0,
+    "explanation": "src/pages 下导出 HTTP 处理函数的文件就是端点。它们为 API、订阅源和下载构造原始响应，而不是渲染标记。",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "endpoints"
+    ]
+  },
+  {
+    "id": 327,
+    "type": "theoretical",
+    "question": "一个端点如何同时服务 JSON 和 HTML 客户端？",
+    "options": [
+      "导出两个同路由的文件",
+      "在处理函数内检查 Accept 等请求头，并返回匹配的内容协商格式 Response",
+      "把所有页面的 output 都设为 server",
+      "Astro 自动把一个 Response 转换为两种格式"
+    ],
+    "correctIndex": 1,
+    "explanation": "处理函数会收到 Request，因此可以根据 Accept 等请求头或查询参数分支，返回合适的响应体和 Content-Type。",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "endpoints",
+      "astro-apis"
+    ]
+  },
+  {
+    "id": 328,
+    "type": "theoretical",
+    "question": "在其他方面为静态的 Astro 项目中，某个页面的 export const prerender = false 起什么作用？",
+    "options": [
+      "它把该页面从构建中删除",
+      "它让页面只在客户端运行",
+      "它禁用该页面的 TypeScript 检查",
+      "它让该页面选择按需服务器渲染，需要适配器来提供服务"
+    ],
+    "correctIndex": 3,
+    "explanation": "每页 prerender = false 表示在请求时渲染。纯静态部署没有服务器来运行它，除非适配器提供了一个。",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "ssr-and-adapters",
+      "routing"
+    ]
+  },
+  {
+    "id": 329,
+    "type": "theoretical",
+    "question": "为什么两个访客从同一个 SSR 页面收到不同的 HTML？",
+    "options": [
+      "静态页面会对每位访客随机化",
+      "frontmatter 按请求运行，因此可以根据该请求的 cookie、请求头、用户或查询数据分支",
+      "浏览器会任意改写服务器 HTML",
+      "Astro 永久全局缓存每个 SSR 响应"
+    ],
+    "correctIndex": 1,
+    "explanation": "服务器渲染的页面每次请求都执行，因此个性化和鉴权检查可以按访客改变输出。",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "ssr-and-adapters",
+      "data-fetching"
+    ]
+  },
+  {
+    "id": 330,
+    "type": "theoretical",
+    "question": "改动 astro.config.mjs 后，通常必须发生什么，运行中的开发服务器才会采用新配置？",
+    "options": [
+      "什么都不用做，配置会在每次请求时重新读取",
+      "只需刷新被改动的页面",
+      "浏览器必须清除所有 cookie",
+      "重启开发服务器，因为 Astro 在启动时加载配置"
+    ],
+    "correctIndex": 3,
+    "explanation": "output、integrations、base 和 i18n 等配置在服务器启动时读取，因此重启即可应用新设置。",
+    "docUrl": "https://docs.astro.build/en/reference/configuration-reference/",
+    "topics": [
+      "configuration"
+    ]
+  },
+  {
+    "id": 331,
+    "type": "theoretical",
+    "question": "astro.config 中的 server.host 和 server.port 控制什么？",
+    "options": [
+      "开发/预览服务器的主机绑定和端口，例如用 host: true 对网络公开",
+      "生产 CDN 域名",
+      "SSR 的数据库连接",
+      "仅 TypeScript 服务器"
+    ],
+    "correctIndex": 0,
+    "explanation": "这些选项配置本地开发和预览服务器。指定主机或 host: true 会改变服务器在 localhost 之外是否可达。",
+    "docUrl": "https://docs.astro.build/en/reference/configuration-reference/",
+    "topics": [
+      "configuration"
+    ]
+  },
+  {
+    "id": 332,
+    "type": "theoretical",
+    "question": "astro sync 生成或刷新什么？",
+    "options": [
+      "dist/ 输出文件夹",
+      "package.json 中的生产依赖",
+      "自动生成的 .astro 类型声明（类型和 env/props 辅助），由 dev/build/check 自动运行",
+      "每个集成的锁文件条目"
+    ],
+    "correctIndex": 2,
+    "explanation": "astro sync 更新自动生成的类型（如内容集合类型），让编辑器和 astro check 能理解项目。它通常会自动运行。",
+    "docUrl": "https://docs.astro.build/en/guides/typescript/",
+    "topics": [
+      "typescript",
+      "configuration"
+    ]
+  },
+  {
+    "id": 333,
+    "type": "theoretical",
+    "question": "frontmatter 中 import type { Post } from '../types' 这类纯类型导入会怎样？",
+    "options": [
+      "它会作为 JSON 模块发送到浏览器",
+      "Astro 把它渲染为组件",
+      "它在请求时运行被导入的文件",
+      "该导入因只携带类型而在构建时被擦除，不产生运行时代码"
+    ],
+    "correctIndex": 3,
+    "explanation": "纯类型导入只供检查器使用，会被编译器完全擦除，因此运行时零成本。",
+    "docUrl": "https://docs.astro.build/en/guides/typescript/",
+    "topics": [
+      "typescript"
+    ]
+  },
+  {
+    "id": 334,
+    "type": "theoretical",
+    "question": "纯静态 Astro 部署需要什么运行时？",
+    "options": [
+      "除提供 dist/ 的静态文件主机外什么都不需要，因为页面和端点已在构建时渲染",
+      "一个长时间运行的 Node 服务器进程",
+      "每次请求都用边缘函数",
+      "在 astro.config 中配置的数据库连接池"
+    ],
+    "correctIndex": 0,
+    "explanation": "静态输出是完成态的 HTML 和资源。任何静态主机或 CDN 都能提供它们，无需按请求执行 Astro 代码。",
+    "docUrl": "https://docs.astro.build/en/guides/deploy/",
+    "topics": [
+      "deployment"
+    ]
+  },
+  {
+    "id": 335,
+    "type": "theoretical",
+    "question": "为什么 dist/_astro 下构建出的资源可以激进地缓存？",
+    "options": [
+      "Astro 第一次构建后就永不改变它们",
+      "文件名包含内容哈希，内容变化时新构建会产生新 URL",
+      "它们只从内存提供",
+      "浏览器默认忽略 JavaScript 缓存"
+    ],
+    "correctIndex": 1,
+    "explanation": "带哈希的资源名让主机可以发送长缓存期：变化的内容以新 URL 到达，未变化的资源继续留在缓存中。",
+    "docUrl": "https://docs.astro.build/en/guides/deploy/",
+    "topics": [
+      "deployment",
+      "configuration"
+    ]
+  },
+  {
+    "id": 336,
+    "type": "theoretical",
+    "question": "React hooks 在 Astro 项目中应放在哪里？",
+    "options": [
+      ".astro frontmatter 内",
+      "框架组件孤岛内，而不是没有客户端组件生命周期的普通 .astro 组件里",
+      "<style is:global> 块内",
+      "astro.config integrations 内"
+    ],
+    "correctIndex": 1,
+    "explanation": ".astro 组件只在服务器上渲染一次。hooks 和客户端状态位于水合为孤岛的框架组件中。",
+    "docUrl": "https://docs.astro.build/en/basics/astro-components/",
+    "topics": [
+      "components",
+      "islands-and-hydration"
+    ]
+  },
+  {
+    "id": 337,
+    "type": "theoretical",
+    "question": "SSR frontmatter 中用 Astro.cookies API 如何读取 cookie 值？",
+    "options": [
+      "Astro.cookies.get('theme')?.value 返回 cookie 值对象的 value，不存在时为 undefined",
+      "frontmatter 中的 document.cookie",
+      "Astro.params.theme",
+      "服务器上的 localStorage.getItem('theme')"
+    ],
+    "correctIndex": 0,
+    "explanation": "Astro.cookies.get 返回一个 cookie 对象，其 .value 是解码后的字符串。服务器上没有 document 或 localStorage。",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "astro-apis",
+      "ssr-and-adapters"
+    ]
+  },
+  {
+    "id": 338,
+    "type": "theoretical",
+    "question": "访问没有后续段的 /docs 时，src/pages/docs/[...slug].astro 的 Astro.params.slug 是什么？",
+    "options": [
+      "空路由必须在页面运行前 404",
+      "总是空字符串",
+      "undefined，因为 rest 参数匹配了零个段",
+      "字面文本 '[...slug]'"
+    ],
+    "correctIndex": 2,
+    "explanation": "rest 参数可以匹配零个段。此时 Astro.params.slug 为 undefined，页面常用 ?? '' 给它默认值。",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "routing",
+      "astro-apis"
+    ]
+  },
+  {
+    "id": 339,
+    "type": "theoretical",
+    "question": ".mdx 页面中 frontmatter 布局如何工作？",
+    "options": [
+      "MDX 完全忽略布局",
+      "layout 属性（或导出的 layout）把编译后的 MDX 内容包进给定的 .astro 布局组件",
+      "布局只能是 React 组件",
+      "MDX 中的布局只适用于图片"
+    ],
+    "correctIndex": 1,
+    "explanation": "MDX 页面与 Markdown 页面一样支持布局包裹，MDX 输出会被放进布局的 slot 中。",
+    "docUrl": "https://docs.astro.build/en/guides/markdown-content/",
+    "topics": [
+      "markdown-and-mdx",
+      "layouts"
+    ]
+  },
+  {
+    "id": 340,
+    "type": "theoretical",
+    "question": "编写了插入标记（slotted markup）的组件的作用域样式适用于谁？",
+    "options": [
+      "只适用于接收布局自身的元素",
+      "不适用于任何元素，因为 slot 内容没有样式",
+      "只适用于子组件文件内部的元素",
+      "适用于编写了该插入元素的页面组件，因为作用域跟随标记的编写位置"
+    ],
+    "correctIndex": 3,
+    "explanation": "作用域样式附着于在该组件中编写的标记。传进子组件 slot 的内容由父级编写，因此父级的作用域规则为它设置样式。",
+    "docUrl": "https://docs.astro.build/en/guides/styling/",
+    "topics": [
+      "styling",
+      "components",
+      "layouts"
+    ]
+  },
+  {
+    "id": 341,
+    "type": "theoretical",
+    "question": "Image 组件中 inferSize 对远程图片起什么作用？",
+    "options": [
+      "缩小 CDN 上的原文件",
+      "从文件名猜尺寸",
+      "在未给出宽高时获取远程图片来推断其固有宽高，避免构建错误",
+      "从输出中去掉 width/height 属性"
+    ],
+    "correctIndex": 2,
+    "explanation": "远程图片除非设置了 inferSize，否则需要显式给出 width 和 height；设置后 Astro 会请求图片元数据来得知其尺寸。",
+    "docUrl": "https://docs.astro.build/en/guides/images/",
+    "topics": [
+      "images-and-assets",
+      "data-fetching"
+    ]
+  },
+  {
+    "id": 342,
+    "type": "theoretical",
+    "question": "ClientRouter 在导航时如何处理滚动位置？",
+    "options": [
+      "总是整页重载",
+      "新导航时滚动到顶部，前进/后退历史条目则恢复之前的位置",
+      "完全禁用滚动",
+      "滚动只由适配器处理"
+    ],
+    "correctIndex": 1,
+    "explanation": "路由器模仿浏览器熟悉的行为：新链接从顶部开始，历史导航回到用户离开该页时的位置。",
+    "docUrl": "https://docs.astro.build/en/guides/view-transitions/",
+    "topics": [
+      "view-transitions",
+      "routing"
+    ]
+  },
+  {
+    "id": 343,
+    "type": "theoretical",
+    "question": "设置 prefixDefaultLocale: false 后，内部语言环境链接应如何构建？",
+    "options": [
+      "在每个链接上硬编码 /en/",
+      "语言环境之间永不互链",
+      "总是使用绝对生产 URL",
+      "使用 getRelativeLocaleUrl 等辅助函数，使默认语言环境不带前缀、其他语言环境前缀正确"
+    ],
+    "correctIndex": 3,
+    "explanation": "硬编码前缀会在路由策略改变时出错。语言环境辅助函数构建的 URL 与配置的 prefixDefaultLocale 设置匹配。",
+    "docUrl": "https://docs.astro.build/en/guides/internationalization/",
+    "topics": [
+      "i18n",
+      "routing"
+    ]
+  },
+  {
+    "id": 344,
+    "type": "theoretical",
+    "question": "sitemap.xml.ts 端点的典型静态用途是什么？",
+    "options": [
+      "在构建时根据已知路由或集合条目生成站点地图 XML 响应",
+      "存储用户密码",
+      "水合 React 组件",
+      "替代 404 页面"
+    ],
+    "correctIndex": 0,
+    "explanation": "端点可以返回带正确 Content-Type 的生成 XML，在静态站点上为爬虫列出预渲染的 URL。",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "endpoints",
+      "deployment"
+    ]
+  },
+  {
+    "id": 345,
+    "type": "theoretical",
+    "question": "SSR 中间件中返回 next()（或 await 它）起什么作用？",
+    "options": [
+      "以空响应结束请求",
+      "继续到匹配的页面、端点或 action 处理函数，并可让中间件检查或修改响应",
+      "重定向到首页",
+      "永久跳过所有后续中间件和渲染"
+    ],
+    "correctIndex": 1,
+    "explanation": "next() 把控制权向后传递。中间件自己返回 Response 会短路，而调用 next() 则让处理函数生成响应。",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "ssr-and-adapters",
+      "astro-apis"
+    ]
+  },
+  {
+    "id": 346,
+    "type": "theoretical",
+    "question": "Astro 的预取（prefetch）功能对普通链接做什么？",
+    "options": [
+      "在浏览器中执行被链接页面的 frontmatter",
+      "阻塞导航直到所有资源加载完",
+      "在点击前预取被链接的页面/资源（可通过 prefetch 配置或 data-astro-prefetch 配置），让导航感觉即时",
+      "只在 ClientRouter 页面上工作"
+    ],
+    "correctIndex": 2,
+    "explanation": "预取在点击前在后台获取目标页面。它可以在配置中启用，也可逐链接选择开启，与视图过渡相互独立。",
+    "docUrl": "https://docs.astro.build/en/reference/configuration-reference/",
+    "topics": [
+      "configuration",
+      "routing"
+    ]
+  },
+  {
+    "id": 347,
+    "type": "theoretical",
+    "question": "astro build 已通过时，为什么还要在 CI 中运行 astro check？",
+    "options": [
+      "build 优化图片，check 不优化",
+      "check 会自动部署预览",
+      "build 需要开发服务器",
+      "打包器只擦除类型而不校验类型，因此类型错误可以让 build 通过却让 astro check 失败"
+    ],
+    "correctIndex": 3,
+    "explanation": "astro build 通过擦除类型来转译 TypeScript。astro check 才会对 frontmatter、props 和配置做真正的类型检查。",
+    "docUrl": "https://docs.astro.build/en/guides/typescript/",
+    "topics": [
+      "typescript",
+      "configuration"
+    ]
+  },
+  {
+    "id": 348,
+    "type": "theoretical",
+    "question": "Node 独立（standalone）适配器构建产生什么，而静态构建不产生？",
+    "options": [
+      "只有 HTML 文件，没有服务器代码",
+      "一个可运行的服务器入口（例如 dist/server/entry.mjs），必须用 Node 启动来处理请求",
+      "移动应用包",
+      "没有 HTML 的纯客户端 JavaScript 包"
+    ],
+    "correctIndex": 1,
+    "explanation": "独立 SSR 输出是一个你来启动的服务器。它在 Node 下按需渲染页面并运行端点和 action。",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "deployment",
+      "ssr-and-adapters"
+    ]
+  },
+  {
+    "id": 349,
+    "type": "theoretical",
+    "question": "水合孤岛在 JavaScript 运行之前通常显示什么？",
+    "options": [
+      "什么都不显示，服务器为所有孤岛输出空占位符",
+      "页面空白直到水合完成",
+      "只有错误消息",
+      "框架组件的服务器渲染 HTML，在交互附加前已经看起来正确"
+    ],
+    "correctIndex": 3,
+    "explanation": "没有 client:only 的框架组件先被服务器渲染为 HTML。水合随后把行为附加到已有标记上。",
+    "docUrl": "https://docs.astro.build/en/concepts/islands/",
+    "topics": [
+      "islands-and-hydration"
+    ]
+  },
+  {
+    "id": 350,
+    "type": "theoretical",
+    "question": "一个 Astro 组件实例可以携带多少个客户端指令？",
+    "options": [
+      "你列多少个就有多少个，最后一个总会静默生效",
+      "恰好两个，一个用于加载、一个用于可见性",
+      "每个组件实例一种水合策略，按它应在何处、何时变得可交互来选择",
+      "客户端指令只允许用于 .astro 组件"
+    ],
+    "correctIndex": 2,
+    "explanation": "每次使用只取一个指令，如 client:load 或 client:visible。按放置位置选对指令可避免比需要更早地发出 JS。",
+    "docUrl": "https://docs.astro.build/en/reference/directives-reference/",
+    "topics": [
+      "client-directives",
+      "islands-and-hydration"
+    ]
+  },
+  {
+    "id": 351,
+    "type": "practical",
+    "question": "给定\n\n```\nconst name = undefined;\n```\n\n和 <p>{name ?? 'Guest'}</p>，渲染出什么？",
+    "options": [
+      "<p>Guest</p>",
+      "<p>undefined</p>",
+      "<p></p> 并伴随构建错误",
+      "<p>null</p>"
+    ],
+    "correctIndex": 0,
+    "explanation": "空值合并运算符在 name 为 undefined 时替换为 'Guest'，该字符串被渲染进段落。",
+    "docUrl": "https://docs.astro.build/en/basics/astro-syntax/",
+    "topics": [
+      "components"
+    ]
+  },
+  {
+    "id": 352,
+    "type": "practical",
+    "question": "给定\n\n```\nconst user = null;\n```\n\n和 <p>{user ? user.name : 'Anonymous'}</p>，显示什么？",
+    "options": [
+      "访问 user.name 时报错",
+      "Anonymous",
+      "null",
+      "空段落"
+    ],
+    "correctIndex": 1,
+    "explanation": "三元条件对 null 为假，因此渲染 else 分支的 'Anonymous'，user.name 根本不会被求值。",
+    "docUrl": "https://docs.astro.build/en/basics/astro-syntax/",
+    "topics": [
+      "components"
+    ]
+  },
+  {
+    "id": 353,
+    "type": "practical",
+    "question": "frontmatter 读取 const { pathname } = Astro.url;，模板在访问 /pricing 时显示 <span>{pathname}</span>。出现什么？",
+    "options": [
+      "https://example.com/pricing",
+      "没有斜杠的 pricing",
+      "/pricing",
+      "undefined"
+    ],
+    "correctIndex": 2,
+    "explanation": "Astro.url 是 URL 对象，pathname 是其路径部分，因此访客看到的是 '/pricing'。",
+    "docUrl": "https://docs.astro.build/en/reference/api-reference/",
+    "topics": [
+      "astro-apis",
+      "routing"
+    ]
+  },
+  {
+    "id": 354,
+    "type": "practical",
+    "question": "public/favicon.svg 存在，布局写了 <link rel='icon' href='/favicon.svg' />。浏览器请求什么？",
+    "options": [
+      "/_astro/ 下的带哈希资源",
+      "开发源码树中的 /src/favicon.svg",
+      "什么都不请求，public 文件需要先 JS 导入",
+      "/favicon.svg，因为 public/ 文件被复制到站点根目录"
+    ],
+    "correctIndex": 3,
+    "explanation": "public/ 内容原封不动映射到根目录，因此 favicon.svg 在开发和构建输出中都由 /favicon.svg 提供。",
+    "docUrl": "https://docs.astro.build/en/basics/project-structure/",
+    "topics": [
+      "project-structure",
+      "images-and-assets"
+    ]
+  },
+  {
+    "id": 355,
+    "type": "practical",
+    "question": "src/pages/blog/post.astro 的页面导入布局。哪条相对路径能到达 src/layouts/Base.astro？",
+    "options": [
+      "./layouts/Base.astro",
+      "../../layouts/Base.astro",
+      "../src/layouts/Base.astro",
+      "作为模块说明符的 /layouts/Base.astro"
+    ],
+    "correctIndex": 1,
+    "explanation": "从 src/pages/blog/ 出发，'../' 到达 src/pages/，'../../' 到达 src/，然后 layouts/Base.astro 正确解析。",
+    "docUrl": "https://docs.astro.build/en/basics/project-structure/",
+    "topics": [
+      "project-structure",
+      "layouts"
+    ]
+  },
+  {
+    "id": 356,
+    "type": "practical",
+    "question": "src/pages/[lang]/index.astro 包含 <h1>{Astro.params.lang}</h1>。访客打开 /fr。渲染什么？",
+    "options": [
+      "<h1>fr</h1>",
+      "<h1>[lang]</h1>",
+      "<h1>index</h1>",
+      "404，因为索引文件不能是动态的"
+    ],
+    "correctIndex": 0,
+    "explanation": "[lang] 段把 'fr' 捕获进 Astro.params.lang，索引文件提供该目录路由。",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "routing"
+    ]
+  },
+  {
+    "id": 357,
+    "type": "practical",
+    "question": "静态构建中 getStaticPaths 为 src/pages/blog/[slug].astro 返回 params { slug: 'Hello World' }。为该文章生成哪条 URL？",
+    "options": [
+      "/blog/Hello%20World，空格被 URL 编码",
+      "文件路径中带原始空格的 /blog/Hello World",
+      "自动 slug 化为 /blog/hello-world",
+      "没有 URL，空格被拒绝"
+    ],
+    "correctIndex": 0,
+    "explanation": "Astro 构建 URL 时会对参数值做百分号编码，因此空格变成 %20，而 Astro.params.slug 仍收到解码后的值。",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "routing",
+      "data-fetching"
+    ]
+  },
+  {
+    "id": 358,
+    "type": "practical",
+    "question": "布局只定义了 <footer><slot name='footer' /></footer>，页面在布局内传入 <p slot='foot'>Bye</p>。'Bye' 会怎样？",
+    "options": [
+      "它出现在页脚，因为名称是模糊匹配的",
+      "它不进入任何命名插槽，因此被丢弃而不显示在页脚",
+      "它替换整个布局",
+      "它出现在默认插槽后备内容中"
+    ],
+    "correctIndex": 1,
+    "explanation": "插槽分配按精确名称。'foot' 不匹配任何插槽名，且此布局没有默认插槽来接收它。",
+    "docUrl": "https://docs.astro.build/en/basics/layouts/",
+    "topics": [
+      "layouts",
+      "components"
+    ]
+  },
+  {
+    "id": 359,
+    "type": "practical",
+    "question": "Base 布局有 <main><slot /></main>，使用 Base 的 Mid 有 <section><slot /></section>。页面写 <Mid><p>X</p></Mid>。X 最终落在哪里？",
+    "options": [
+      "只在 <main> 元素之外",
+      "页面的 <head> 中",
+      "无处，嵌套插槽不受支持",
+      "section 内，而 section 又在 Base 的 main 内"
+    ],
+    "correctIndex": 3,
+    "explanation": "每个 slot 把其子内容向内转发：页面内容落入 Mid 的 section 插槽，而 Mid 本身是 Base 的 main 内的插槽内容。",
+    "docUrl": "https://docs.astro.build/en/basics/layouts/",
+    "topics": [
+      "layouts",
+      "components"
+    ]
+  },
+  {
+    "id": 360,
+    "type": "practical",
+    "question": "页面有两个独立的 React <Counter /> 孤岛（client:load）。点击第一个计数器的 + 按钮三次后，计数器如何变化？",
+    "options": [
+      "两个计数器都显示 3",
+      "第二个计数器也增加到 3",
+      "只有第一个孤岛显示 3；第二个保持自己的状态",
+      "两者都重置，因为孤岛会同步状态"
+    ],
+    "correctIndex": 2,
+    "explanation": "每个孤岛拥有独立的组件状态。与一个孤岛交互不会改变另一孤岛的计数。",
+    "docUrl": "https://docs.astro.build/en/concepts/islands/",
+    "topics": [
+      "islands-and-hydration"
+    ]
+  },
+  {
+    "id": 361,
+    "type": "practical",
+    "question": "长页面上首屏以下的 React <Reviews client:load /> 远离屏幕。它的 JavaScript 何时加载？",
+    "options": [
+      "只有滚动进入视口时",
+      "永不，client:load 是服务器指令",
+      "随页面初始加载立即加载，即使不在屏幕内",
+      "在每个其他孤岛超时后"
+    ],
+    "correctIndex": 2,
+    "explanation": "client:load 在页面加载时急切水合，不看视口位置。等待可见性正是 client:visible 增加的东西。",
+    "docUrl": "https://docs.astro.build/en/reference/directives-reference/",
+    "topics": [
+      "client-directives"
+    ]
+  },
+  {
+    "id": 362,
+    "type": "practical",
+    "question": "移动菜单孤岛使用 client:media='(max-width: 600px)'。在 1280px 宽的桌面视口上会怎样？",
+    "options": [
+      "不会水合，因为媒体查询不匹配",
+      "像 client:load 一样立即水合",
+      "600 毫秒后水合",
+      "只渲染服务器错误"
+    ],
+    "correctIndex": 0,
+    "explanation": "client:media 只在媒体查询匹配时水合。宽桌面不匹配 max-width: 600px。",
+    "docUrl": "https://docs.astro.build/en/reference/directives-reference/",
+    "topics": [
+      "client-directives"
+    ]
+  },
+  {
+    "id": 363,
+    "type": "practical",
+    "question": "给定 const author = await getEntry('authors', 'ada');，模板 <p>{author.data.name}</p>，其中 ada.md 的 frontmatter 有 name: 'Ada Lovelace'，渲染什么？",
+    "options": [
+      "<p>ada</p>",
+      "<p>Ada Lovelace</p>",
+      "<p>undefined</p>",
+      "原始 Markdown 文件正文"
+    ],
+    "correctIndex": 1,
+    "explanation": "getEntry 返回条目，其通过模式校验的 frontmatter 位于 .data 下，因此 author.data.name 是 'Ada Lovelace'。",
+    "docUrl": "https://docs.astro.build/en/guides/content-collections/",
+    "topics": [
+      "content-collections"
+    ]
+  },
+  {
+    "id": 364,
+    "type": "practical",
+    "question": "博客模式字段 author: reference('authors') 在文章中持有 'ada'。代码中如何解析作者条目？",
+    "options": [
+      "author.data 已经是完整的作者条目",
+      "把文章 slug 传给 getEntry('blog', 'ada')",
+      "直接从引用上读取 author.name",
+      "const authorEntry = await getEntry(post.data.author)，得到 authors 条目"
+    ],
+    "correctIndex": 3,
+    "explanation": "reference() 存储一个类型化指针。getEntry 接受该引用对象或其集合/id，并返回完整的被引用条目。",
+    "docUrl": "https://docs.astro.build/en/guides/content-collections/",
+    "topics": [
+      "content-collections",
+      "typescript"
+    ]
+  },
+  {
+    "id": 365,
+    "type": "practical",
+    "question": ".mdx 文章导入 React <Chart /> 并使用 <Chart data={[1, 2]} />，但没有客户端指令。访客看到什么？",
+    "options": [
+      "构建错误，因为 MDX 不能使用组件",
+      "服务器渲染的图表 HTML，是静态的，因为没有客户端指令水合它",
+      "默认水合的交互图表",
+      "只有字面文本 '<Chart />'"
+    ],
+    "correctIndex": 1,
+    "explanation": "没有客户端指令就不会创建 JavaScript 孤岛。框架集成仍会服务器渲染该组件的初始 HTML。",
+    "docUrl": "https://docs.astro.build/en/guides/markdown-content/",
+    "topics": [
+      "markdown-and-mdx",
+      "client-directives"
+    ]
+  },
+  {
+    "id": 366,
+    "type": "practical",
+    "question": "MDX 文件包含一个标为 jsx 的围栏代码块，里面是 '<Counter client:load />'。访问页面时显示：",
+    "options": [
+      "水合后的计数器组件",
+      "关于重复指令的构建错误",
+      "<pre> 块中的代码文本，而不是活组件",
+      "什么都不显示，围栏会去掉其内容"
+    ],
+    "correctIndex": 2,
+    "explanation": "围栏块是字面代码示例。MDX 只把围栏之外的 JSX 编译为真正的组件。",
+    "docUrl": "https://docs.astro.build/en/guides/markdown-content/",
+    "topics": [
+      "markdown-and-mdx"
+    ]
+  },
+  {
+    "id": 367,
+    "type": "practical",
+    "question": "frontmatter 中：const [a, b] = await Promise.all([fetch(urlA), fetch(urlB)]);，两个 API 都要 200ms。获取阶段大约需要：",
+    "options": [
+      "400ms，因为获取总是串行",
+      "瞬间，因为构建时 fetch 被模拟",
+      "200ms，因为两个请求并发运行，Promise.all 等待这一对",
+      "加载后在浏览器中调度两者"
+    ],
+    "correctIndex": 2,
+    "explanation": "两个 fetch 调用立即开始，因此 Promise.all 在较慢的（约 200ms）响应到达时 resolve，而不是顺序等待 400ms。",
+    "docUrl": "https://docs.astro.build/en/guides/data-fetching/",
+    "topics": [
+      "data-fetching"
+    ]
+  },
+  {
+    "id": 368,
+    "type": "practical",
+    "question": "SSR frontmatter 执行：const res = await fetch(apiUrl); if (!res.ok) return new Response('Down', { status: 503 }); const data = await res.json();。API 不可用时，访客看到：",
+    "options": [
+      "状态 503、响应体 'Down'，因为页面直接返回该响应",
+      "数据为空的成功页面",
+      "API 的错误 JSON 被解析为数据",
+      "客户端无限重试转圈"
+    ],
+    "correctIndex": 0,
+    "explanation": "从 frontmatter 返回 Response 会以该状态和响应体短路页面渲染，仅对该请求生效。",
+    "docUrl": "https://docs.astro.build/en/guides/data-fetching/",
+    "topics": [
+      "data-fetching",
+      "ssr-and-adapters"
+    ]
+  },
+  {
+    "id": 369,
+    "type": "practical",
+    "question": "布局的作用域样式写道 h1 { color: red; }。使用该布局的页面把自己的 <h1>Page title</h1> 写为插槽内容。页面标题是什么颜色？",
+    "options": [
+      "不是该规则的红色，因为 h1 标记写在页面中，位于布局作用域样式之外",
+      "红色，因为布局样式会级联到所有后代",
+      "只在深色模式下红色",
+      "蓝色，Astro 默认"
+    ],
+    "correctIndex": 0,
+    "explanation": "作用域样式跟随编写位置：布局的 h1 规则针对布局模板中的 h1 元素，而不是页面编写的插槽内容。",
+    "docUrl": "https://docs.astro.build/en/guides/styling/",
+    "topics": [
+      "styling",
+      "layouts"
+    ]
+  },
+  {
+    "id": 370,
+    "type": "practical",
+    "question": "给定 <div class:list={['btn', { active: true, hidden: false }, 'btn-primary']} />，得到的 class 属性是什么？",
+    "options": [
+      "btn hidden btn-primary",
+      "btn active hidden btn-primary",
+      "btn active btn-primary",
+      "只有 btn-primary"
+    ],
+    "correctIndex": 2,
+    "explanation": "class:list 包含字符串和值真值的对象键，因此保留 active，去掉 hidden（false）。",
+    "docUrl": "https://docs.astro.build/en/guides/styling/",
+    "topics": [
+      "styling",
+      "components"
+    ]
+  },
+  {
+    "id": 371,
+    "type": "practical",
+    "question": "Picture 给定一个 media='(max-width: 600px)' 的来源（裁剪后的移动图）外加桌面默认值。在 390px 手机上，浏览器显示：",
+    "options": [
+      "桌面默认值，缩放后",
+      "坏图，因为媒体来源需要 JS",
+      "两张图叠放",
+      "裁剪后的移动图，因为其媒体查询匹配手机视口"
+    ],
+    "correctIndex": 3,
+    "explanation": "浏览器选择第一个媒体条件匹配的 Picture 来源，因此手机拿到移动端裁剪图。",
+    "docUrl": "https://docs.astro.build/en/guides/images/",
+    "topics": [
+      "images-and-assets"
+    ]
+  },
+  {
+    "id": 372,
+    "type": "practical",
+    "question": "使用导入的本地图片但不给 width/height props：<Image src={hero} alt='Team' />，其中 hero 从 src/assets 导入。发生什么？",
+    "options": [
+      "构建失败，因为尺寸总是强制的",
+      "Astro 从导入图片元数据使用固有尺寸，并输出正确的 width/height 属性",
+      "Astro 输出 width=100% 和 height=100%",
+      "图片被完全跳过"
+    ],
+    "correctIndex": 1,
+    "explanation": "导入的本地图片带有元数据，因此 Astro 知道其自然尺寸，可以写出 width/height 来防止布局偏移。",
+    "docUrl": "https://docs.astro.build/en/guides/images/",
+    "topics": [
+      "images-and-assets"
+    ]
+  },
+  {
+    "id": 373,
+    "type": "practical",
+    "question": "头部计数器孤岛（状态 5）被包在带 transition:persist 的元素中。ClientRouter 启用时，用户导航离开又返回。计数器显示：",
+    "options": [
+      "0，因为导航重新挂载一切",
+      "新页面的随机值",
+      "仍是 5，因为持久化的 DOM 和孤岛状态在客户端导航中保留下来",
+      "不显示，已持久化元素被移除"
+    ],
+    "correctIndex": 2,
+    "explanation": "transition:persist 让元素（及其水合孤岛状态）跨视图过渡导航保留，而不是重新创建。",
+    "docUrl": "https://docs.astro.build/en/guides/view-transitions/",
+    "topics": [
+      "view-transitions",
+      "islands-and-hydration"
+    ]
+  },
+  {
+    "id": 374,
+    "type": "practical",
+    "question": "一个页面包含两个不同元素都带 transition:name='hero'。导航到 hero 也用该名称的页面时，结果是：",
+    "options": [
+      "两个元素都完美变形",
+      "共享名称匹配含糊，过渡可能发出警告或动画错元素",
+      "Astro 自动重命名重复项",
+      "强制整页重载"
+    ],
+    "correctIndex": 1,
+    "explanation": "名称是跨页面变形用的标识。同一页重复一个名称会使配对含糊且不可靠。",
+    "docUrl": "https://docs.astro.build/en/guides/view-transitions/",
+    "topics": [
+      "view-transitions"
+    ]
+  },
+  {
+    "id": 375,
+    "type": "practical",
+    "question": "配置 defaultLocale 为 'en'、prefixDefaultLocale: false。从任意页面调用 getRelativeLocaleUrl('de', 'about')。它返回：",
+    "options": [
+      "/de/about",
+      "/about",
+      "href 意义上没有前导斜杠的 de/about",
+      "总是 https://example.com/de/about"
+    ],
+    "correctIndex": 0,
+    "explanation": "德语是非默认语言环境，因此带前缀，辅助函数构建出根相对路径 /de/about。",
+    "docUrl": "https://docs.astro.build/en/guides/internationalization/",
+    "topics": [
+      "i18n",
+      "routing"
+    ]
+  },
+  {
+    "id": 376,
+    "type": "practical",
+    "question": "i18n locales 是 ['en', 'fr']，/fr/about 的页面读取 Astro.currentLocale。它得到什么值？",
+    "options": [
+      "总是 en",
+      "索引路由上为 undefined",
+      "/fr/about",
+      "'fr'，由 URL 中的语言环境前缀导出"
+    ],
+    "correctIndex": 3,
+    "explanation": "currentLocale 反映当前路由的语言环境段，因此 /fr/about 报告 'fr'。",
+    "docUrl": "https://docs.astro.build/en/guides/internationalization/",
+    "topics": [
+      "i18n",
+      "astro-apis"
+    ]
+  },
+  {
+    "id": 377,
+    "type": "practical",
+    "question": "表单提交到输入模式为 z.object({ email: z.string().email() }) 的 action，访客输入 'not-an-email'。发生什么？",
+    "options": [
+      "处理函数用无效邮箱运行",
+      "校验在处理函数前失败，调用方收到 email 的校验错误",
+      "Astro 静默修正该地址",
+      "浏览器只以原生错误阻止提交"
+    ],
+    "correctIndex": 1,
+    "explanation": "模式校验先运行；失败时不调用处理函数，表单结果携带字段错误。",
+    "docUrl": "https://docs.astro.build/en/guides/actions/",
+    "topics": [
+      "server-actions"
+    ]
+  },
+  {
+    "id": 378,
+    "type": "practical",
+    "question": "客户端代码：const result = await actions.login({ email: 'a@b.co' });，处理函数返回 { token: 't1' }。result 是什么？",
+    "options": [
+      "{ data: { token: 't1' } } 且 error 为 undefined",
+      "顶层 { token: 't1' }，没有包装",
+      "原始 HTTP Response 对象",
+      "成功时为 '' 空字符串"
+    ],
+    "correctIndex": 0,
+    "explanation": "从代码调用 action 会 resolve 为结果对象：data 持有处理函数的返回值，成功时 error 为 undefined。",
+    "docUrl": "https://docs.astro.build/en/guides/actions/",
+    "topics": [
+      "server-actions",
+      "astro-apis"
+    ]
+  },
+  {
+    "id": 379,
+    "type": "practical",
+    "question": "端点 GET 执行 return Response.json({ ok: true })。客户端获取它默认收到：",
+    "options": [
+      "状态 201 和 text/plain 响应体",
+      "状态 404 和 JSON 文本",
+      "包裹 JSON 的 HTML 页面",
+      "状态 200、Content-Type application/json、响应体为 JSON 文本 '{\"ok\":true}'"
+    ],
+    "correctIndex": 3,
+    "explanation": "Response.json 序列化该值、设置 JSON 内容类型，默认状态 200（除非另行指定）。",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "endpoints"
+    ]
+  },
+  {
+    "id": 380,
+    "type": "practical",
+    "question": "POST 端点对普通 HTML 表单提交执行 const form = await request.formData(); const name = form.get('name');。name 是什么？",
+    "options": [
+      "表单提交时总是 null",
+      "整个请求 URL",
+      "提交的 'name' 字段值字符串（文件输入时为 File）",
+      "JSON 解析后的对象"
+    ],
+    "correctIndex": 2,
+    "explanation": "request.formData() 解析 urlencoded 或 multipart 响应体，.get 返回字段值。",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "endpoints",
+      "data-fetching"
+    ]
+  },
+  {
+    "id": 381,
+    "type": "practical",
+    "question": "SSR 页面（prerender = false）在 frontmatter 中渲染 <time>{new Date().toISOString()}</time>。相隔一秒的两个请求显示：",
+    "options": [
+      "不同的时间戳，因为 frontmatter 每次请求重新运行",
+      "相同的构建时时间戳",
+      "第二次访问时空 time 元素",
+      "改为客户端本地时间"
+    ],
+    "correctIndex": 0,
+    "explanation": "按需页面每次请求都执行 frontmatter，因此新计算的时间戳会在每次访问间变化。",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "ssr-and-adapters",
+      "data-fetching"
+    ]
+  },
+  {
+    "id": 382,
+    "type": "practical",
+    "question": "/admin 的 SSR 中间件执行：if (!context.locals.user) return context.redirect('/login');。匿名请求 /admin 得到：",
+    "options": [
+      "带警告横幅的管理页面",
+      "状态 200 的空响应",
+      "到 /login 的重定向响应，且管理处理函数从不运行",
+      "客户端路由器跳转到 /login"
+    ],
+    "correctIndex": 2,
+    "explanation": "从中间件返回重定向响应会在页面处理函数运行前短路该请求。",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "ssr-and-adapters",
+      "astro-apis"
+    ]
+  },
+  {
+    "id": 383,
+    "type": "practical",
+    "question": "配置设置 site: 'https://example.com' 和 integrations: [sitemap()]。astro build 后，爬虫可以在哪里获取站点地图：",
+    "options": [
+      "/sitemap.html",
+      "没有 site 时只生成的 /robots.txt",
+      "/wp-sitemap.xml",
+      "/sitemap-index.xml，包含由 site 构建的绝对 URL"
+    ],
+    "correctIndex": 3,
+    "explanation": "站点地图集成用配置的站点 URL 写出其索引，使位置成为与部署源匹配的绝对 URL。",
+    "docUrl": "https://docs.astro.build/en/reference/configuration-reference/",
+    "topics": [
+      "configuration",
+      "deployment"
+    ]
+  },
+  {
+    "id": 384,
+    "type": "practical",
+    "question": "配置 trailingSlash: 'ignore'、build.format: 'directory'。/about 路由输出为：",
+    "options": [
+      "总是 /about.html",
+      "/about/，并强制从 /about 重定向",
+      "作为错误输出无尾斜杠的 /about",
+      "/about/ 目录索引输出，Astro 不强制重定向"
+    ],
+    "correctIndex": 3,
+    "explanation": "目录格式输出 about/index.html。'ignore' 表示 Astro 不在斜杠变体间重定向，只是提供生成的内容。",
+    "docUrl": "https://docs.astro.build/en/reference/configuration-reference/",
+    "topics": [
+      "configuration",
+      "routing"
+    ]
+  },
+  {
+    "id": 385,
+    "type": "practical",
+    "question": "frontmatter 声明 const post: { title: string } = { title: 42 };，CI 运行 astro check。报告什么？",
+    "options": [
+      "无错误，类型只是文档",
+      "浏览器中的运行时错误",
+      "CSS 警告",
+      "类型错误：title 处 number 不能赋给 string"
+    ],
+    "correctIndex": 3,
+    "explanation": "astro check 对 frontmatter 做类型检查，因此不匹配的赋值会被标出，尽管只转译的构建会擦除该注解。",
+    "docUrl": "https://docs.astro.build/en/guides/typescript/",
+    "topics": [
+      "typescript"
+    ]
+  },
+  {
+    "id": 386,
+    "type": "practical",
+    "question": ".astro 页面把 tags={'a'}（字符串）传给 props 类型为 { tags: string[] } 的 React 孤岛。astro check 报告：",
+    "options": [
+      "什么都不报告，框架间 props 无类型",
+      "类型错误，因为孤岛 props 处 string 不能赋给 string[]",
+      "只有无失败的 lint 提示",
+      "它自动把字符串转换为数组"
+    ],
+    "correctIndex": 1,
+    "explanation": "框架组件 props 在使用处有类型。要求 string[] 而传字符串是检查时的错误。",
+    "docUrl": "https://docs.astro.build/en/guides/typescript/",
+    "topics": [
+      "typescript",
+      "islands-and-hydration"
+    ]
+  },
+  {
+    "id": 387,
+    "type": "practical",
+    "question": "GitHub Pages 项目站点仓库是 user.github.io/my-game，astro.config 设置 base: '/my-game'。/_astro 下构建出的资源 URL 从哪里请求：",
+    "options": [
+      "域名根目录，忽略 base",
+      "随机 CDN 路径",
+      "/my-game/_astro/...，使资源在项目子路径下解析",
+      "生产环境中的 src/assets/..."
+    ],
+    "correctIndex": 2,
+    "explanation": "base 为生成的资源和路由 URL 加前缀，与 Pages 项目站点所在的 /<repo>/ 路径匹配。",
+    "docUrl": "https://docs.astro.build/en/guides/deploy/",
+    "topics": [
+      "deployment",
+      "configuration"
+    ]
+  },
+  {
+    "id": 388,
+    "type": "practical",
+    "question": "Node 独立适配器构建完成后，你用 node ./dist/server/entry.mjs 启动生产。请求随后由谁处理：",
+    "options": [
+      "该 Node 服务器进程按需渲染 SSR 页面和端点",
+      "带 HMR 的 astro dev",
+      "只有静态主机的文件服务器",
+      "浏览器 worker"
+    ],
+    "correctIndex": 0,
+    "explanation": "独立输出是可运行的 Node 服务器。启动其入口即启动按请求渲染页面的进程。",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "deployment",
+      "ssr-and-adapters"
+    ]
+  },
+  {
+    "id": 389,
+    "type": "practical",
+    "question": "同一个 <Counter client:load /> 孤岛标记通过共享组件包含在同一页面两次。每个实例的行为是：",
+    "options": [
+      "绑定到一个共享状态对象的两个视图",
+      "一个孤岛；第二个被去重掉",
+      "各自独立状态的独立孤岛",
+      "第一次使用后成为静态图片"
+    ],
+    "correctIndex": 2,
+    "explanation": "每次组件使用都水合为自己的孤岛实例。包含两次组件会创建两个状态独立的计数器。",
+    "docUrl": "https://docs.astro.build/en/concepts/islands/",
+    "topics": [
+      "islands-and-hydration",
+      "components"
+    ]
+  },
+  {
+    "id": 390,
+    "type": "practical",
+    "question": "页面有头部 <Search client:load /> 和页脚 <Newsletter client:visible />。滚动前首次绘制时，额外加载的 JS 主要用于：",
+    "options": [
+      "头部搜索孤岛，因为 client:load 立即水合，而页脚等待可见性",
+      "两个孤岛均等，因为指令共享同一包时序",
+      "两个孤岛都不用，因为两者都推迟",
+      "只用于页脚订阅"
+    ],
+    "correctIndex": 0,
+    "explanation": "client:load 在加载时付出水合成本。client:visible 把页脚孤岛推迟到它接近视口时。",
+    "docUrl": "https://docs.astro.build/en/reference/directives-reference/",
+    "topics": [
+      "client-directives",
+      "islands-and-hydration"
+    ]
+  },
+  {
+    "id": 391,
+    "type": "practical",
+    "question": "glob 加载的博客集合包含 src/content/blog/first-post.md。该条目的 entry.id 默认是：",
+    "options": [
+      "'src/content/blog/first-post.md'",
+      "'First Post'",
+      "[object Object]",
+      "'first-post'，由相对集合基路径的文件路径去掉扩展名导出"
+    ],
+    "correctIndex": 3,
+    "explanation": "glob loader 按相对路径生成 id（默认 generateId 去掉扩展名），使 'first-post' 成为查找键。",
+    "docUrl": "https://docs.astro.build/en/guides/content-collections/",
+    "topics": [
+      "content-collections"
+    ]
+  },
+  {
+    "id": 392,
+    "type": "practical",
+    "question": "frontmatter 等待 fetch A（300ms）后才启动 fetch B（200ms），两者都在静态构建中。总获取时间约：",
+    "options": [
+      "300ms，两者中较慢的",
+      "500ms，因为 await 顺序运行",
+      "200ms，因为 B 被预取",
+      "无界，因为顺序 fetch 死锁"
+    ],
+    "correctIndex": 1,
+    "explanation": "顺序 await 相加延迟。Promise.all 会让它们重叠；普通顺序 await 语句不会。",
+    "docUrl": "https://docs.astro.build/en/guides/data-fetching/",
+    "topics": [
+      "data-fetching"
+    ]
+  },
+  {
+    "id": 393,
+    "type": "practical",
+    "question": "给定\n\n```\nconst accent = 'tomato';\n```\n\n和 <style define:vars={{ accent }}> h1 { color: var(--accent); } </style>，h1 颜色是：",
+    "options": [
+      "继承的 body 颜色，因为 define:vars 到不了 CSS",
+      "Tomato，作为 --accent CSS 自定义属性在服务器端传入",
+      "无效，define:vars 只用于脚本",
+      "红色，作用域样式默认"
+    ],
+    "correctIndex": 1,
+    "explanation": "style 标签上的 define:vars 把 frontmatter 值公开为 CSS 变量，因此生成样式表中 var(--accent) 解析为 tomato。",
+    "docUrl": "https://docs.astro.build/en/guides/styling/",
+    "topics": [
+      "styling",
+      "components"
+    ]
+  },
+  {
+    "id": 394,
+    "type": "practical",
+    "question": "在支持 AVIF 的浏览器中给定 <Picture src={hero} formats={['avif', 'webp']} />，提供图片格式是：",
+    "options": [
+      "总是原 JPEG",
+      "只用 Web 场景，忽略 AVIF",
+      "没有图片，formats 需要客户端 JS",
+      "AVIF，因为浏览器在生成的 picture 元素中选择第一个支持的来源"
+    ],
+    "correctIndex": 3,
+    "explanation": "Picture 输出多个来源；浏览器选择第一个支持的格式，这里偏好 AVIF。",
+    "docUrl": "https://docs.astro.build/en/guides/images/",
+    "topics": [
+      "images-and-assets"
+    ]
+  },
+  {
+    "id": 395,
+    "type": "practical",
+    "question": "导航链接带 data-astro-reload（ClientRouter 启用），目标页面有从 0 开始的计数器孤岛。点击链接：",
+    "options": [
+      "强制整页文档重载，把计数器等客户端状态重置为初始渲染",
+      "像其他链接一样客户端换页",
+      "只预取目标",
+      "在新标签页打开目标"
+    ],
+    "correctIndex": 0,
+    "explanation": "data-astro-reload 让该导航退出路由器，因此浏览器执行正常整页加载和全新孤岛状态。",
+    "docUrl": "https://docs.astro.build/en/guides/view-transitions/",
+    "topics": [
+      "view-transitions"
+    ]
+  },
+  {
+    "id": 396,
+    "type": "practical",
+    "question": "表单 action 处理函数在无 JS 表单成功提交后以 return Astro.redirect('/thanks'); 结束，浏览器最终：",
+    "options": [
+      "停留在同一表单，重定向响应体为文本",
+      "只有 JavaScript 拦截提交时才去 /thanks",
+      "导航到 /thanks，跟随 action 的重定向响应",
+      "停在空白页，因为 action 不能重定向"
+    ],
+    "correctIndex": 2,
+    "explanation": "表单 action 和任何端点一样返回 HTTP 响应。重定向响应会把浏览器送到 /thanks，有没有 JS 都一样。",
+    "docUrl": "https://docs.astro.build/en/guides/actions/",
+    "topics": [
+      "server-actions",
+      "ssr-and-adapters"
+    ]
+  },
+  {
+    "id": 397,
+    "type": "practical",
+    "question": "动态端点 src/pages/api/[id].ts 导出返回 id 1 和 2 的 getStaticPaths 且被预渲染。静态构建：",
+    "options": [
+      "在构建时输出 /api/1 和 /api/2 响应文件",
+      "拒绝端点中的 getStaticPaths",
+      "只输出 /api/ 目录列表",
+      "生成文件需要 client:load"
+    ],
+    "correctIndex": 0,
+    "explanation": "预渲染的动态端点和页面一样使用 getStaticPaths，为每组返回的参数生成一个静态响应文件。",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "endpoints",
+      "routing"
+    ]
+  },
+  {
+    "id": 398,
+    "type": "practical",
+    "question": "完全预渲染的静态页面读取 Astro.locals.user 来个性化问候。生产环境中该页面的 locals 是：",
+    "options": [
+      "由每位访客的浏览器自动发送",
+      "因为中间件在构建时为每位用户运行而可用",
+      "不是按请求数据，因为构建时没有请求可供填充 locals",
+      "由 Astro 从 localStorage 加载"
+    ],
+    "correctIndex": 2,
+    "explanation": "预渲染页面只构建一次，没有访客上下文。按请求 locals 需要中间件按请求运行的按需渲染。",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "ssr-and-adapters",
+      "astro-apis"
+    ]
+  },
+  {
+    "id": 399,
+    "type": "practical",
+    "question": "部署时 PUBLIC_API_URL=https://api.example.com，SSR frontmatter 读取 import.meta.env.PUBLIC_API_URL。它求值为：",
+    "options": [
+      "undefined，因为公共变量只在浏览器中",
+      "'https://api.example.com'，按设计公开给服务器和客户端代码",
+      "字面文本 'PUBLIC_API_URL'",
+      "获取该 API 的函数"
+    ],
+    "correctIndex": 1,
+    "explanation": "PUBLIC_ 前缀变量刻意公开：它们在 frontmatter 中可用，并被发送进客户端包。",
+    "docUrl": "https://docs.astro.build/en/reference/configuration-reference/",
+    "topics": [
+      "configuration"
+    ]
+  },
+  {
+    "id": 400,
+    "type": "practical",
+    "question": "output 保持 static（无适配器）的项目加上 export const prerender = false 的页面且无其他改动。astro build 随后：",
+    "options": [
+      "静默照常预渲染它",
+      "把它转给只在客户端的路由",
+      "自动托管到静态主机的 serverless 层",
+      "按需渲染需要适配器，因此构建不能作为纯静态站点完成"
+    ],
+    "correctIndex": 3,
+    "explanation": "按需页面需要服务器运行时。没有适配器时静态构建无处运行 prerender = false 页面。",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "deployment",
+      "ssr-and-adapters"
+    ]
+  },
+  {
+    "id": 401,
+    "type": "theoretical",
+    "question": "通过 define:vars 传给 script 标签的值必须满足什么约束？",
+    "options": [
+      "可以包含活函数和 DOM 节点",
+      "它们在浏览器中作为服务器代码执行",
+      "必须可序列化值，因为 Astro 把它们作为数据嵌入生成的内联脚本",
+      "只能是数字"
+    ],
+    "correctIndex": 2,
+    "explanation": "define:vars 把 frontmatter 值序列化进页面，供客户端脚本读取。函数和类实例无法跨越该序列化边界。",
+    "docUrl": "https://docs.astro.build/en/basics/astro-syntax/",
+    "topics": [
+      "components",
+      "astro-apis"
+    ]
+  },
+  {
+    "id": 402,
+    "type": "theoretical",
+    "question": "SSR frontmatter 中，如何读取传入请求的 Host 头？",
+    "options": [
+      "Astro.request.headers.get('host') 返回 Host 头值",
+      "只能用 Astro.url.host，请求头不可访问",
+      "frontmatter 中的 document.location.host",
+      "Astro.params.host"
+    ],
+    "correctIndex": 0,
+    "explanation": "Astro.request 是服务器 Request 对象，其 Headers API 公开 host 以及任何其他请求头。",
+    "docUrl": "https://docs.astro.build/en/reference/api-reference/",
+    "topics": [
+      "astro-apis",
+      "ssr-and-adapters"
+    ]
+  },
+  {
+    "id": 403,
+    "type": "theoretical",
+    "question": "把 props 展开到组件内元素上（如 <article {...Astro.props}>）起什么作用？",
+    "options": [
+      "注册客户端指令",
+      "把元素转换为 Web 组件",
+      "删除重复属性",
+      "把收到的每个 prop 作为属性转发到该元素上"
+    ],
+    "correctIndex": 3,
+    "explanation": "属性展开把 props 对象复制到元素上，这是包裹组件透传 class 或 id 等属性的常用模式。",
+    "docUrl": "https://docs.astro.build/en/basics/astro-components/",
+    "topics": [
+      "components"
+    ]
+  },
+  {
+    "id": 404,
+    "type": "theoretical",
+    "question": "起始项目的 tsconfig.json 通常对 Astro 类型起什么作用？",
+    "options": [
+      "完全替代 astro.config",
+      "扩展 Astro 生成的基础 tsconfig（.astro/tsconfigs/base.json），使编辑器工具能拾取 Astro 类型",
+      "全局禁用严格模式",
+      "显式列出每个组件文件"
+    ],
+    "correctIndex": 1,
+    "explanation": "生成的基础配置携带 Astro 编译器选项。扩展它让编辑器和 astro check 与生成类型保持一致。",
+    "docUrl": "https://docs.astro.build/en/guides/typescript/",
+    "topics": [
+      "typescript",
+      "project-structure"
+    ]
+  },
+  {
+    "id": 405,
+    "type": "theoretical",
+    "question": "典型 Astro 项目中哪些生成产物应进 .gitignore？",
+    "options": [
+      "src/pages/ 和 astro.config.mjs",
+      "package.json 和 topics.json",
+      "只有 README.md",
+      "node_modules/、dist/ 和生成的 .astro/ 类型/缓存文件夹"
+    ],
+    "correctIndex": 3,
+    "explanation": "依赖、构建输出和生成的类型/缓存文件可本地重现，因此起始项目的 .gitignore 排除这三者。",
+    "docUrl": "https://docs.astro.build/en/basics/project-structure/",
+    "topics": [
+      "project-structure",
+      "configuration"
+    ]
+  },
+  {
+    "id": 406,
+    "type": "theoretical",
+    "question": "src/pages/feed.astro 和 src/pages/feed.ts（端点）能否作为路由共存？",
+    "options": [
+      "不能，两者都映射到 /feed，形成路由冲突；一个路径只服务一个页面或一个端点",
+      "能，.astro 总会静默获胜",
+      "能，端点自动处理 POST、页面处理 GET",
+      "只有一方使用 prerender = false 才可以"
+    ],
+    "correctIndex": 0,
+    "explanation": "路由按 URL 路径解析。两个文件生成 /feed 无论扩展名如何都含糊。",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "routing",
+      "endpoints"
+    ]
+  },
+  {
+    "id": 407,
+    "type": "theoretical",
+    "question": "同一文件夹中同级动态路由 [id].astro 和 [slug].astro 会带来什么问题？",
+    "options": [
+      "Astro 把它们合并为一个参数",
+      "它们嵌套为父子路由",
+      "两者都匹配同一个单段，因此路由含糊，一方遮蔽或冲突于另一方",
+      "动态段根本不能同级"
+    ],
+    "correctIndex": 2,
+    "explanation": "同一层级两个不同命名的参数匹配相同的 URL。Astro 无法知道一个单段请求属于哪个页面。",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "routing"
+    ]
+  },
+  {
+    "id": 408,
+    "type": "theoretical",
+    "question": "把全站数据获取放在布局 frontmatter 中有什么好处？",
+    "options": [
+      "它在每位访客的浏览器中运行",
+      "使用该布局的每个页面都得到该 frontmatter 数据（导航、配置），无需逐页重复获取",
+      "它禁用 slot",
+      "它把布局变成服务器 action"
+    ],
+    "correctIndex": 1,
+    "explanation": "布局 frontmatter 在布局渲染处执行，因此共享框架数据定义一次即可供采用该布局的所有页面复用。",
+    "docUrl": "https://docs.astro.build/en/basics/layouts/",
+    "topics": [
+      "layouts",
+      "data-fetching"
+    ]
+  },
+  {
+    "id": 409,
+    "type": "theoretical",
+    "question": "使用共享布局时，页面通常如何提供其 <title> 和 meta 描述？",
+    "options": [
+      "逐页编辑布局文件",
+      "加载后用客户端脚本",
+      "把文本放进默认插槽",
+      "传入布局渲染进其 head 元素的 title/description props"
+    ],
+    "correctIndex": 3,
+    "explanation": "布局和任何组件一样接收 props。页面传入 title 和 description，布局把它们插值进 title 和 meta 标签。",
+    "docUrl": "https://docs.astro.build/en/basics/layouts/",
+    "topics": [
+      "layouts",
+      "components"
+    ]
+  },
+  {
+    "id": 410,
+    "type": "theoretical",
+    "question": "为什么 client:only 会损害重要内容的 SEO 和无 JS 渲染？",
+    "options": [
+      "它加密 HTML",
+      "它总是需要 SSR 适配器",
+      "服务器不为该组件输出 HTML，因此爬虫和无 JS 访客会错过内容，直到/除非 JS 运行",
+      "它禁用页面上所有其他孤岛"
+    ],
+    "correctIndex": 2,
+    "explanation": "client:only 完全跳过服务器渲染。对索引或首次绘制重要的内容应改为水合服务器渲染的孤岛。",
+    "docUrl": "https://docs.astro.build/en/concepts/islands/",
+    "topics": [
+      "islands-and-hydration",
+      "client-directives"
+    ]
+  },
+  {
+    "id": 411,
+    "type": "theoretical",
+    "question": "哪个浏览器机制驱动 client:visible 的水合时机？",
+    "options": [
+      "监视孤岛元素的 IntersectionObserver，在它接近或进入视口时水合",
+      "加载后固定的 2 秒定时器",
+      "仅窗口 resize 事件",
+      "requestAnimationFrame 循环"
+    ],
+    "correctIndex": 0,
+    "explanation": "client:visible 观察元素与视口的相交，在它可见（或即将可见）时水合。",
+    "docUrl": "https://docs.astro.build/en/reference/directives-reference/",
+    "topics": [
+      "client-directives"
+    ]
+  },
+  {
+    "id": 412,
+    "type": "theoretical",
+    "question": "如果 client:media 孤岛的查询最初不匹配，但用户调整窗口大小后开始匹配，Astro 会：",
+    "options": [
+      "媒体查询匹配时水合它",
+      "在该次页面查看中永不水合它",
+      "重载整页",
+      "从 DOM 中移除该组件"
+    ],
+    "correctIndex": 0,
+    "explanation": "Astro 监听媒体查询变化，因此进入匹配范围的那一刻触发水合。",
+    "docUrl": "https://docs.astro.build/en/reference/directives-reference/",
+    "topics": [
+      "client-directives"
+    ]
+  },
+  {
+    "id": 413,
+    "type": "theoretical",
+    "question": "Content Layer API 中，使用 loader 时什么标识 getEntry 的条目？",
+    "options": [
+      "只有其绝对文件路径",
+      "其条目 id（entry.id），由 loader 生成或定制，替代旧的基于 slug 的查找",
+      "其第一个标题文本",
+      "其数据库行号"
+    ],
+    "correctIndex": 1,
+    "explanation": "loader 为存储中的每个条目分配 id。getEntry(collection, id) 和 reference() 字段都用这些 id 表达。",
+    "docUrl": "https://docs.astro.build/en/guides/content-collections/",
+    "topics": [
+      "content-collections"
+    ]
+  },
+  {
+    "id": 414,
+    "type": "theoretical",
+    "question": "Zod 模式转换在内容集合中能达到什么，例如 z.string().transform(s => new Date(s))？",
+    "options": [
+      "它重写磁盘上的源文件",
+      "它在运行时重新获取条目",
+      "它让字段无类型",
+      "条目数据公开真正的 Date 对象，而源 frontmatter 仍是字符串"
+    ],
+    "correctIndex": 3,
+    "explanation": "转换在校验时运行，因此消费者收到转换后的类型（Date），尽管作者在 frontmatter 中写的是 ISO 字符串。",
+    "docUrl": "https://docs.astro.build/en/guides/content-collections/",
+    "topics": [
+      "content-collections",
+      "typescript"
+    ]
+  },
+  {
+    "id": 415,
+    "type": "theoretical",
+    "question": ".mdx 文件可以包含什么而 .md 文件不可以？",
+    "options": [
+      "顶部带导入和导出的 ESM 块，外加正文中的 JSX 组件和表达式",
+      "YAML frontmatter",
+      "Markdown 标题",
+      "图片"
+    ],
+    "correctIndex": 0,
+    "explanation": "MDX 按模块编译，因此 import/export 语句和内联组件与 Markdown 正文共存。",
+    "docUrl": "https://docs.astro.build/en/guides/markdown-content/",
+    "topics": [
+      "markdown-and-mdx"
+    ]
+  },
+  {
+    "id": 416,
+    "type": "theoretical",
+    "question": "Astro 的 Markdown 管线中，remark 和 rehype 插件分别作用于什么？",
+    "options": [
+      "Remark 转换 CSS，rehype 转换 JavaScript",
+      "两者都只作用于 frontmatter",
+      "Remark 作用于 Markdown AST，rehype 作用于生成的 HTML AST",
+      "Remark 在浏览器运行，rehype 在构建时运行"
+    ],
+    "correctIndex": 2,
+    "explanation": "Remark 插件在转为 HTML 前看到 Markdown 树；rehype 插件随后看到 HTML 树，例如添加标题锚点。",
+    "docUrl": "https://docs.astro.build/en/guides/markdown-content/",
+    "topics": [
+      "markdown-and-mdx",
+      "configuration"
+    ]
+  },
+  {
+    "id": 417,
+    "type": "theoretical",
+    "question": "构建时获取必需数据但不设回退有什么部署后果？",
+    "options": [
+      "访客自动触发实时重试",
+      "数据源故障会让构建/部署失败而不是提供页面，因此部署能提早暴露坏数据",
+      "Astro 静默使用占位内容",
+      "CDN 永远提供过期页面"
+    ],
+    "correctIndex": 1,
+    "explanation": "静态构建把数据烘焙进去。如果数据源不可用且无人处理失败，构建会失败而不是发出空页面。",
+    "docUrl": "https://docs.astro.build/en/guides/data-fetching/",
+    "topics": [
+      "data-fetching",
+      "deployment"
+    ]
+  },
+  {
+    "id": 418,
+    "type": "theoretical",
+    "question": "为什么用 PUBLIC_CMS_URL 等环境变量参数化构建时 CMS URL？",
+    "options": [
+      "它加快 fetch 的 DNS",
+      "变量会被浏览器改写",
+      "它让 CMS 可公开写入",
+      "不同环境（预览/生产）可在不改代码的情况下把构建指向不同数据源"
+    ],
+    "correctIndex": 3,
+    "explanation": "构建在渲染时读取环境值，因此暂存预览可用草稿数据构建，生产构建则用线上数据。",
+    "docUrl": "https://docs.astro.build/en/guides/data-fetching/",
+    "topics": [
+      "data-fetching",
+      "configuration"
+    ]
+  },
+  {
+    "id": 419,
+    "type": "theoretical",
+    "question": "生产 Astro 构建中，组件 <style> 块的 CSS 会怎样？",
+    "options": [
+      "它内联为 public/ 图片中的 <style> 标签",
+      "只有水合后才发送到浏览器",
+      "它被处理并打包进输出 CSS，并应用作用域，使样式随页面到达、无闪烁",
+      "除非 is:global 否则被丢弃"
+    ],
+    "correctIndex": 2,
+    "explanation": "Astro/Vite 提取并把组件样式打包为随 HTML 一起提供的 CSS，保留作用域选择器。",
+    "docUrl": "https://docs.astro.build/en/guides/styling/",
+    "topics": [
+      "styling"
+    ]
+  },
+  {
+    "id": 420,
+    "type": "theoretical",
+    "question": "在 Astro 组件中导入 *.module.css 文件得到什么？",
+    "options": [
+      "随处包含的全局样式表",
+      "CSS 中的服务器 action",
+      "自动深色模式",
+      "本地作用域、带哈希的类名，以对象形式导出供标记中使用"
+    ],
+    "correctIndex": 3,
+    "explanation": "CSS Modules 按文件哈希类名并导出映射，防止冲突，同时让模板中的类用法保持显式。",
+    "docUrl": "https://docs.astro.build/en/guides/styling/",
+    "topics": [
+      "styling"
+    ]
+  },
+  {
+    "id": 421,
+    "type": "theoretical",
+    "question": "首屏以下的 Image 为什么可能故意使用 loading='eager'，或头部图又为何要覆盖相反的默认？",
+    "options": [
+      "Loading 属性会自动改变图片尺寸",
+      "头部（LCP）图片受益于急切/高优先级，而默认懒加载的首屏以下图片不应与首次绘制争抢",
+      "懒加载图片质量更高",
+      "急切加载会禁用优化"
+    ],
+    "correctIndex": 1,
+    "explanation": "Astro 图片对滚动内容默认合理。关键头部图片通常标为 eager，以免被推迟到首次绘制之后。",
+    "docUrl": "https://docs.astro.build/en/guides/images/",
+    "topics": [
+      "images-and-assets"
+    ]
+  },
+  {
+    "id": 422,
+    "type": "theoretical",
+    "question": "生成的 <picture> 中，浏览器在多个格式/媒体来源中选择哪个？",
+    "options": [
+      "第一个类型和媒体条件既受支持又匹配的来源",
+      "总是最大的文件",
+      "列表中最后一个来源",
+      "随机受支持的来源"
+    ],
+    "correctIndex": 0,
+    "explanation": "Picture 来源选择有序：浏览器自顶向下遍历来源，使用第一个可用匹配。",
+    "docUrl": "https://docs.astro.build/en/guides/images/",
+    "topics": [
+      "images-and-assets"
+    ]
+  },
+  {
+    "id": 423,
+    "type": "theoretical",
+    "question": "ClientRouter 导航默认对页面根部施加什么动画？",
+    "options": [
+      "整页重载转圈",
+      "不可能有任何视觉变化",
+      "只有头部动画",
+      "除非元素选择特定过渡，否则新旧页面间交叉淡入淡出"
+    ],
+    "correctIndex": 3,
+    "explanation": "路由器把导航包进视图过渡；默认根部在页面间淡入淡出，具名或有动画的元素则获得更丰富的动效。",
+    "docUrl": "https://docs.astro.build/en/guides/view-transitions/",
+    "topics": [
+      "view-transitions"
+    ]
+  },
+  {
+    "id": 424,
+    "type": "theoretical",
+    "question": "元素上的 transition:animate='slide' 选择什么？",
+    "options": [
+      "服务器端动画 worker",
+      "名为 slide.css 的 CSS 文件",
+      "路由器导航时该元素的具名滑动动画，而非默认淡入淡出",
+      "在过渡期间禁用该元素"
+    ],
+    "correctIndex": 2,
+    "explanation": "transition:animate 为匹配元素选择动画预设（none、initial、slide、fade、scale），覆盖默认交叉淡入淡出行为。",
+    "docUrl": "https://docs.astro.build/en/guides/view-transitions/",
+    "topics": [
+      "view-transitions"
+    ]
+  },
+  {
+    "id": 425,
+    "type": "theoretical",
+    "question": "Astro i18n locales 中形如 { path: 'en', codes: ['en-US', 'en-GB'] } 的条目是为：",
+    "options": [
+      "按语言环境存储密码",
+      "把一个 URL 路径段映射到它所服务的多个 BCP-47 语言环境代码",
+      "禁用语言环境路由",
+      "翻译磁盘上的文件"
+    ],
+    "correctIndex": 1,
+    "explanation": "像 /en 这样的路径可以服务多个地区代码。Astro.currentLocale 随后解析为最匹配访客的代码。",
+    "docUrl": "https://docs.astro.build/en/guides/internationalization/",
+    "topics": [
+      "i18n",
+      "routing"
+    ]
+  },
+  {
+    "id": 426,
+    "type": "theoretical",
+    "question": "prefix-always 与 prefix-other-locales 等 i18n 路由策略有什么区别？",
+    "options": [
+      "它们改变编辑器的默认语言",
+      "它们自动翻译内容文件",
+      "prefix-always 给每个语言环境（包括默认）加语言环境前缀，而 prefix-other-locales 让默认语言环境留在根目录",
+      "它们只影响站点地图输出"
+    ],
+    "correctIndex": 2,
+    "explanation": "路由策略控制 URL 形状：所有语言环境都是 /en/about，或默认英文 /about、法文 /fr/about。",
+    "docUrl": "https://docs.astro.build/en/guides/internationalization/",
+    "topics": [
+      "i18n",
+      "routing"
+    ]
+  },
+  {
+    "id": 427,
+    "type": "theoretical",
+    "question": "Astro 项目中服务器 action 通常在哪里定义和导出？",
+    "options": [
+      "在 src/actions/（通常 src/actions/index.ts），导出为供页面和组件导入的 actions 对象",
+      "在组件的 <script> 标签内",
+      "只在 astro.config.mjs 集成的内部",
+      "在 public/ 中作为静态 JSON"
+    ],
+    "correctIndex": 0,
+    "explanation": "defineAction 调用在服务器上收集成 actions 对象。页面导入该对象以在表单或客户端调用中使用 action。",
+    "docUrl": "https://docs.astro.build/en/guides/actions/",
+    "topics": [
+      "server-actions",
+      "project-structure"
+    ]
+  },
+  {
+    "id": 428,
+    "type": "theoretical",
+    "question": "accept: 'form' 时提交值以字符串到达。数值数量字段在输入模式中通常如何处理？",
+    "options": [
+      "Astro 自动把所有字符串解析为数字",
+      "用 z.coerce.number() 等模式强制转换，使 '3' 在处理函数运行前变成 3",
+      "处理函数对每个字段都收到 File 对象",
+      "数字字段在表单 action 中被禁止"
+    ],
+    "correctIndex": 1,
+    "explanation": "FormData 基于字符串。模式中的强制转换把文本输入转成处理函数期望的类型，否则报校验错误。",
+    "docUrl": "https://docs.astro.build/en/guides/actions/",
+    "topics": [
+      "server-actions",
+      "typescript"
+    ]
+  },
+  {
+    "id": 429,
+    "type": "theoretical",
+    "question": "端点处理函数的 context 参数提供什么？",
+    "options": [
+      "路由参数、Request、redirect/rewrite 辅助函数、locals 及相关按请求工具",
+      "只有响应体文本",
+      "React props 对象",
+      "客户端 DOM"
+    ],
+    "correctIndex": 0,
+    "explanation": "处理函数解构 params 和 request 等 context 值，而不是用类似 Astro 全局的 API，这对动态 API 路由很方便。",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "endpoints",
+      "astro-apis"
+    ]
+  },
+  {
+    "id": 430,
+    "type": "theoretical",
+    "question": "端点文件 src/pages/feed.xml.ts 有什么路由和职责？",
+    "options": [
+      "它创建 /feed.xml/x 子路由",
+      "XML 文件不能是 Astro 端点",
+      "它把 feed.xml 渲染为组件模板",
+      "它通过返回带 XML 内容类型的 XML 响应体提供 GET /feed.xml"
+    ],
+    "correctIndex": 3,
+    "explanation": ".xml 部分是 URL 的一部分。处理函数返回原始 XML 文本，常见为由集合或路由生成的订阅源。",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "endpoints",
+      "routing"
+    ]
+  },
+  {
+    "id": 431,
+    "type": "theoretical",
+    "question": "带适配器的大多静态 Astro 站点中，按需页面如何与预渲染页面共存？",
+    "options": [
+      "每页 output 都必须是 server",
+      "静态站点禁止动态路由",
+      "页面默认预渲染为静态 HTML，个别页面用 prerender = false 选择请求时渲染",
+      "每页需要自己的适配器"
+    ],
+    "correctIndex": 2,
+    "explanation": "默认仍是 SSG。只有导出 prerender = false 的页面才由适配器在请求时按需渲染。",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "ssr-and-adapters",
+      "deployment"
+    ]
+  },
+  {
+    "id": 432,
+    "type": "theoretical",
+    "question": "概念上，Astro 内置 sessions 功能为 SSR 应用存储什么？",
+    "options": [
+      "只有客户端 localStorage 数据",
+      "与发给访客的会话 cookie 关联的服务器端键/值会话数据",
+      "公共文件中的数据库凭据",
+      "dist/ 中的静态 HTML"
+    ],
+    "correctIndex": 1,
+    "explanation": "会话把每位访客状态保存在服务器上（存储支撑），并用 cookie 标识它，而不是信任浏览器中的数据。",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "ssr-and-adapters",
+      "astro-apis"
+    ]
+  },
+  {
+    "id": 433,
+    "type": "theoretical",
+    "question": "remark/rehype Markdown 插件在 astro.config 中注册在哪里？",
+    "options": [
+      "server.headers 下",
+      "每个 Markdown 文件正文内",
+      "config 的 markdown.remarkPlugins 和 markdown.rehypePlugins 数组下",
+      "作为客户端指令"
+    ],
+    "correctIndex": 2,
+    "explanation": "markdown 配置键把 unified 插件喂进 Astro 管线：remark 插件处理 Markdown，rehype 插件处理 HTML 树。",
+    "docUrl": "https://docs.astro.build/en/reference/configuration-reference/",
+    "topics": [
+      "configuration",
+      "markdown-and-mdx"
+    ]
+  },
+  {
+    "id": 434,
+    "type": "theoretical",
+    "question": "image domains / remotePatterns 配置是做什么的？",
+    "options": [
+      "远程图片换装",
+      "选择默认图片格式",
+      "增大图片超时",
+      "把 Image 组件可优化的远程主机列入白名单，其余出于安全拒绝"
+    ],
+    "correctIndex": 3,
+    "explanation": "远程优化是白名单：只有配置的域名或模式可被获取和处理，防止任意 URL 代理。",
+    "docUrl": "https://docs.astro.build/en/guides/images/",
+    "topics": [
+      "configuration",
+      "images-and-assets"
+    ]
+  },
+  {
+    "id": 435,
+    "type": "theoretical",
+    "question": "生成的类型为 getCollection 结果带来什么类型好处？",
+    "options": [
+      "它们总是 any",
+      "条目数据按你的模式类型化，因此访问拼错的 frontmatter 字段会被 astro check 标出",
+      "它们免除模式需要",
+      "它们把条目转换为 React props"
+    ],
+    "correctIndex": 1,
+    "explanation": "生成声明把集合名和条目数据形状与模式绑定，为内容访问提供编辑器和 CI 检查。",
+    "docUrl": "https://docs.astro.build/en/guides/content-collections/",
+    "topics": [
+      "typescript",
+      "content-collections"
+    ]
+  },
+  {
+    "id": 436,
+    "type": "theoretical",
+    "question": "src/env.d.ts 如何扩展以支持自定义环境变量？",
+    "options": [
+      "声明带你的 PUBLIC_ 变量类型的 ImportMetaEnv 接口增强",
+      "把它们加到 topics.json",
+      "重命名 astro.config",
+      "自定义变量无法类型化"
+    ],
+    "correctIndex": 0,
+    "explanation": "增强 ImportMetaEnv 告诉 TypeScript import.meta.env 的形状，使自定义变量得到自动补全，误用时有类型错误。",
+    "docUrl": "https://docs.astro.build/en/guides/typescript/",
+    "topics": [
+      "typescript",
+      "configuration"
+    ]
+  },
+  {
+    "id": 437,
+    "type": "theoretical",
+    "question": "部署到自定义域名时，为什么把 site 设为生产源站？",
+    "options": [
+      "它在静态部署中启用 SSR",
+      "规范链接、站点地图位置和集成生成的绝对 URL 都用它，因此指向真实域名",
+      "浏览器需要它来加载 CSS",
+      "它替代 base 路径"
+    ],
+    "correctIndex": 1,
+    "explanation": "site 是规范源站。站点地图、订阅源和绝对 URL 辅助函数由它构建正确的生产 URL，而不是 localhost。",
+    "docUrl": "https://docs.astro.build/en/guides/deploy/",
+    "topics": [
+      "deployment",
+      "configuration"
+    ]
+  },
+  {
+    "id": 438,
+    "type": "theoretical",
+    "question": "静态 dist/ 构建对回滚有什么运营优势？",
+    "options": [
+      "从不需要回滚",
+      "数据库自动逆向迁移",
+      "重新部署上一个 dist/ 产物可立即恢复确切的旧站点，不涉及服务器状态",
+      "回滚需要 astro dev"
+    ],
+    "correctIndex": 2,
+    "explanation": "静态构建是自包含产物。在大多数主机上发布上一个构建目录可原子替换整个站点。",
+    "docUrl": "https://docs.astro.build/en/guides/deploy/",
+    "topics": [
+      "deployment"
+    ]
+  },
+  {
+    "id": 439,
+    "type": "theoretical",
+    "question": "在 .astro 模板中 isOn 为 false 时给定 <input type='checkbox' checked={isOn} />，渲染什么？",
+    "options": [
+      "字符串属性 checked='false'",
+      "标签内的单词 false",
+      "错误，布尔值不是合法属性",
+      "没有 checked 属性，因为 Astro 省略值为 false 的布尔属性"
+    ],
+    "correctIndex": 3,
+    "explanation": "Astro 特殊处理布尔属性：true 渲染裸属性，false 省略它，与 HTML 语义一致。",
+    "docUrl": "https://docs.astro.build/en/basics/astro-syntax/",
+    "topics": [
+      "components"
+    ]
+  },
+  {
+    "id": 440,
+    "type": "theoretical",
+    "question": "组件 frontmatter 中 import './card.css' 有什么效果，与其 <style> 块不同？",
+    "options": [
+      "导入样式表是全局的（不作用域到组件），而 <style> 内容有作用域",
+      "它删除组件样式",
+      "它把 CSS 当 JavaScript 执行",
+      "导入 CSS 只在 public/ 中有效"
+    ],
+    "correctIndex": 0,
+    "explanation": "普通导入 CSS 进入全局级联。作用域是 .astro 组件内 <style> 块的特性。",
+    "docUrl": "https://docs.astro.build/en/guides/styling/",
+    "topics": [
+      "styling",
+      "components"
+    ]
+  },
+  {
+    "id": 441,
+    "type": "theoretical",
+    "question": "SSR 中 Astro.url.origin 有什么用？",
+    "options": [
+      "设置数据库主机",
+      "读取请求体",
+      "选择 CSS 预处理器",
+      "由协议加主机为当前源站构建绝对 URL，如规范链接"
+    ],
+    "correctIndex": 3,
+    "explanation": "origin 组合传入 URL 的协议和主机，当页面必须为其服务的部署输出绝对链接时很方便。",
+    "docUrl": "https://docs.astro.build/en/reference/api-reference/",
+    "topics": [
+      "astro-apis",
+      "ssr-and-adapters"
+    ]
+  },
+  {
+    "id": 442,
+    "type": "theoretical",
+    "question": "对 [...slug] 页面，getStaticPaths 返回 params { slug: 'guides/astro/start' }。它生成什么 URL？",
+    "options": [
+      "页面前缀下的 /guides/astro/start，斜杠保留为嵌套段",
+      "扁平化的 /guides-astro-start",
+      "只有 /guides",
+      "404，因为 params 不能包含斜杠"
+    ],
+    "correctIndex": 0,
+    "explanation": "Rest 参数接受斜杠连接的值，因此每个返回的 slug 都成为路由前缀下的嵌套路径。",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "routing",
+      "data-fetching"
+    ]
+  },
+  {
+    "id": 443,
+    "type": "theoretical",
+    "question": "MDX 文件中，顶部 ESM 块声明的变量（export const title = 'Hi'）在正文以 {title} 使用时渲染：",
+    "options": [
+      "字面文本 {title}",
+      "'Hi'，因为 MDX 表达式求值模块作用域值",
+      "编译错误，表达式需要 frontmatter",
+      "改为 frontmatter 值"
+    ],
+    "correctIndex": 1,
+    "explanation": "MDX 把文件编译为模块；表达式空洞在该作用域求值，因此导出或声明的常量会渲染进正文。",
+    "docUrl": "https://docs.astro.build/en/guides/markdown-content/",
+    "topics": [
+      "markdown-and-mdx"
+    ]
+  },
+  {
+    "id": 444,
+    "type": "theoretical",
+    "question": "Astro 导入的普通 CSS 文件中，@import 规则必须出现在哪里才合法？",
+    "options": [
+      "文件任意位置",
+      "只在媒体查询内",
+      "文件顶部，在 @charset/@layer 语句之外的其他规则之前",
+      "只在 <style is:global> 块中"
+    ],
+    "correctIndex": 2,
+    "explanation": "CSS 要求 @import 位于样式表开头。Astro 通过 Vite 打包导入 CSS，遵守普通 CSS 放置规则。",
+    "docUrl": "https://docs.astro.build/en/guides/styling/",
+    "topics": [
+      "styling",
+      "configuration"
+    ]
+  },
+  {
+    "id": 445,
+    "type": "theoretical",
+    "question": "src/ 的矢量 SVG 通过 astro:assets Image 使用时会怎样？",
+    "options": [
+      "Astro 以 3 种尺寸栅格化为 PNG",
+      "因不支持 SVG 而失败",
+      "Astro 把 SVG 作为可缩放矢量直接透传，不生成栅格 srcset 变体",
+      "它转换为 Web 组件"
+    ],
+    "correctIndex": 2,
+    "explanation": "SVG 无损缩放，因此 Astro 提供矢量本身，而不是为不需要缩放的格式编造栅格变体。",
+    "docUrl": "https://docs.astro.build/en/guides/images/",
+    "topics": [
+      "images-and-assets"
+    ]
+  },
+  {
+    "id": 446,
+    "type": "theoretical",
+    "question": "机制上，transition:name='hero' 给元素放了什么？",
+    "options": [
+      "协调用的 React key",
+      "与该值匹配的 view-transition-name，使同名的新旧页面快照可以变形",
+      "服务器会话 id",
+      "CSS Modules 类"
+    ],
+    "correctIndex": 1,
+    "explanation": "该指令设置 CSS view-transition-name。路由器配对共享同名离开和到达元素来进行共享元素动画。",
+    "docUrl": "https://docs.astro.build/en/guides/view-transitions/",
+    "topics": [
+      "view-transitions"
+    ]
+  },
+  {
+    "id": 447,
+    "type": "theoretical",
+    "question": "Astro i18n 中，访客 Accept-Language 头的最佳语言环境如何匹配？",
+    "options": [
+      "浏览器只把它发送到 CDN 日志",
+      "什么都不匹配；语言环境只按 URL 匹配",
+      "Astro.params.locale",
+      "Astro.preferredLocale 报告最佳匹配的已配置语言环境，供重定向或渲染决策"
+    ],
+    "correctIndex": 3,
+    "explanation": "preferredLocale 对已配置语言环境协商，让入口路由可把访客重定向到其语言。",
+    "docUrl": "https://docs.astro.build/en/guides/internationalization/",
+    "topics": [
+      "i18n",
+      "astro-apis"
+    ]
+  },
+  {
+    "id": 448,
+    "type": "theoretical",
+    "question": "有适配器的站点中，export const prerender = true 的端点行为如何？",
+    "options": [
+      "其响应在构建时生成并作为静态文件提供，即使站点别处支持 SSR",
+      "它像 prerender = false 一样每次请求运行",
+      "它从输出中删除",
+      "它成为客户端 service worker"
+    ],
+    "correctIndex": 0,
+    "explanation": "prerender = true 把该端点钉在构建时。站点其余部分仍可在页面退出预渲染处按需渲染。",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "endpoints",
+      "ssr-and-adapters"
+    ]
+  },
+  {
+    "id": 449,
+    "type": "theoretical",
+    "question": "为什么孤岛模型让发出的 JavaScript 与交互区域成比例？",
+    "options": [
+      "每个孤岛只发出其框架组件需要的运行时和代码，静态区域不发出任何东西，因此 JS 成本跟随交互而非页面大小",
+      "Astro 按页面大小限制禁止 JavaScript",
+      "所有孤岛不论框架共享一个极小运行时",
+      "静态 HTML 由 JavaScript 提供"
+    ],
+    "correctIndex": 0,
+    "explanation": "交互按孤岛付费。以信息为主的长页面即使很长也几乎不发出 JS。",
+    "docUrl": "https://docs.astro.build/en/concepts/islands/",
+    "topics": [
+      "islands-and-hydration",
+      "client-directives"
+    ]
+  },
+  {
+    "id": 450,
+    "type": "theoretical",
+    "question": "Astro 中哪些组件可以携带客户端指令？",
+    "options": [
+      "只有 .astro 组件，因为它们是孤岛",
+      "只有 <div> 等 HTML 元素",
+      "任何文件，包括 .css",
+      "框架/UI 组件（例如 .tsx、.jsx、.vue、.svelte），不是普通 .astro 组件"
+    ],
+    "correctIndex": 3,
+    "explanation": "水合把框架运行时附加到 UI 组件。普通 .astro 组件是服务器模板，没有可水合的客户端生命周期。",
+    "docUrl": "https://docs.astro.build/en/reference/directives-reference/",
+    "topics": [
+      "client-directives",
+      "components"
+    ]
+  },
+  {
+    "id": 451,
+    "type": "practical",
+    "question": "给定\n\n```\nconst isAdmin = false;\n```\n\n和 <input type='checkbox' checked={isAdmin} readOnly />，渲染的 input 是什么样？",
+    "options": [
+      "存在 checked='false' 属性",
+      "没有 checked 属性，因为 false 布尔值省略它",
+      "存在值为 false 的 checked 属性",
+      "input 被完全移除"
+    ],
+    "correctIndex": 1,
+    "explanation": "布尔属性为 true 时裸渲染，为 false 时省略，因此 isAdmin 为 false 产生未勾选的复选框 input。",
+    "docUrl": "https://docs.astro.build/en/basics/astro-syntax/",
+    "topics": [
+      "components"
+    ]
+  },
+  {
+    "id": 452,
+    "type": "practical",
+    "question": "Wrapper.astro 有 <section {...Astro.props}><slot /></section>，页面使用 <Wrapper id='hero' class='banner'>Hi</Wrapper>。渲染什么？",
+    "options": [
+      "props 作为文本内容的 section",
+      "错误，因为 Astro.props 不能展开",
+      "<section id='hero' class='banner'>Hi</section>",
+      "没有属性的 section，props 被吞掉"
+    ],
+    "correctIndex": 2,
+    "explanation": "展开 Astro.props 把调用方属性转发到 section，slot 提供 'Hi' 子内容。",
+    "docUrl": "https://docs.astro.build/en/basics/astro-components/",
+    "topics": [
+      "components",
+      "astro-apis"
+    ]
+  },
+  {
+    "id": 453,
+    "type": "practical",
+    "question": "请求 https://example.com/pricing 时 frontmatter 计算 const origin = Astro.url.origin;。origin 是什么？",
+    "options": [
+      "https://example.com/pricing",
+      "example.com/pricing",
+      "https://example.com",
+      "frontmatter 中为 undefined"
+    ],
+    "correctIndex": 2,
+    "explanation": "URL.origin 是协议加主机，不含路径和查询。",
+    "docUrl": "https://docs.astro.build/en/reference/api-reference/",
+    "topics": [
+      "astro-apis",
+      "routing"
+    ]
+  },
+  {
+    "id": 454,
+    "type": "practical",
+    "question": "页面文件从 src/pages/blog.astro 重命名为 src/pages/news.astro，未配置重定向。现在访问 /blog：",
+    "options": [
+      "404（或自定义 404 页），/news 提供搬移后的页面",
+      "自动重定向到 /news",
+      "两个 URL 都提供页面",
+      "显示 index.astro 内容"
+    ],
+    "correctIndex": 0,
+    "explanation": "路由跟随文件路径。重命名即搬移路由；除非加了重定向或重写，旧 URL 不复存在。",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "project-structure",
+      "routing"
+    ]
+  },
+  {
+    "id": 455,
+    "type": "practical",
+    "question": "frontmatter 执行 import faqs from '../data/faqs.json';，然后在 JSON 数组有 4 个对象时渲染 {faqs.length} FAQs。显示什么？",
+    "options": [
+      "错误，Astro 不能导入 JSON",
+      "4",
+      "undefined",
+      "原始 JSON 文本"
+    ],
+    "correctIndex": 1,
+    "explanation": "Vite 在服务器端把 JSON 导入解析为 JavaScript 值，因此 .length 读取数组长度。",
+    "docUrl": "https://docs.astro.build/en/guides/data-fetching/",
+    "topics": [
+      "project-structure",
+      "data-fetching"
+    ]
+  },
+  {
+    "id": 456,
+    "type": "practical",
+    "question": "src/pages/[...path].astro 把 {Astro.params.path ?? 'home'} 渲染为标题。访客打开 /。渲染什么？",
+    "options": [
+      "404，因为 rest 路由需要一段",
+      "字面文本 [...path]",
+      "空标题并伴随错误",
+      "'home'，因为 rest 参数在根处为 undefined"
+    ],
+    "correctIndex": 3,
+    "explanation": "捕获全部路由在 / 匹配零段，使 params.path 为 undefined，空值回退提供 'home'。",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "routing"
+    ]
+  },
+  {
+    "id": 457,
+    "type": "practical",
+    "question": "文件存在：src/pages/about.astro（标题 'About us'）和 src/pages/[page].astro（标题来自 Astro.params.page）。访问 /contact 渲染：",
+    "options": [
+      "About us 标题",
+      "动态页面，page = 'contact'",
+      "404",
+      "两个标题拼接"
+    ],
+    "correctIndex": 1,
+    "explanation": "不存在静态 contact.astro，因此动态 [page] 路由匹配并收到 'contact'。",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "routing"
+    ]
+  },
+  {
+    "id": 458,
+    "type": "practical",
+    "question": "布局从 Props 渲染 <title>{title}</title>，页面使用布局但未传 title。浏览器标签显示：",
+    "options": [
+      "布局文件名",
+      "标题文本 'undefined'",
+      "页面第一个标题自动",
+      "空标题，因为表达式对 undefined 渲染为空"
+    ],
+    "correctIndex": 3,
+    "explanation": "undefined 表达式渲染为空文本（不是单词 'undefined'），因此 title 元素为空。",
+    "docUrl": "https://docs.astro.build/en/basics/layouts/",
+    "topics": [
+      "layouts",
+      "components"
+    ]
+  },
+  {
+    "id": 459,
+    "type": "practical",
+    "question": "Outer 有 <div><slot name='content' /></div>。Mid 渲染 <Outer><div slot='content'><slot /></div></Outer>。页面写 <Mid>HELLO</Mid>。HELLO 出现：",
+    "options": [
+      "在外层 div 的 content 插槽内，被 Mid 的内层 div 包裹",
+      "只在 <head> 中",
+      "无处，嵌套命名插槽会丢弃默认内容",
+      "作为 Outer 组件标签文本"
+    ],
+    "correctIndex": 0,
+    "explanation": "Mid 的默认插槽收到 HELLO，Mid 把其默认插槽包裹层放进 Outer 的命名 content 插槽。",
+    "docUrl": "https://docs.astro.build/en/basics/layouts/",
+    "topics": [
+      "layouts",
+      "components"
+    ]
+  },
+  {
+    "id": 460,
+    "type": "practical",
+    "question": "React <Price client:load /> 孤岛价格 $9，经服务器渲染。JS 加载前，慢网络访客看到：",
+    "options": [
+      "服务器 HTML 中的 $9 价格，因为组件先在服务器渲染",
+      "孤岛将挂载处的空白缺口",
+      "错误占位符",
+      "作为文本的 JavaScript 源码"
+    ],
+    "correctIndex": 0,
+    "explanation": "没有 client:only 的孤岛从服务器输出真实 HTML。随后水合让该标记可交互。",
+    "docUrl": "https://docs.astro.build/en/concepts/islands/",
+    "topics": [
+      "islands-and-hydration"
+    ]
+  },
+  {
+    "id": 461,
+    "type": "practical",
+    "question": "<Reviews client:visible /> 位于长文章折叠线以下 3000px 处。首次绘制后立即，其状态是：",
+    "options": [
+      "尚未水合，其 JS 在滚动接近视口时加载",
+      "已水合，因为 visible 只影响 CSS",
+      "3000ms 后水合",
+      "因为不在屏幕内而服务器报错"
+    ],
+    "correctIndex": 0,
+    "explanation": "client:visible 等待视口接近。远在折叠线以下时，首次绘制时孤岛 JS 尚未被请求。",
+    "docUrl": "https://docs.astro.build/en/reference/directives-reference/",
+    "topics": [
+      "client-directives"
+    ]
+  },
+  {
+    "id": 462,
+    "type": "practical",
+    "question": "访客操作系统为浅色模式时有 <ThemePicker client:media='(prefers-color-scheme: dark)' />。水合情况：",
+    "options": [
+      "不论媒体立即运行",
+      "用户点击后才运行",
+      "媒体查询不匹配期间不运行，直到操作系统切换到深色",
+      "以浅色专用包大小惩罚运行"
+    ],
+    "correctIndex": 2,
+    "explanation": "该指令只在媒体查询匹配时水合。浅色模式不匹配 prefers-color-scheme: dark。",
+    "docUrl": "https://docs.astro.build/en/reference/directives-reference/",
+    "topics": [
+      "client-directives"
+    ]
+  },
+  {
+    "id": 463,
+    "type": "practical",
+    "question": "条目 publishedAt 为 2024-01-01（'Old'）、2026-05-01（'Newest'）、2025-01-01（'Middle'）。frontmatter 按 publishedAt 降序排序并渲染 sorted[0].data.title。显示什么？",
+    "options": [
+      "Old",
+      "Middle",
+      "最先加载的文件",
+      "Newest"
+    ],
+    "correctIndex": 3,
+    "explanation": "日期降序把 2026 条目排第一，因此索引 0 是 'Newest'。",
+    "docUrl": "https://docs.astro.build/en/guides/content-collections/",
+    "topics": [
+      "content-collections",
+      "data-fetching"
+    ]
+  },
+  {
+    "id": 464,
+    "type": "practical",
+    "question": "详情页执行 const entry = await getEntry('blog', Astro.params.slug); if (!entry) return Astro.redirect('/blog');，slug 为 'missing'。SSR 访客得到：",
+    "options": [
+      "读取 entry.data 时崩溃",
+      "到 /blog 的重定向响应，因为 getEntry 解析为 undefined",
+      "空的状态 200 页面",
+      "自动回退到最新博客文章"
+    ],
+    "correctIndex": 1,
+    "explanation": "未知 id 时 getEntry 返回 undefined。返回 Astro.redirect 发出按请求重定向而不是渲染。",
+    "docUrl": "https://docs.astro.build/en/guides/content-collections/",
+    "topics": [
+      "content-collections",
+      "astro-apis"
+    ]
+  },
+  {
+    "id": 465,
+    "type": "practical",
+    "question": "MDX 文件以 export const year = 2026; 开头，正文写 'Copyright {year}'。渲染页面显示：",
+    "options": [
+      "字面 Copyright {year}",
+      "正文中导出导致构建错误",
+      "Copyright undefined",
+      "Copyright 2026"
+    ],
+    "correctIndex": 3,
+    "explanation": "ESM 导出在模块作用域中，因此表达式空洞把 2026 插值进段落。",
+    "docUrl": "https://docs.astro.build/en/guides/markdown-content/",
+    "topics": [
+      "markdown-and-mdx"
+    ]
+  },
+  {
+    "id": 466,
+    "type": "practical",
+    "question": "内容 .mdx 条目导入 Vue <Faq client:visible /> 并通过 <Content /> 在文章中间渲染它。加载时 FAQ：",
+    "options": [
+      "失败，因为 MDX 内容不能水合",
+      "服务器渲染，随后按 client:visible 在滚动进入视口时水合",
+      "急切水合，MDX 中忽略指令",
+      "渲染为转义的代码文本"
+    ],
+    "correctIndex": 1,
+    "explanation": "MDX 编译为组件树，因此导入的框架组件在用 Content 渲染时保留客户端指令。",
+    "docUrl": "https://docs.astro.build/en/guides/markdown-content/",
+    "topics": [
+      "markdown-and-mdx",
+      "client-directives",
+      "content-collections"
+    ]
+  },
+  {
+    "id": 467,
+    "type": "practical",
+    "question": "frontmatter 获取 JSON 数组 [{t:'A'},{t:'B'},{t:'C'}] 并映射为列表中的 <li>{item.t}</li> 项。列表包含：",
+    "options": [
+      "按序的 A、B、C 项",
+      "只有 'A'，获取到一个就停",
+      "一项中的原始 JSON 字符串",
+      "三个空项，因为不是 .t 而是 data.t"
+    ],
+    "correctIndex": 0,
+    "explanation": "获取的普通 JSON 对象直接使用（不同于集合条目），因此 item.t 读取每个对象的 t 字段。",
+    "docUrl": "https://docs.astro.build/en/guides/data-fetching/",
+    "topics": [
+      "data-fetching"
+    ]
+  },
+  {
+    "id": 468,
+    "type": "practical",
+    "question": "frontmatter 中 Promise.all([fetchSlow(), fetchFast()]) resolve。解构的 [slowRes, fastRes] 顺序是：",
+    "options": [
+      "快的在先，因为它先完成",
+      "每次运行随机",
+      "输入顺序：slowRes 是第一个 fetch 的响应，即使它更晚完成",
+      "undefined，Promise.all 丢弃慢结果"
+    ],
+    "correctIndex": 2,
+    "explanation": "Promise.all 在结果数组中保留输入顺序，不看完成顺序。",
+    "docUrl": "https://docs.astro.build/en/guides/data-fetching/",
+    "topics": [
+      "data-fetching",
+      "typescript"
+    ]
+  },
+  {
+    "id": 469,
+    "type": "practical",
+    "question": "Card.astro 作用域样式设置 .card { border: 1px solid; }。页面在任何 Card 之外也有自己的 <div class='card'>Outside</div>。该外层 div 得到：",
+    "options": [
+      "边框，因为类名按名称全局",
+      "仅开发环境边框",
+      "来自 Card 规则的无边框，因为该元素不在 Card.astro 内编写",
+      "两个文件叠加的双边框"
+    ],
+    "correctIndex": 2,
+    "explanation": "作用域样式只附着于在该组件中编写的标记，因此别处同名类不受影响。",
+    "docUrl": "https://docs.astro.build/en/guides/styling/",
+    "topics": [
+      "styling",
+      "components"
+    ]
+  },
+  {
+    "id": 470,
+    "type": "practical",
+    "question": "给定 <span class:list={[['chip', 'chip-sm'], { active: true, disabled: false }]} />，span 的 class 是：",
+    "options": [
+      "chip chip-sm active",
+      "chip chip-sm active disabled",
+      "只有 active",
+      "chip-sm active"
+    ],
+    "correctIndex": 0,
+    "explanation": "嵌套数组扁平化，值为真值的对象键包含在内，因此排除 disabled（false）。",
+    "docUrl": "https://docs.astro.build/en/guides/styling/",
+    "topics": [
+      "styling",
+      "components"
+    ]
+  },
+  {
+    "id": 471,
+    "type": "practical",
+    "question": "给定 <Image src={hero} alt='' widths={[300, 600]} sizes='100vw' />，在 DPR 2 的 320px 宽手机视口中，浏览器最可能选择：",
+    "options": [
+      "300w 候选，因为它在第一位",
+      "600w 候选，因为 320 CSS px 在 DPR 2 需要约 640 图像 px，600 是最接近的足够候选",
+      "未触动的原全尺寸文件",
+      "没有 srcset，sizes 禁用响应式"
+    ],
+    "correctIndex": 1,
+    "explanation": "sizes=100vw 时插槽为 320 CSS px；DPR 2 时需要约 640 图像 px，因此浏览器选择 600w 候选。",
+    "docUrl": "https://docs.astro.build/en/guides/images/",
+    "topics": [
+      "images-and-assets"
+    ]
+  },
+  {
+    "id": 472,
+    "type": "practical",
+    "question": "配置把 cdn.example.com 列入白名单，代码写 <Image src='https://cdn.example.com/a.jpg' width={800} height={400} alt='A' />。构建：",
+    "options": [
+      "拒绝它，因为远程图片被禁止",
+      "未优化地输出并警告无尺寸",
+      "只在浏览器运行时获取它",
+      "优化它并输出 width=800 height=400 属性来防止布局偏移"
+    ],
+    "correctIndex": 3,
+    "explanation": "带显式尺寸的白名单远程图片像本地图片一样处理，并保留正确长宽比框。",
+    "docUrl": "https://docs.astro.build/en/guides/images/",
+    "topics": [
+      "images-and-assets",
+      "configuration"
+    ]
+  },
+  {
+    "id": 473,
+    "type": "practical",
+    "question": "在 /list 缩略图有 transition:name='cover-7'；在 /item/7 大封面同名。用 ClientRouter 点进去：",
+    "options": [
+      "整页重载并忽略名称",
+      "缩略图通过共享 view-transition-name 变形为大封面",
+      "屏幕上重复两图",
+      "悬停前隐藏封面"
+    ],
+    "correctIndex": 1,
+    "explanation": "匹配的名称配对离开和到达元素，使路由器把一个动画成另一个。",
+    "docUrl": "https://docs.astro.build/en/guides/view-transitions/",
+    "topics": [
+      "view-transitions",
+      "images-and-assets"
+    ]
+  },
+  {
+    "id": 474,
+    "type": "practical",
+    "question": "安装 ClientRouter 后，用户点击 <a href='https://other.example/page'>。导航：",
+    "options": [
+      "被拦截并就地替换",
+      "因跨源被阻止而失败",
+      "打开页内模态框",
+      "正常整页导航离开站点"
+    ],
+    "correctIndex": 3,
+    "explanation": "路由器只增强同源链接。外部 URL 回退到标准浏览器导航。",
+    "docUrl": "https://docs.astro.build/en/guides/view-transitions/",
+    "topics": [
+      "view-transitions",
+      "routing"
+    ]
+  },
+  {
+    "id": 475,
+    "type": "practical",
+    "question": "配置：defaultLocale 'en'、prefixDefaultLocale false。在 currentLocale 为 'en' 的 /en-root 页，getRelativeLocaleUrl(Astro.currentLocale, 'contact') 返回：",
+    "options": [
+      "/en/contact",
+      "作为相对文件路径的 en/contact",
+      "/contact",
+      "https://example.com/contact"
+    ],
+    "correctIndex": 2,
+    "explanation": "此策略下默认语言环境不带前缀，因此英文联系页 URL 就是 /contact。",
+    "docUrl": "https://docs.astro.build/en/guides/internationalization/",
+    "topics": [
+      "i18n",
+      "astro-apis"
+    ]
+  },
+  {
+    "id": 476,
+    "type": "practical",
+    "question": "表单 action 处理函数返回 { message: 'Subscribed' }，客户端代码执行 const res = await actions.subscribe(data); if (res.data) show(res.data.message)。成功时用户看到：",
+    "options": [
+      "'Subscribed'，从 action 结果 data 读取",
+      "处理函数源码",
+      "空横幅，因为 data 被隐藏",
+      "需要整页重载才能读取"
+    ],
+    "correctIndex": 0,
+    "explanation": "程序化 action 调用 resolve 为 { data, error }；成功时 data 携带处理函数返回的对象。",
+    "docUrl": "https://docs.astro.build/en/guides/actions/",
+    "topics": [
+      "server-actions"
+    ]
+  },
+  {
+    "id": 477,
+    "type": "practical",
+    "question": "action 处理函数检查 ctx.locals.user，未找到时抛出 new ActionError({ code: 'UNAUTHORIZED', message: 'Log in first' })。检查结果的表单页看到：",
+    "options": [
+      "成功的空结果",
+      "error.code 'UNAUTHORIZED' 消息 'Log in first'，且处理函数成功逻辑从未运行",
+      "状态 200 问候",
+      "只有浏览器控制台警告"
+    ],
+    "correctIndex": 1,
+    "explanation": "ActionError 以 result.error 显示其 code 和消息，让页面渲染登录提示。",
+    "docUrl": "https://docs.astro.build/en/guides/actions/",
+    "topics": [
+      "server-actions",
+      "ssr-and-adapters"
+    ]
+  },
+  {
+    "id": 478,
+    "type": "practical",
+    "question": "端点代码：return Response.json({ error: 'Not found' }, { status: 404 });。客户端 fetch 检查 res.status。读到：",
+    "options": [
+      "200，因为 JSON 强制成功",
+      "201 created",
+      "404，JSON 错误体仍可解析",
+      "500，因为错误体变服务器错误"
+    ],
+    "correctIndex": 2,
+    "explanation": "Response.json 遵守 status 选项，因此客户端收到真正的 404，其响应体仍可解析为 JSON。",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "endpoints"
+    ]
+  },
+  {
+    "id": 479,
+    "type": "practical",
+    "question": "端点处理函数对调用 /api/search?q=astro 执行 const q = new URL(request.url).searchParams.get('q');。q 是：",
+    "options": [
+      "'search'",
+      "undefined，端点不能读查询",
+      "完整 URL 字符串",
+      "'astro'，从查询字符串解码"
+    ],
+    "correctIndex": 3,
+    "explanation": "Request URL 携带查询，因此此次调用 searchParams.get('q') 返回 'astro'。",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "endpoints",
+      "astro-apis"
+    ]
+  },
+  {
+    "id": 480,
+    "type": "practical",
+    "question": "中间件设置 context.locals.role = 'editor'。页面渲染 <p>{Astro.locals.role}</p>。访客看到：",
+    "options": [
+      "undefined，locals 只供中间件",
+      "'editor'，因为中间件设置的 locals 在页面请求中可读",
+      "'role'",
+      "构建错误，locals 需要数据库"
+    ],
+    "correctIndex": 1,
+    "explanation": "中间件和处理函数共享同一按请求 locals 对象，因此 onRequest 中设置的值页面可用。",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "ssr-and-adapters",
+      "astro-apis"
+    ]
+  },
+  {
+    "id": 481,
+    "type": "practical",
+    "question": "服务器输出站点中，页面导出 prerender = true 并渲染 <time>{new Date().toISOString()}</time>。相隔一小时的两个访客看到：",
+    "options": [
+      "各自请求时间",
+      "相差一小时的时间",
+      "没有 time 元素",
+      "相同构建时时间戳，因为该页面在构建时只渲染一次"
+    ],
+    "correctIndex": 3,
+    "explanation": "prerender = true 把页面钉在构建输出。其 frontmatter 在构建期间运行，不是每次访问。",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "ssr-and-adapters",
+      "deployment"
+    ]
+  },
+  {
+    "id": 482,
+    "type": "practical",
+    "question": "PUBLIC_BACKEND_URL=https://old.example 烘焙进生产构建；团队把 .env 改为 https://new.example 后不重新构建直接重新部署。调用 import.meta.env.PUBLIC_BACKEND_URL 的客户端代码仍使用：",
+    "options": [
+      "运行时自动用 https://new.example",
+      "https://old.example，因为环境值在构建时内联，需要重新构建",
+      "访客浏览器重启前为空字符串",
+      "每请求服务器当前进程环境"
+    ],
+    "correctIndex": 1,
+    "explanation": "公共环境值在构建时替换进包。改 .env 只在下次构建生效。",
+    "docUrl": "https://docs.astro.build/en/reference/configuration-reference/",
+    "topics": [
+      "configuration",
+      "deployment"
+    ]
+  },
+  {
+    "id": 483,
+    "type": "practical",
+    "question": "配置 site 'https://example.com'、base '/docs'，带站点地图集成。/about 的站点地图位置是：",
+    "options": [
+      "https://example.com/docs/about/，同时遵守 site 和 base",
+      "忽略 base 的 https://example.com/about/",
+      "相对的 /about",
+      "https://localhost/docs/about/"
+    ],
+    "correctIndex": 0,
+    "explanation": "站点地图 URL 由 site 给出绝对值，并包含站点提供服务处配置的 base 路径。",
+    "docUrl": "https://docs.astro.build/en/reference/configuration-reference/",
+    "topics": [
+      "configuration",
+      "deployment"
+    ]
+  },
+  {
+    "id": 484,
+    "type": "practical",
+    "question": "按钮组件声明 Props { variant?: 'primary' | 'secondary' }，页面写 <Btn variant='danger' />。astro check 报告：",
+    "options": [
+      "运行时前什么都不报告",
+      "只有 CSS 错误",
+      "类型错误：variant 处 'danger' 不能赋给 'primary' | 'secondary'",
+      "它自动把 danger 修正为 primary"
+    ],
+    "correctIndex": 2,
+    "explanation": "字面联合 prop 类型在使用处检查，因此联合外的字符串会让 astro check 失败。",
+    "docUrl": "https://docs.astro.build/en/guides/typescript/",
+    "topics": [
+      "typescript",
+      "components"
+    ]
+  },
+  {
+    "id": 485,
+    "type": "practical",
+    "question": "布局 Props 声明 { title: string }（必填），页面传 title={123}。astro check 下发生什么？",
+    "options": [
+      "123 被静默字符串化并通过",
+      "title 自动变为可选",
+      "类型错误，因为 number 不能赋给 string prop",
+      "布局渲染 123 且处处无诊断"
+    ],
+    "correctIndex": 2,
+    "explanation": "必填 string props 在检查时拒绝数字，在运行时渲染强制转换任何东西之前抓出错误。",
+    "docUrl": "https://docs.astro.build/en/guides/typescript/",
+    "topics": [
+      "typescript",
+      "layouts"
+    ]
+  },
+  {
+    "id": 486,
+    "type": "practical",
+    "question": "astro build 成功后，开发者运行 npm run preview 并打开 /about。服务器：",
+    "options": [
+      "从 dist/ 输出本地提供构建出的 /about 页面",
+      "改为启动带 HMR 的 astro dev",
+      "把 dist/ 上传到主机",
+      "每次请求从 src/ 重新构建"
+    ],
+    "correctIndex": 0,
+    "explanation": "preview 提供生产输出文件夹，让你能核对将部署的确切内容。",
+    "docUrl": "https://docs.astro.build/en/reference/cli-reference/",
+    "topics": [
+      "deployment",
+      "configuration"
+    ]
+  },
+  {
+    "id": 487,
+    "type": "practical",
+    "question": "项目使用 adapter: vercel()、output 'server'。部署意味着请求时页面和端点作为以下运行：",
+    "options": [
+      "只有静态文件；忽略适配器",
+      "适配器为按需渲染创建的 serverless/边缘函数",
+      "访客机器上的开发服务器",
+      "客户端 Astro worker"
+    ],
+    "correctIndex": 1,
+    "explanation": "平台适配器把按需渲染打包进该平台的函数运行时，预渲染输出保持静态。",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "deployment",
+      "ssr-and-adapters"
+    ]
+  },
+  {
+    "id": 488,
+    "type": "practical",
+    "question": "页面把不可序列化的 Date 对象 prop 传给期望调用 date.getFullYear() 的水合 React 孤岛。孤岛收到：",
+    "options": [
+      "相同的服务器 Date 实例",
+      "服务器端数据库句柄",
+      "按需重建 Date 的函数",
+      "不是可用的 Date（props 必须可序列化），因此孤岛出错或警告，而不是对真 Date 调用方法"
+    ],
+    "correctIndex": 3,
+    "explanation": "孤岛 props 跨序列化边界到浏览器。Date 实例等富对象无法完整幸存，因此应传字符串或时间戳并在客户端重建。",
+    "docUrl": "https://docs.astro.build/en/concepts/islands/",
+    "topics": [
+      "islands-and-hydration",
+      "client-directives"
+    ]
+  },
+  {
+    "id": 489,
+    "type": "practical",
+    "question": "<Chat client:idle /> 小部件在缓慢忙碌页面上于空闲水合前立即被点击按钮。可能性体验是：",
+    "options": [
+      "即时响应，idle 表示已预载",
+      "点击暂无作用，因为孤岛尚未水合；它在后续空闲时段变得可交互",
+      "整页重载",
+      "服务器瞬间渲染聊天会话"
+    ],
+    "correctIndex": 1,
+    "explanation": "client:idle 有意推迟非关键小部件的水合，以较轻初始加载换取即时交互。",
+    "docUrl": "https://docs.astro.build/en/reference/directives-reference/",
+    "topics": [
+      "client-directives",
+      "islands-and-hydration"
+    ]
+  },
+  {
+    "id": 490,
+    "type": "practical",
+    "question": "<Map client:only='vue' /> 用于依赖 window 的仅浏览器地图库。初始 HTML 包含：",
+    "options": [
+      "服务器完全渲染的地图瓦片",
+      "地图加水合控件",
+      "Vue SSR 的静态 HTML 后备内容",
+      "没有地图 HTML，因为 client:only 跳过服务器渲染，Vue 在浏览器中完全挂载它"
+    ],
+    "correctIndex": 3,
+    "explanation": "client:only 把渲染留给客户端，这对依赖 window 的小部件恰好正确，对 SEO 关键内容则错误。",
+    "docUrl": "https://docs.astro.build/en/reference/directives-reference/",
+    "topics": [
+      "client-directives",
+      "islands-and-hydration"
+    ]
+  },
+  {
+    "id": 491,
+    "type": "practical",
+    "question": "博客条目省略必填模式字段 title: z.string()。构建站点：",
+    "options": [
+      "title 默认设为文件名",
+      "无错误静默省略条目",
+      "内容校验失败，报告哪个条目和字段无效",
+      "title 设为 null 并渲染 'null'"
+    ],
+    "correctIndex": 2,
+    "explanation": "无默认值的必填字段对每个条目校验。缺失 title 是构建时指出条目的模式错误。",
+    "docUrl": "https://docs.astro.build/en/guides/content-collections/",
+    "topics": [
+      "content-collections",
+      "typescript"
+    ]
+  },
+  {
+    "id": 492,
+    "type": "practical",
+    "question": "Glob loader 基路径 './src/content/blog' 以模式 '**/*.md' 在顶层加载 '2024/hello.md'。其生成的条目 id 是：",
+    "options": [
+      "'2024/hello'，包含相对基路径的嵌套文件夹路径",
+      "只有 'hello'，忽略文件夹",
+      "'src/content/blog/2024/hello.md'",
+      "每次构建随机 UUID"
+    ],
+    "correctIndex": 0,
+    "explanation": "默认 glob id 保留相对 loader 基路径的路径（去掉扩展名），嵌套文件保留文件夹前缀。",
+    "docUrl": "https://docs.astro.build/en/guides/content-collections/",
+    "topics": [
+      "content-collections",
+      "project-structure"
+    ]
+  },
+  {
+    "id": 493,
+    "type": "practical",
+    "question": "用 <Content /> 渲染的 .mdx 条目导入 Signoff.astro 并放两次 <Signoff />。渲染页面显示：",
+    "options": [
+      "两个渲染出的 Signoff 块，因为 MDX 组件用法正常编译",
+      "一个块，重复被去重",
+      "两次转义的 <Signoff /> 文本",
+      "构建错误，.astro 不能在 MDX 中使用"
+    ],
+    "correctIndex": 0,
+    "explanation": "MDX 把内容视为组件树，因此导入的 Astro 组件在条目中任何放置处都渲染。",
+    "docUrl": "https://docs.astro.build/en/guides/markdown-content/",
+    "topics": [
+      "markdown-and-mdx",
+      "components",
+      "content-collections"
+    ]
+  },
+  {
+    "id": 494,
+    "type": "practical",
+    "question": "构建 frontmatter：const res = await fetch(cms); if (!res.ok) throw new Error('CMS failed'); 然后用 res.json()。部署时 CMS 返回 500。结果：",
+    "options": [
+      "构建以空内容成功",
+      "访客看到缓存的旧页面",
+      "astro build 以 'CMS failed' 失败，不发布任何新内容",
+      "浏览器按访客重试 CMS"
+    ],
+    "correctIndex": 2,
+    "explanation": "fetch 在 HTTP 500 时 resolve，因此显式 ok 检查抛出。未捕获抛出中止构建，坏输出不会发出。",
+    "docUrl": "https://docs.astro.build/en/guides/data-fetching/",
+    "topics": [
+      "data-fetching",
+      "deployment"
+    ]
+  },
+  {
+    "id": 495,
+    "type": "practical",
+    "question": "给定\n\n```\nconst theme = 'dark';\n```\n\n和 <script define:vars={{ theme }}>console.log(theme);</script>，浏览器控制台显示：",
+    "options": [
+      "undefined，define:vars 只供样式",
+      "整个 frontmatter 对象",
+      "引用错误，theme 只在服务器",
+      "'dark'，由 Astro 作为变量注入脚本"
+    ],
+    "correctIndex": 3,
+    "explanation": "脚本上的 define:vars 发出序列化值的声明，因此 theme 在浏览器脚本作用域中为 'dark'。",
+    "docUrl": "https://docs.astro.build/en/basics/astro-syntax/",
+    "topics": [
+      "styling",
+      "components"
+    ]
+  },
+  {
+    "id": 496,
+    "type": "practical",
+    "question": "给定 <Picture src={hero} formats={['webp']} />，在没有 WebP 支持的浏览器访问，浏览器显示：",
+    "options": [
+      "破图图标",
+      "生成 picture 元素中的原格式回退图片",
+      "什么都没有，不支持格式移除图片",
+      "实时制作的 AVIF 转换"
+    ],
+    "correctIndex": 1,
+    "explanation": "生成的 picture 保留原图片为回退来源，因此不支持格式会降级为基础图片而不是破图。",
+    "docUrl": "https://docs.astro.build/en/guides/images/",
+    "topics": [
+      "images-and-assets"
+    ]
+  },
+  {
+    "id": 497,
+    "type": "practical",
+    "question": "购物车徽章孤岛（状态 3）位于 transition:persist 头部。用户硬重载页面（F5）。徽章现在显示：",
+    "options": [
+      "3，重载也持久化",
+      "错误，persist 禁止重载",
+      "WebSocket 重连前什么都不显示",
+      "新文档的服务器渲染初始值，因为 persist 只在客户端路由器导航中幸存"
+    ],
+    "correctIndex": 3,
+    "explanation": "transition:persist 在单个文档会话的拦截导航中携带 DOM。真重载启动全新文档和全新孤岛状态。",
+    "docUrl": "https://docs.astro.build/en/guides/view-transitions/",
+    "topics": [
+      "view-transitions",
+      "islands-and-hydration"
+    ]
+  },
+  {
+    "id": 498,
+    "type": "practical",
+    "question": "i18n 回退把 fr 映射到 en，/fr/pricing 没有法文页而 /pricing（英文）存在。访问 /fr/pricing：",
+    "options": [
+      "因法文页缺失而 404",
+      "通过回退在 /fr/pricing URL 提供英文定价页",
+      "永久重定向到 /pricing",
+      "自动翻译英文页"
+    ],
+    "correctIndex": 1,
+    "explanation": "回退原位提供回退语言环境内容，因此法文 URL 渲染英文页而不是 404。",
+    "docUrl": "https://docs.astro.build/en/guides/internationalization/",
+    "topics": [
+      "i18n",
+      "routing"
+    ]
+  },
+  {
+    "id": 499,
+    "type": "practical",
+    "question": "搜索框需要其他页面链接到的可缓存 GET 结果（/?q=astro 式 URL），结账表单则修改订单。选择：",
+    "options": [
+      "搜索查询用端点，订单修改用服务器 action",
+      "两者都用 action，链接不能指向 action",
+      "两者都用端点，action 不能校验",
+      "都不是；两者都必须客户端获取公共 API"
+    ],
+    "correctIndex": 0,
+    "explanation": "可共享、可缓存的读取应放端点或页面；带类型校验的状态变更提交应放 action。",
+    "docUrl": "https://docs.astro.build/en/guides/actions/",
+    "topics": [
+      "server-actions",
+      "endpoints"
+    ]
+  },
+  {
+    "id": 500,
+    "type": "practical",
+    "question": "站点 output 为 'server' 带 Node 适配器。路由 /feed.xml.ts 有 prerender = true，而 /account 有 prerender = false。运行时：",
+    "options": [
+      "两者都按相同方式按请求渲染",
+      "没有浏览器两者都不提供",
+      "feed 由构建时输出提供，而 /account 按请求按需渲染",
+      "feed 按请求渲染，/account 为静态"
+    ],
+    "correctIndex": 2,
+    "explanation": "prerender 按路由：feed 在构建时生成，账户页每次鉴权请求都全新执行 frontmatter。",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "ssr-and-adapters",
+      "endpoints"
     ]
   }
 ];

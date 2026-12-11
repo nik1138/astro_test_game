@@ -195,7 +195,7 @@
     "slug": "ssr-and-adapters",
     "label": "SSR and Adapters",
     "group": "Server",
-    "docUrl": "https://docs.astro.build/en/guides/server-rendering/",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
     "labels": {
       "en": "SSR and Adapters",
       "fr": "SSR et adaptateurs",
@@ -219,7 +219,7 @@
     "slug": "typescript",
     "label": "TypeScript",
     "group": "Tooling",
-    "docUrl": "https://docs.astro.build/en/basics/astro-with-typescript/",
+    "docUrl": "https://docs.astro.build/en/guides/typescript/",
     "labels": {
       "en": "TypeScript",
       "fr": "TypeScript",
@@ -231,7 +231,7 @@
     "slug": "deployment",
     "label": "Deployment",
     "group": "Tooling",
-    "docUrl": "https://docs.astro.build/en/basics/deploy-your-site/",
+    "docUrl": "https://docs.astro.build/en/guides/deploy/",
     "labels": {
       "en": "Deployment",
       "fr": "Déploiement",

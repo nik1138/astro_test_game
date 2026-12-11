@@ -1,4 +1,6 @@
-// Astro questions (fr), from the standalone question bank.
+// Translated from i18n/en.js (standalone question bank).
+// type, topics and correctIndex are identical across locales; docUrl is
+// localized only for MDN pages (en-US -> fr), identical otherwise.
 export const questions = [
   {
     "id": 1,
@@ -82,7 +84,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Exporter interface Props permet la vérification des types des props acceptées par le composant.",
-    "docUrl": "https://docs.astro.build/en/basics/astro-with-typescript/",
+    "docUrl": "https://docs.astro.build/en/guides/typescript/",
     "topics": [
       "components",
       "typescript"
@@ -522,7 +524,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Avec l'intégration MDX, les fichiers de contenu peuvent incorporer des composants interactifs et des expressions de type JSX.",
-    "docUrl": "https://docs.astro.build/en/guides/mdx/",
+    "docUrl": "https://docs.astro.build/en/guides/markdown-content/",
     "topics": [
       "markdown-and-mdx"
     ]
@@ -880,7 +882,7 @@ export const questions = [
   {
     "id": 51,
     "type": "practical",
-    "question": "Étant donné --- const title = 'Hello'; --- et <h1>{title}</h1>, que rend-il ?",
+    "question": "Étant donné\n\n```\nconst title = 'Hello';\n```\n\net <h1>{title}</h1>, que rend-il ?",
     "options": [
       "<h1>Hello</h1>",
       "<h1>{title}</h1>",
@@ -897,7 +899,7 @@ export const questions = [
   {
     "id": 52,
     "type": "practical",
-    "question": "Étant donné --- const items = ['a','b']; --- et {items.map(i => <li>{i}</li>)}, quelle est la sortie ?",
+    "question": "Étant donné\n\n```\nconst items = ['a','b'];\n```\n\net {items.map(i => <li>{i}</li>)}, quelle est la sortie ?",
     "options": [
       "Le tableau affiché comme [object Object]",
       "Deux éléments li contenant a et b",
@@ -914,7 +916,7 @@ export const questions = [
   {
     "id": 53,
     "type": "practical",
-    "question": "Étant donné --- const show = false; --- et {show && <p>Hi</p>}, que rend-il ?",
+    "question": "Étant donné\n\n```\nconst show = false;\n```\n\net {show && <p>Hi</p>}, que rend-il ?",
     "options": [
       "<p>Hi</p>",
       "Le texte false affiché visiblement comme un paragraphe",
@@ -958,7 +960,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Les valeurs par défaut de déstructuration sont la manière idiomatique de donner des valeurs de repli aux props.",
-    "docUrl": "https://docs.astro.build/en/basics/astro-with-typescript/",
+    "docUrl": "https://docs.astro.build/en/guides/typescript/",
     "topics": [
       "components",
       "typescript"
@@ -1019,7 +1021,7 @@ export const questions = [
   {
     "id": 59,
     "type": "practical",
-    "question": "Étant donné --- const html = '<b>bold</b>'; --- et <div set:html={html} />, qu'est-ce qui est inséré ?",
+    "question": "Étant donné\n\n```\nconst html = '<b>bold</b>';\n```\n\net <div set:html={html} />, qu'est-ce qui est inséré ?",
     "options": [
       "Du HTML brut qui se rend en texte gras",
       "Le texte échappé &lt;b&gt;bold&lt;/b&gt;",
@@ -1036,7 +1038,7 @@ export const questions = [
   {
     "id": 60,
     "type": "practical",
-    "question": "Étant donné --- const html = '<b>bold</b>'; --- et <div>{html}</div>, que voit le visiteur ?",
+    "question": "Étant donné\n\n```\nconst html = '<b>bold</b>';\n```\n\net <div>{html}</div>, que voit le visiteur ?",
     "options": [
       "Un texte gras",
       "Le texte littéral <b>bold</b>",
@@ -1192,7 +1194,7 @@ export const questions = [
   {
     "id": 69,
     "type": "practical",
-    "question": "Un fichier markdown avec frontmatter --- title: Post --- est ajouté à une collection de contenu de blog. Comment accéder à title ?",
+    "question": "Un fichier markdown avec frontmatter\n\n```\ntitle: Post\n```\n\nest ajouté à une collection de contenu de blog. Comment accéder à title ?",
     "options": [
       "Via Astro.props.title automatiquement",
       "Via entry.frontmatter.title dans la nouvelle API",
@@ -1447,7 +1449,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "MDX avec l'intégration prend en charge les composants et les directives client comme les pages .astro.",
-    "docUrl": "https://docs.astro.build/en/guides/mdx/",
+    "docUrl": "https://docs.astro.build/en/guides/markdown-content/",
     "topics": [
       "markdown-and-mdx",
       "client-directives"
@@ -1501,7 +1503,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "La désactivation du pré-rendu par route mélange des pages statiques et rendues côté serveur sous une sortie SSR.",
-    "docUrl": "https://docs.astro.build/en/guides/server-rendering/",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
     "topics": [
       "ssr-and-adapters",
       "routing"
@@ -1519,7 +1521,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Les adaptateurs branchent le rendu serveur d'Astro sur un runtime tel que Node, Vercel ou Cloudflare.",
-    "docUrl": "https://docs.astro.build/en/guides/server-rendering/",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
     "topics": [
       "ssr-and-adapters",
       "configuration"
@@ -1537,7 +1539,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Le middleware enveloppe le traitement de la requête ; context.locals s'écoule vers la route correspondante.",
-    "docUrl": "https://docs.astro.build/en/guides/server-rendering/",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
     "topics": [
       "ssr-and-adapters",
       "astro-apis"
@@ -1937,7 +1939,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "La sortie serveur nécessite un adaptateur tel que Node, Vercel ou Cloudflare pour exécuter les requêtes.",
-    "docUrl": "https://docs.astro.build/en/guides/server-rendering/",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
     "topics": [
       "ssr-and-adapters",
       "configuration"
@@ -1955,7 +1957,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Astro utilise par défaut la génération statique ; le SSR s'active par site ou par route.",
-    "docUrl": "https://docs.astro.build/en/guides/server-rendering/",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
     "topics": [
       "ssr-and-adapters"
     ]
@@ -1972,7 +1974,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Les drapeaux prerender par route permettent à un site principalement statique de rendre côté serveur uniquement les routes dynamiques.",
-    "docUrl": "https://docs.astro.build/en/guides/server-rendering/",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
     "topics": [
       "ssr-and-adapters",
       "routing"
@@ -1990,7 +1992,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "defineMiddleware depuis astro:middleware s'exécute avant les pages et les endpoints sur le serveur.",
-    "docUrl": "https://docs.astro.build/en/guides/server-rendering/",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
     "topics": [
       "ssr-and-adapters"
     ]
@@ -2343,7 +2345,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "/// <reference types='astro/client' /> et les déclarations d'interface vivent ici.",
-    "docUrl": "https://docs.astro.build/en/basics/astro-with-typescript/",
+    "docUrl": "https://docs.astro.build/en/guides/typescript/",
     "topics": [
       "typescript",
       "project-structure"
@@ -2361,7 +2363,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "astro check vérifie les types du frontmatter, des modèles et de la config en une seule commande.",
-    "docUrl": "https://docs.astro.build/en/basics/astro-with-typescript/",
+    "docUrl": "https://docs.astro.build/en/guides/typescript/",
     "topics": [
       "typescript"
     ]
@@ -2569,7 +2571,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "La sortie statique est de simples fichiers HTML/CSS/JS partout où l'hébergement statique fonctionne.",
-    "docUrl": "https://docs.astro.build/en/basics/deploy-your-site/",
+    "docUrl": "https://docs.astro.build/en/guides/deploy/",
     "topics": [
       "deployment"
     ]
@@ -2586,7 +2588,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Les assets doivent se résoudre sous /<repo>/, donc base aligne les URL émises avec le sous-chemin.",
-    "docUrl": "https://docs.astro.build/en/basics/deploy-your-site/",
+    "docUrl": "https://docs.astro.build/en/guides/deploy/",
     "topics": [
       "deployment",
       "configuration"
@@ -2604,7 +2606,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Chaque adaptateur implémente le point d'entrée serveur pour sa plateforme.",
-    "docUrl": "https://docs.astro.build/en/guides/server-rendering/",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
     "topics": [
       "ssr-and-adapters",
       "deployment"
@@ -2622,7 +2624,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Le moment diffère selon le mode de sortie, mais l'exécution est toujours côté serveur.",
-    "docUrl": "https://docs.astro.build/en/concepts/how-astro-works/",
+    "docUrl": "https://docs.astro.build/en/concepts/why-astro/",
     "topics": [
       "data-fetching",
       "ssr-and-adapters"
@@ -2691,7 +2693,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Les templates Astro mappent volontiers les tableaux sans clés de style React.",
-    "docUrl": "https://docs.astro.build/en/basics/astro-with-typescript/",
+    "docUrl": "https://docs.astro.build/en/guides/typescript/",
     "topics": [
       "components",
       "typescript"
@@ -2971,7 +2973,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "MDX prend en charge les composants et les directives, tout comme les templates .astro.",
-    "docUrl": "https://docs.astro.build/en/guides/mdx/",
+    "docUrl": "https://docs.astro.build/en/guides/markdown-content/",
     "topics": [
       "markdown-and-mdx",
       "client-directives"
@@ -2989,7 +2991,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Sur une page MDX, les champs du frontmatter sont disponibles comme props pour la chaîne page/layout.",
-    "docUrl": "https://docs.astro.build/en/guides/mdx/",
+    "docUrl": "https://docs.astro.build/en/guides/markdown-content/",
     "topics": [
       "markdown-and-mdx",
       "astro-apis"
@@ -3146,7 +3148,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "cookies.has + redirect est un pattern courant de porte d'authentification côté serveur.",
-    "docUrl": "https://docs.astro.build/en/guides/server-rendering/",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
     "topics": [
       "ssr-and-adapters",
       "astro-apis"
@@ -3164,7 +3166,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "rewrite sert une autre route sous l'URL d'origine.",
-    "docUrl": "https://docs.astro.build/en/guides/server-rendering/",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
     "topics": [
       "ssr-and-adapters"
     ]
@@ -3469,7 +3471,7 @@ export const questions = [
   {
     "id": 199,
     "type": "practical",
-    "question": "Avec --- const res = await fetch(url); const data = await res.json(); --- data dans le template est :",
+    "question": "Avec\n\n```\nconst res = await fetch(url); const data = await res.json();\n```\n\ndata dans le template est :",
     "options": [
       "Une promesse en attente résolue automatiquement par le template",
       "Des données localStorage du navigateur",
@@ -3585,7 +3587,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Les builds transpilent sans vérification complète des types ; astro check ajoute la passe de types.",
-    "docUrl": "https://docs.astro.build/en/basics/astro-with-typescript/",
+    "docUrl": "https://docs.astro.build/en/guides/typescript/",
     "topics": [
       "typescript",
       "configuration"
@@ -3603,7 +3605,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Chaque composant déclare son propre contrat de props ; l'appelant doit le satisfaire.",
-    "docUrl": "https://docs.astro.build/en/basics/astro-with-typescript/",
+    "docUrl": "https://docs.astro.build/en/guides/typescript/",
     "topics": [
       "typescript",
       "components"
@@ -3621,7 +3623,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "La ligne de référence est le moyen standard d'obtenir les types Astro dans les éditeurs/tsc.",
-    "docUrl": "https://docs.astro.build/en/basics/astro-with-typescript/",
+    "docUrl": "https://docs.astro.build/en/guides/typescript/",
     "topics": [
       "typescript",
       "project-structure"
@@ -3639,7 +3641,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "La clôture accepte la syntaxe TS et astro check la valide.",
-    "docUrl": "https://docs.astro.build/en/basics/astro-with-typescript/",
+    "docUrl": "https://docs.astro.build/en/guides/typescript/",
     "topics": [
       "typescript",
       "components"
@@ -3709,7 +3711,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "dist est la sortie du build ; la CI/l'hébergement la régénère.",
-    "docUrl": "https://docs.astro.build/en/basics/deploy-your-site/",
+    "docUrl": "https://docs.astro.build/en/guides/deploy/",
     "topics": [
       "deployment",
       "project-structure"
@@ -3727,7 +3729,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Les adaptateurs relient le runtime serveur d'Astro à Node, Vercel, Netlify, Cloudflare et similaires.",
-    "docUrl": "https://docs.astro.build/en/guides/server-rendering/",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
     "topics": [
       "ssr-and-adapters",
       "deployment"
@@ -3763,7 +3765,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Astro.sessions stocke des données serveur par visiteur, indexées par un cookie.",
-    "docUrl": "https://docs.astro.build/en/guides/server-rendering/",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
     "topics": [
       "ssr-and-adapters",
       "astro-apis"
@@ -4080,7 +4082,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Le pipeline serveur est middleware -> gestionnaire de route.",
-    "docUrl": "https://docs.astro.build/en/guides/server-rendering/",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
     "topics": [
       "ssr-and-adapters"
     ]
@@ -4097,7 +4099,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Les réécritures servent un contenu différent sous la même URL ; les redirections changent l'URL.",
-    "docUrl": "https://docs.astro.build/en/guides/server-rendering/",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
     "topics": [
       "ssr-and-adapters",
       "routing"
@@ -4187,7 +4189,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Le middleware peut post-traiter la Response renvoyée par next().",
-    "docUrl": "https://docs.astro.build/en/guides/server-rendering/",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
     "topics": [
       "ssr-and-adapters"
     ]
@@ -4204,7 +4206,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "export const onRequest = defineMiddleware(...) est le point d'entrée.",
-    "docUrl": "https://docs.astro.build/en/guides/server-rendering/",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
     "topics": [
       "ssr-and-adapters"
     ]
@@ -4292,7 +4294,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Le rendu hybride par route adapte le coût au dynamisme.",
-    "docUrl": "https://docs.astro.build/en/guides/server-rendering/",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
     "topics": [
       "ssr-and-adapters",
       "deployment"
@@ -4310,7 +4312,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Les adaptateurs de plateforme façonnent la sortie selon les conventions de la plateforme.",
-    "docUrl": "https://docs.astro.build/en/basics/deploy-your-site/",
+    "docUrl": "https://docs.astro.build/en/guides/deploy/",
     "topics": [
       "deployment",
       "ssr-and-adapters"
@@ -4346,7 +4348,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Les routes pré-rendues évitent le calcul par requête.",
-    "docUrl": "https://docs.astro.build/en/guides/server-rendering/",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
     "topics": [
       "ssr-and-adapters",
       "deployment"
@@ -4391,7 +4393,7 @@ export const questions = [
   {
     "id": 251,
     "type": "practical",
-    "question": "Avec --- const user = { name: 'Ada' }; --- <p>{user.name}</p> rend :",
+    "question": "Avec\n\n```\nconst user = { name: 'Ada' };\n```\n\n<p>{user.name}</p> rend :",
     "options": [
       "{user.name} littéralement",
       "Ada dans le paragraphe",
@@ -4575,7 +4577,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Les gardes middleware sont un pattern SSR standard.",
-    "docUrl": "https://docs.astro.build/en/guides/server-rendering/",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
     "topics": [
       "ssr-and-adapters",
       "astro-apis"
@@ -4593,7 +4595,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Post-traiter la réponse de next() est le pattern d'en-tête.",
-    "docUrl": "https://docs.astro.build/en/guides/server-rendering/",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
     "topics": [
       "ssr-and-adapters"
     ]
@@ -4892,7 +4894,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Les utilitaires TS serveur sont de première classe dans le frontmatter.",
-    "docUrl": "https://docs.astro.build/en/basics/astro-with-typescript/",
+    "docUrl": "https://docs.astro.build/en/guides/typescript/",
     "topics": [
       "typescript",
       "components"
@@ -4910,7 +4912,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Les types de props en union littérale détectent statiquement les valeurs invalides.",
-    "docUrl": "https://docs.astro.build/en/basics/astro-with-typescript/",
+    "docUrl": "https://docs.astro.build/en/guides/typescript/",
     "topics": [
       "typescript"
     ]
@@ -4998,7 +5000,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "La construction d'URL tenant compte de la base évite les liens de sous-chemin cassés.",
-    "docUrl": "https://docs.astro.build/en/basics/deploy-your-site/",
+    "docUrl": "https://docs.astro.build/en/guides/deploy/",
     "topics": [
       "deployment",
       "configuration"
@@ -5016,7 +5018,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Le comportement runtime nécessite la tuyauterie adaptateur/plateforme correspondante.",
-    "docUrl": "https://docs.astro.build/en/basics/deploy-your-site/",
+    "docUrl": "https://docs.astro.build/en/guides/deploy/",
     "topics": [
       "deployment",
       "ssr-and-adapters"
@@ -5034,7 +5036,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "L'adaptateur Node standalone émet un processus serveur exécutable.",
-    "docUrl": "https://docs.astro.build/en/guides/server-rendering/",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
     "topics": [
       "ssr-and-adapters",
       "deployment"
@@ -5052,7 +5054,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Le pré-rendu opt-in est le mécanisme de mixage dans les projets à sortie serveur.",
-    "docUrl": "https://docs.astro.build/en/guides/server-rendering/",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
     "topics": [
       "ssr-and-adapters"
     ]
@@ -5069,7 +5071,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Les sessions serveur complètent les cookies par un stockage côté serveur.",
-    "docUrl": "https://docs.astro.build/en/guides/server-rendering/",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
     "topics": [
       "ssr-and-adapters",
       "astro-apis"
@@ -5105,7 +5107,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Les îles MDX suivent les mêmes exigences d'intégration que les îles .astro.",
-    "docUrl": "https://docs.astro.build/en/guides/mdx/",
+    "docUrl": "https://docs.astro.build/en/guides/markdown-content/",
     "topics": [
       "markdown-and-mdx",
       "client-directives"
@@ -5246,7 +5248,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "La vérification de types est un garde-fou que vous branchez dans la CI pour attraper les erreurs de contrat.",
-    "docUrl": "https://docs.astro.build/en/basics/astro-with-typescript/",
+    "docUrl": "https://docs.astro.build/en/guides/typescript/",
     "topics": [
       "typescript",
       "configuration"
@@ -5268,6 +5270,3545 @@ export const questions = [
     "topics": [
       "routing",
       "ssr-and-adapters"
+    ]
+  },
+  {
+    "id": 301,
+    "type": "theoretical",
+    "question": "Pourquoi est-il sans danger de rendre {userInput} dans un modèle lorsque userInput contient '<script>alert(1)</script>' ?",
+    "options": [
+      "Astro l'exécute dans un bac à sable",
+      "Astro supprime tous les chevrons des modèles",
+      "Les expressions interpolées sont échappées comme du texte, contrairement à set:html qui insère du HTML brut",
+      "Le frontmatter assainit automatiquement les chaînes"
+    ],
+    "correctIndex": 2,
+    "explanation": "Une expression ordinaire est insérée comme texte échappé, de sorte que les caractères de balisage sont affichés littéralement. Seules les directives comme set:html insèrent intentionnellement du HTML brut.",
+    "docUrl": "https://docs.astro.build/en/basics/astro-syntax/",
+    "topics": [
+      "components",
+      "astro-apis"
+    ]
+  },
+  {
+    "id": 302,
+    "type": "theoretical",
+    "question": "Pourquoi le balisage de liste rendu côté serveur dans .astro n'a-t-il généralement pas besoin d'une prop key sur chaque élément ?",
+    "options": [
+      "Astro compile le modèle en HTML sur le serveur plutôt que de rapprocher un DOM virtuel côté client, de sorte que les clés de liste de style React sont inutiles",
+      "Astro ajoute secrètement des clés et signale les doublons",
+      "Les clés ne sont nécessaires que pour plus de 100 éléments",
+      "Chaque élément mappé doit être un web component"
+    ],
+    "correctIndex": 0,
+    "explanation": "Le map s'exécute au moment du rendu et émet du HTML terminé. Les clés résolvent la réconciliation de listes côté client, qu'un rendu .astro ordinaire n'effectue pas.",
+    "docUrl": "https://docs.astro.build/en/basics/astro-components/",
+    "topics": [
+      "components"
+    ]
+  },
+  {
+    "id": 303,
+    "type": "theoretical",
+    "question": "Quel est le type d'une valeur lue depuis Astro.params pour un segment de route comme [id] ?",
+    "options": [
+      "Un nombre analysé automatiquement par Astro",
+      "Un objet lorsque le segment est numérique",
+      "Indéfini jusqu'à ce que le routeur le convertisse par cast",
+      "Une chaîne, même lorsque le segment d'URL semble numérique, il faut donc la convertir explicitement pour faire de l'arithmétique"
+    ],
+    "correctIndex": 3,
+    "explanation": "Les segments d'URL sont des chaînes. Astro.params.id pour /42 vaut '42', ce qui compte pour les comparaisons strictes et l'arithmétique.",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "astro-apis",
+      "routing"
+    ]
+  },
+  {
+    "id": 304,
+    "type": "theoretical",
+    "question": "Que se passe-t-il si le frontmatter .astro lève une erreur pendant le rendu d'une page ?",
+    "options": [
+      "Astro rend silencieusement la page sans cette variable",
+      "Le rendu/build échoue avec l'erreur visible dans la superposition d'erreur du dev ou le journal de build au lieu de produire la page",
+      "Astro réessaie le frontmatter sur le client",
+      "Seuls les styles sont omis"
+    ],
+    "correctIndex": 1,
+    "explanation": "Le frontmatter est du code serveur ordinaire qui doit se terminer avant le rendu du modèle. Une exception non interceptée avorte ce rendu ou ce build.",
+    "docUrl": "https://docs.astro.build/en/basics/astro-syntax/",
+    "topics": [
+      "components"
+    ]
+  },
+  {
+    "id": 305,
+    "type": "theoretical",
+    "question": "Quels dossiers ont un sens spécial pour Astro lui-même, par opposition aux simples conventions ?",
+    "options": [
+      "src/layouts/ et src/utils/",
+      "src/pages/ (routage) et src/content/ (collections), tandis que src/components/ et src/layouts/ ne sont que des emplacements par convention",
+      "public/ et src/styles/",
+      "src/components/ et src/pages/ uniquement"
+    ],
+    "correctIndex": 1,
+    "explanation": "Astro traite pages et content spécialement. Les composants et les layouts peuvent vivre n'importe où tant qu'ils sont importables ; leurs dossiers standards sont des conventions de projet.",
+    "docUrl": "https://docs.astro.build/en/basics/project-structure/",
+    "topics": [
+      "project-structure",
+      "routing"
+    ]
+  },
+  {
+    "id": 306,
+    "type": "theoretical",
+    "question": "Comment les fichiers placés dans public/ sont-ils traités pendant le build ?",
+    "options": [
+      "Minifiés et dotés automatiquement de noms de fichiers hachés",
+      "Importés comme modules JavaScript",
+      "Convertis en composants .astro",
+      "Copiés tels quels dans la sortie à la racine du site, sans traitement, hachage ni optimisation"
+    ],
+    "correctIndex": 3,
+    "explanation": "Les fichiers de public/ contournent le pipeline de traitement et sont servis tels quels, ce qui convient pour robots.txt ou les favicons, mais n'offre aucune optimisation.",
+    "docUrl": "https://docs.astro.build/en/basics/project-structure/",
+    "topics": [
+      "project-structure",
+      "images-and-assets"
+    ]
+  },
+  {
+    "id": 307,
+    "type": "theoretical",
+    "question": "Quelle route src/pages/blog/index.astro crée-t-il ?",
+    "options": [
+      "/blog, l'index de la section blog",
+      "/blog/index comme segment visible supplémentaire",
+      "/index",
+      "Aucune route tant qu'une redirection n'est pas ajoutée"
+    ],
+    "correctIndex": 0,
+    "explanation": "Un fichier index représente son dossier contenant, donc blog/index.astro correspond à la route /blog.",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "routing",
+      "project-structure"
+    ]
+  },
+  {
+    "id": 308,
+    "type": "theoretical",
+    "question": "Comment src/pages/post/[slug].astro et src/pages/post/[slug]/index.astro sont-ils liés ?",
+    "options": [
+      "Ils produisent des profondeurs d'URL différentes",
+      "Seule la forme imbriquée est autorisée dans Astro",
+      "Les deux définissent la même route /post/<slug>, choisissez donc une forme cohérente pour un projet",
+      "La forme imbriquée crée une route enfant automatique"
+    ],
+    "correctIndex": 2,
+    "explanation": "Un fichier nommé d'après le segment et le fichier index de ce segment résolvent la même URL. Utiliser les deux serait un doublon conflictuel.",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "routing"
+    ]
+  },
+  {
+    "id": 309,
+    "type": "theoretical",
+    "question": "Un layout peut-il importer et envelopper un autre layout dans Astro ?",
+    "options": [
+      "Non, un seul niveau de layout est permis",
+      "Uniquement dans les pages Markdown",
+      "Uniquement avec un flag de configuration spécial",
+      "Oui, les layouts sont des composants ordinaires, donc la composition et l'imbrication de layouts fonctionne comme l'imbrication de n'importe quel composant"
+    ],
+    "correctIndex": 3,
+    "explanation": "Un layout est un composant avec un frontmatter, des props et généralement un slot. Il peut importer un layout de base et placer son propre slot dans le slot de ce layout extérieur.",
+    "docUrl": "https://docs.astro.build/en/basics/layouts/",
+    "topics": [
+      "layouts",
+      "components"
+    ]
+  },
+  {
+    "id": 310,
+    "type": "theoretical",
+    "question": "src/layouts/ est-il requis par Astro pour que les layouts fonctionnent ?",
+    "options": [
+      "Oui, les layouts en dehors sont ignorés",
+      "Non, c'est le dossier par convention, mais un layout situé n'importe où tant qu'il est importable fonctionne lorsque la page l'importe",
+      "Oui pour les projets SSR uniquement",
+      "Uniquement en Markdown"
+    ],
+    "correctIndex": 1,
+    "explanation": "Astro résout les layouts par chemin d'import (ou par un chemin de layout dans le frontmatter Markdown), et non en scannant un dossier layouts imposé.",
+    "docUrl": "https://docs.astro.build/en/basics/project-structure/",
+    "topics": [
+      "layouts",
+      "project-structure"
+    ]
+  },
+  {
+    "id": 311,
+    "type": "theoretical",
+    "question": "Que signifie le fait que des islands de frameworks différents puissent coexister sur une même page Astro ?",
+    "options": [
+      "Elles partagent un même arbre d'état React",
+      "Elles doivent toutes être converties en composants .astro",
+      "Chaque island s'hydrate indépendamment avec son propre runtime de framework, donc un widget React et un widget Vue peuvent coexister côte à côte",
+      "Une seule island par page est hydratée"
+    ],
+    "correctIndex": 2,
+    "explanation": "Les islands sont des régions interactives indépendantes avec un état isolé. Astro prend en charge le mélange d'intégrations de frameworks sur une même page.",
+    "docUrl": "https://docs.astro.build/en/concepts/islands/",
+    "topics": [
+      "islands-and-hydration",
+      "client-directives"
+    ]
+  },
+  {
+    "id": 312,
+    "type": "theoretical",
+    "question": "Comment client:idle décide-t-il du moment de l'hydratation ?",
+    "options": [
+      "Il attend que le navigateur soit inactif (requestIdleCallback, avec un délai de secours) au lieu d'hydrater immédiatement au chargement",
+      "Il hydrate uniquement lorsque l'élément entre dans le viewport",
+      "Il n'hydrate jamais sans un clic",
+      "Il hydrate avant même que le HTML ne soit analysé"
+    ],
+    "correctIndex": 0,
+    "explanation": "client:idle reporte l'hydratation non critique aux périodes d'inactivité, réduisant la contention avec le rendu initial de la page.",
+    "docUrl": "https://docs.astro.build/en/reference/directives-reference/",
+    "topics": [
+      "client-directives"
+    ]
+  },
+  {
+    "id": 313,
+    "type": "theoretical",
+    "question": "Quelle directive client donne la priorité d'hydratation la plus précoce ?",
+    "options": [
+      "client:load, qui hydrate dès que la page est chargée",
+      "client:visible",
+      "client:idle",
+      "client:media"
+    ],
+    "correctIndex": 0,
+    "explanation": "client:load convient aux éléments interactifs au-dessus de la ligne de flottaison qui doivent fonctionner immédiatement ; idle et visible reportent délibérément l'hydratation.",
+    "docUrl": "https://docs.astro.build/en/reference/directives-reference/",
+    "topics": [
+      "client-directives",
+      "islands-and-hydration"
+    ]
+  },
+  {
+    "id": 314,
+    "type": "theoretical",
+    "question": "Dans la Content Layer API, que fait un loader ?",
+    "options": [
+      "Surveiller le serveur de dev pour les changements de fichiers",
+      "Rendre le Markdown en chaînes HTML",
+      "Peupler le magasin de contenu depuis une source (fichiers, un glob ou une API distante), après quoi les entrées sont lues uniformément avec getCollection/getEntry",
+      "Compiler les collections de contenu en composants React"
+    ],
+    "correctIndex": 2,
+    "explanation": "Les loaders normalisent les sources dans le magasin. Le code de page interroge ensuite les entrées sans savoir si elles viennent du disque ou d'un CMS.",
+    "docUrl": "https://docs.astro.build/en/guides/content-collections/",
+    "topics": [
+      "content-collections",
+      "data-fetching"
+    ]
+  },
+  {
+    "id": 315,
+    "type": "theoretical",
+    "question": "Que fournit reference() dans un schéma de contenu ?",
+    "options": [
+      "Un lien HTML brut inséré dans l'entrée",
+      "Une relation typée vers une entrée d'une autre collection, validée par rapport aux ids de cette collection",
+      "La suppression automatique de l'entrée référencée",
+      "Une seconde copie du fichier référencé sur le disque"
+    ],
+    "correctIndex": 1,
+    "explanation": "reference('author') type un champ comme pointant vers une entrée author, de sorte que getEntry peut la résoudre et que les fautes de frappe échouent à la validation.",
+    "docUrl": "https://docs.astro.build/en/guides/content-collections/",
+    "topics": [
+      "content-collections",
+      "typescript"
+    ]
+  },
+  {
+    "id": 316,
+    "type": "theoretical",
+    "question": "Pourquoi un fichier .mdx peut-il intégrer <Counter client:load /> alors qu'une page .md ordinaire ne le peut pas ?",
+    "options": [
+      "Les fichiers Markdown ordinaires sont rendus uniquement côté serveur et ne peuvent pas résoudre les imports",
+      "Astro interdit les composants dans tout le contenu Markdown",
+      "MDX est traité avec le pipeline de page, les fichiers Markdown sont des images",
+      "MDX prend en charge les imports ESM et les expressions JSX dans le contenu, alors que .md n'a ni prise en charge des composants ni des imports"
+    ],
+    "correctIndex": 3,
+    "explanation": "MDX compile le contenu comme un module semblable à un composant, donc les imports et les directives client fonctionnent. Le contenu Markdown ne prend en charge que le balisage, le frontmatter et le layout.",
+    "docUrl": "https://docs.astro.build/en/guides/markdown-content/",
+    "topics": [
+      "markdown-and-mdx",
+      "client-directives"
+    ]
+  },
+  {
+    "id": 317,
+    "type": "theoretical",
+    "question": "Récupérer deux API indépendantes avec des awaits séquentiels séparés dans le frontmatter provoque quoi ?",
+    "options": [
+      "Les deux fetchs s'exécutent en parallèle automatiquement",
+      "Astro rejette le build",
+      "Une cascade de fetchs : la deuxième requête ne démarre qu'après la fin de la première, ajoutant les deux latences",
+      "Le navigateur précharge la deuxième URL"
+    ],
+    "correctIndex": 2,
+    "explanation": "Des fetchs indépendants peuvent démarrer ensemble avec Promise.all, de sorte que le temps d'attente total se rapproche de la requête la plus lente plutôt que de la somme des deux.",
+    "docUrl": "https://docs.astro.build/en/guides/data-fetching/",
+    "topics": [
+      "data-fetching"
+    ]
+  },
+  {
+    "id": 318,
+    "type": "theoretical",
+    "question": "Avant d'appeler await res.json() sur un fetch au moment du build, quelle vérification donne des échecs plus clairs ?",
+    "options": [
+      "Supposer qu'un 404 renvoie quand même des données idéales",
+      "Vérifier res.ok et lever une erreur descriptive lorsque le statut n'est pas un succès",
+      "Tout envelopper dans set:html",
+      "Supprimer l'await pour que les erreurs remontent en amont"
+    ],
+    "correctIndex": 1,
+    "explanation": "fetch se résout même pour les erreurs HTTP. Vérifier res.ok transforme un problème de forme silencieux en une erreur de build ou d'exécution claire nommant l'URL ou le statut en échec.",
+    "docUrl": "https://docs.astro.build/en/guides/data-fetching/",
+    "topics": [
+      "data-fetching",
+      "configuration"
+    ]
+  },
+  {
+    "id": 319,
+    "type": "theoretical",
+    "question": "Qu'est-ce qui est requis pour utiliser '<style lang=\"scss\">' dans un composant .astro ?",
+    "options": [
+      "Installer le package préprocesseur Sass correspondant pour que Vite puisse compiler les styles scopés",
+      "Régler output sur server",
+      "Seul le CSS pur est jamais autorisé",
+      "Ajouter le style à public/"
+    ],
+    "correctIndex": 0,
+    "explanation": "Astro traite les styles via Vite. La prise en charge Sass (ou Less/Stylus) exige l'installation de son package ; le CSS pur n'exige rien de plus.",
+    "docUrl": "https://docs.astro.build/en/guides/styling/",
+    "topics": [
+      "styling"
+    ]
+  },
+  {
+    "id": 320,
+    "type": "theoretical",
+    "question": "Quelle est la différence entre '<style is:global>' et ':global(...)' dans un bloc de style scopé ?",
+    "options": [
+      "Ils sont identiques et interchangeables partout",
+      ":global ne sert que pour les media queries",
+      "is:global charge le CSS à distance",
+      "is:global déscope tout le bloc, tandis que :global(...) ne déscope que le sélecteur enveloppé"
+    ],
+    "correctIndex": 3,
+    "explanation": "is:global rend chaque règle de cette balise style globale. :global(selector) garde le reste scopé et n'expose que ce sélecteur.",
+    "docUrl": "https://docs.astro.build/en/guides/styling/",
+    "topics": [
+      "styling",
+      "components"
+    ]
+  },
+  {
+    "id": 321,
+    "type": "theoretical",
+    "question": "Que permet la capacité par source média de Picture qu'un seul srcset d'Image ne peut pas facilement faire ?",
+    "options": [
+      "Servir des recadrages/directions artistiques différents selon les points de rupture en associant les sources aux media queries",
+      "Supprimer le besoin du texte alternatif",
+      "Faire en sorte que les images distantes n'aient besoin d'aucune dimension",
+      "Transformer l'image en slot de composant"
+    ],
+    "correctIndex": 0,
+    "explanation": "Chaque source Picture peut porter sa propre condition média et son propre recadrage, de sorte que mobile et bureau peuvent afficher un visuel cadré différemment, et pas seulement des versions redimensionnées.",
+    "docUrl": "https://docs.astro.build/en/guides/images/",
+    "topics": [
+      "images-and-assets"
+    ]
+  },
+  {
+    "id": 322,
+    "type": "theoretical",
+    "question": "Quelle contrainte s'applique aux valeurs transition:name sur une même page ?",
+    "options": [
+      "Les noms doivent être vides pour animer",
+      "Chaque nom doit être unique sur la page, car des noms de view-transition en double se heurtent pendant la navigation",
+      "Les noms doivent correspondre aux noms de fichiers",
+      "Un seul nom de transition par site est autorisé"
+    ],
+    "correctIndex": 1,
+    "explanation": "Le nom est l'identité partagée de l'élément entre les pages. Les doublons sur une même page rendent l'appariement ambigu et peuvent casser ou signaler des avertissements pendant les transitions.",
+    "docUrl": "https://docs.astro.build/en/guides/view-transitions/",
+    "topics": [
+      "view-transitions"
+    ]
+  },
+  {
+    "id": 323,
+    "type": "theoretical",
+    "question": "Que fait le fallback de routage i18n (par exemple fallback: { fr: 'en' }) ?",
+    "options": [
+      "Traduit automatiquement le texte des pages",
+      "Redirige chaque visiteur vers l'anglais",
+      "Supprime le préfixe de la locale par défaut",
+      "Sert la page de la locale de secours lorsque la version de la locale demandée est manquante, au lieu d'un 404"
+    ],
+    "correctIndex": 3,
+    "explanation": "Le fallback mappe une locale vers le contenu d'une autre locale lorsque sa propre page n'existe pas, évitant les 404 pour les sites partiellement traduits.",
+    "docUrl": "https://docs.astro.build/en/guides/internationalization/",
+    "topics": [
+      "i18n",
+      "routing"
+    ]
+  },
+  {
+    "id": 324,
+    "type": "theoretical",
+    "question": "Pourquoi une action avec accept: 'form' fonctionne-t-elle encore lorsque JavaScript est désactivé ?",
+    "options": [
+      "Elle se rend uniquement côté client",
+      "Les formulaires ne peuvent pas être utilisés avec les actions",
+      "Le formulaire envoie un POST à l'endpoint de l'action et Astro gère les données du formulaire, la validation et les redirections sans JavaScript côté client",
+      "Le navigateur exécute le gestionnaire comme script en ligne"
+    ],
+    "correctIndex": 2,
+    "explanation": "Les actions de formulaire sont compatibles avec l'amélioration progressive : le navigateur soumet normalement et le serveur valide et répond, avec ou sans JS.",
+    "docUrl": "https://docs.astro.build/en/guides/actions/",
+    "topics": [
+      "server-actions"
+    ]
+  },
+  {
+    "id": 325,
+    "type": "theoretical",
+    "question": "Pourquoi lever ActionError avec un code plutôt qu'un Error ordinaire dans un gestionnaire d'action ?",
+    "options": [
+      "Les erreurs ordinaires sont converties en réponses vides réussies",
+      "Astro rejette les erreurs ordinaires au moment du build",
+      "ActionError renvoie un code typé et un message à l'appelant, alors qu'une erreur ordinaire inattendue remonte comme erreur serveur générique",
+      "ActionError désactive la validation du schéma"
+    ],
+    "correctIndex": 2,
+    "explanation": "Les codes ActionError comme UNAUTHORIZED ou BAD_REQUEST permettent aux appelants de réagir précisément, par exemple afficher « connectez-vous » pour un cas de type 401.",
+    "docUrl": "https://docs.astro.build/en/guides/actions/",
+    "topics": [
+      "server-actions",
+      "astro-apis"
+    ]
+  },
+  {
+    "id": 326,
+    "type": "theoretical",
+    "question": "En quoi un endpoint diffère-t-il d'une page .astro dans ce qu'il renvoie ?",
+    "options": [
+      "Un gestionnaire d'endpoint renvoie une Response (données, texte, JSON, XML) pour une requête, plutôt que de rendre un modèle de composant en HTML",
+      "Les endpoints renvoient toujours des pages HTML",
+      "Les endpoints ne peuvent pas être routés par chemin de fichier",
+      "Les endpoints ne s'exécutent que dans le navigateur"
+    ],
+    "correctIndex": 0,
+    "explanation": "Les fichiers sous src/pages qui exportent des gestionnaires HTTP sont des endpoints. Ils façonnent des réponses brutes pour les API, les flux et les téléchargements au lieu de rendre du balisage.",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "endpoints"
+    ]
+  },
+  {
+    "id": 327,
+    "type": "theoretical",
+    "question": "Comment un même endpoint peut-il servir à la fois les clients JSON et HTML ?",
+    "options": [
+      "En exportant deux fichiers avec la même route",
+      "En inspectant les en-têtes de requête comme Accept dans le gestionnaire et en renvoyant la Response au format négocié correspondant",
+      "En réglant output sur server pour toutes les pages",
+      "Astro convertit automatiquement une Response dans les deux formats"
+    ],
+    "correctIndex": 1,
+    "explanation": "Le gestionnaire reçoit la Request, il peut donc brancher sur des en-têtes comme Accept ou des paramètres de requête et renvoyer le corps et le Content-Type appropriés.",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "endpoints",
+      "astro-apis"
+    ]
+  },
+  {
+    "id": 328,
+    "type": "theoretical",
+    "question": "Que fait export const prerender = false sur une page dans un projet Astro sinon statique ?",
+    "options": [
+      "Il supprime la page du build",
+      "Il rend la page uniquement côté client",
+      "Il désactive la vérification TypeScript pour cette page",
+      "Il fait entrer cette page dans le rendu serveur à la demande, ce qui exige un adaptateur pour la servir"
+    ],
+    "correctIndex": 3,
+    "explanation": "prerender = false par page rend au moment de la requête. Un déploiement purement statique n'a pas de serveur pour l'exécuter, sauf si un adaptateur en fournit un.",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "ssr-and-adapters",
+      "routing"
+    ]
+  },
+  {
+    "id": 329,
+    "type": "theoretical",
+    "question": "Pourquoi deux visiteurs peuvent-ils recevoir un HTML différent de la même page SSR ?",
+    "options": [
+      "Les pages statiques sont aléatoires par visiteur",
+      "Le frontmatter s'exécute par requête, il peut donc brancher sur les cookies, les en-têtes, l'utilisateur ou les données de requête de cette requête",
+      "Les navigateurs réécrivent arbitrairement le HTML serveur",
+      "Astro met en cache chaque réponse SSR globalement pour toujours"
+    ],
+    "correctIndex": 1,
+    "explanation": "Les pages rendues côté serveur s'exécutent à chaque requête, laissant la personnalisation et les vérifications d'authentification changer la sortie par visiteur.",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "ssr-and-adapters",
+      "data-fetching"
+    ]
+  },
+  {
+    "id": 330,
+    "type": "theoretical",
+    "question": "Après avoir modifié astro.config.mjs, que faut-il généralement faire pour qu'un serveur de dev en cours prenne en compte le changement ?",
+    "options": [
+      "Rien, la configuration est relue à chaque requête",
+      "Seule la page modifiée doit être actualisée",
+      "Le navigateur doit effacer tous les cookies",
+      "Redémarrer le serveur de dev, car Astro charge sa configuration au démarrage"
+    ],
+    "correctIndex": 3,
+    "explanation": "La configuration comme output, les intégrations, base et i18n est lue au démarrage du serveur, un redémarrage applique donc les nouveaux réglages.",
+    "docUrl": "https://docs.astro.build/en/reference/configuration-reference/",
+    "topics": [
+      "configuration"
+    ]
+  },
+  {
+    "id": 331,
+    "type": "theoretical",
+    "question": "Que contrôlent server.host et server.port dans astro.config ?",
+    "options": [
+      "La liaison d'hôte et le port du serveur de dev/preview, par exemple host: true pour l'exposer sur le réseau",
+      "Le domaine du CDN de production",
+      "La connexion à la base de données pour le SSR",
+      "Uniquement le serveur TypeScript"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ces options configurent les serveurs locaux de dev et de preview. Un hôte précis ou host: true modifie si le serveur est joignable au-delà de localhost.",
+    "docUrl": "https://docs.astro.build/en/reference/configuration-reference/",
+    "topics": [
+      "configuration"
+    ]
+  },
+  {
+    "id": 332,
+    "type": "theoretical",
+    "question": "Que génère ou actualise astro sync ?",
+    "options": [
+      "Le dossier de sortie dist/",
+      "Les dépendances de production dans package.json",
+      "Les déclarations de types .astro générées (types et aides pour env/props), exécutées automatiquement par dev/build/check",
+      "Une entrée de lockfile pour chaque intégration"
+    ],
+    "correctIndex": 2,
+    "explanation": "astro sync met à jour les types générés comme ceux des collections de contenu pour que les éditeurs et astro check comprennent le projet. Il est normalement exécuté automatiquement.",
+    "docUrl": "https://docs.astro.build/en/guides/typescript/",
+    "topics": [
+      "typescript",
+      "configuration"
+    ]
+  },
+  {
+    "id": 333,
+    "type": "theoretical",
+    "question": "Que devient un import uniquement de types comme import type { Post } from '../types' dans le frontmatter ?",
+    "options": [
+      "Il est expédié au navigateur comme module JSON",
+      "Astro le rend comme un composant",
+      "Il exécute le fichier importé au moment de la requête",
+      "L'import est effacé au build car il ne porte que des types, sans produire de code d'exécution"
+    ],
+    "correctIndex": 3,
+    "explanation": "Les imports uniquement de types existent pour le vérificateur et sont entièrement effacés par le compilateur, ils ne coûtent donc rien à l'exécution.",
+    "docUrl": "https://docs.astro.build/en/guides/typescript/",
+    "topics": [
+      "typescript"
+    ]
+  },
+  {
+    "id": 334,
+    "type": "theoretical",
+    "question": "De quel runtime un déploiement Astro purement statique a-t-il besoin ?",
+    "options": [
+      "Aucun au-delà d'un hôte de fichiers statiques servant dist/, car les pages et endpoints ont été rendus au moment du build",
+      "Un processus serveur Node de longue durée",
+      "Une fonction edge pour chaque requête",
+      "Un pool de connexions à base de données configuré dans astro.config"
+    ],
+    "correctIndex": 0,
+    "explanation": "La sortie statique est du HTML terminé et des assets. Tout hôte statique ou CDN peut la servir sans exécuter de code Astro par requête.",
+    "docUrl": "https://docs.astro.build/en/guides/deploy/",
+    "topics": [
+      "deployment"
+    ]
+  },
+  {
+    "id": 335,
+    "type": "theoretical",
+    "question": "Pourquoi est-il sûr de mettre agressivement en cache les assets construits sous dist/_astro ?",
+    "options": [
+      "Astro ne les modifie jamais après le premier build",
+      "Leurs noms de fichiers contiennent un hachage de contenu, donc un nouveau build produit de nouvelles URL lorsque le contenu change",
+      "Ils ne sont servis que depuis la mémoire",
+      "Les navigateurs ignorent le cache pour JavaScript par défaut"
+    ],
+    "correctIndex": 1,
+    "explanation": "Les noms d'assets hachés permettent aux hôtes d'envoyer de longues durées de cache : le contenu modifié arrive sous une nouvelle URL tandis que les assets inchangés restent en cache.",
+    "docUrl": "https://docs.astro.build/en/guides/deploy/",
+    "topics": [
+      "deployment",
+      "configuration"
+    ]
+  },
+  {
+    "id": 336,
+    "type": "theoretical",
+    "question": "Où les hooks React ont-ils leur place dans un projet Astro ?",
+    "options": [
+      "Dans le frontmatter .astro",
+      "Dans une island de composant de framework, et non dans un composant .astro ordinaire, qui n'a pas de cycle de vie de composant côté client",
+      "Dans un bloc <style is:global>",
+      "Dans les intégrations de astro.config"
+    ],
+    "correctIndex": 1,
+    "explanation": "Les composants .astro se rendent une fois côté serveur. Les hooks et l'état client vivent dans le composant de framework qui s'hydrate comme une island.",
+    "docUrl": "https://docs.astro.build/en/basics/astro-components/",
+    "topics": [
+      "components",
+      "islands-and-hydration"
+    ]
+  },
+  {
+    "id": 337,
+    "type": "theoretical",
+    "question": "Comment lire une valeur de cookie dans le frontmatter SSR avec l'API Astro.cookies ?",
+    "options": [
+      "Astro.cookies.get('theme')?.value renvoie la valeur de l'objet valeur du cookie, ou undefined lorsqu'il est absent",
+      "document.cookie dans le frontmatter",
+      "Astro.params.theme",
+      "localStorage.getItem('theme') sur le serveur"
+    ],
+    "correctIndex": 0,
+    "explanation": "Astro.cookies.get renvoie un objet cookie dont .value est la chaîne décodée. Côté serveur, il n'y a ni document ni localStorage.",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "astro-apis",
+      "ssr-and-adapters"
+    ]
+  },
+  {
+    "id": 338,
+    "type": "theoretical",
+    "question": "Pour src/pages/docs/[...slug].astro visité à /docs sans segment suivant, que vaut Astro.params.slug ?",
+    "options": [
+      "La route vide doit renvoyer 404 avant l'exécution de la page",
+      "Une chaîne vide toujours",
+      "undefined, car le paramètre rest a correspondu à zéro segment",
+      "Le texte littéral '[...slug]'"
+    ],
+    "correctIndex": 2,
+    "explanation": "Un paramètre rest peut correspondre à zéro segment. Dans ce cas Astro.params.slug vaut undefined, ce que les pages remplacent souvent par ?? ''.",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "routing",
+      "astro-apis"
+    ]
+  },
+  {
+    "id": 339,
+    "type": "theoretical",
+    "question": "Dans une page .mdx, comment fonctionne un layout dans le frontmatter ?",
+    "options": [
+      "MDX ignore entièrement les layouts",
+      "Une propriété layout (ou un layout exporté) enveloppe le contenu MDX compilé dans le composant de layout .astro donné",
+      "Le layout doit être uniquement un composant React",
+      "Les layouts en MDX ne s'appliquent qu'aux images"
+    ],
+    "correctIndex": 1,
+    "explanation": "Les pages MDX prennent en charge le même enveloppement par layout que les pages Markdown, la sortie MDX étant placée dans le slot du layout.",
+    "docUrl": "https://docs.astro.build/en/guides/markdown-content/",
+    "topics": [
+      "markdown-and-mdx",
+      "layouts"
+    ]
+  },
+  {
+    "id": 340,
+    "type": "theoretical",
+    "question": "À qui s'applique un style scopé du composant qui a écrit le balisage passé par slot ?",
+    "options": [
+      "Uniquement aux éléments propres du layout receveur",
+      "À aucun élément, car le contenu du slot n'est pas stylé",
+      "Uniquement aux éléments à l'intérieur du fichier du composant enfant",
+      "Au composant de page qui a écrit l'élément passé par slot, car le scopage suit l'endroit où le balisage est écrit"
+    ],
+    "correctIndex": 3,
+    "explanation": "Les styles scopés s'attachent au balisage écrit dans ce composant. Le contenu passé dans le slot d'un enfant a été écrit par le parent, donc les règles scopées du parent le stylent.",
+    "docUrl": "https://docs.astro.build/en/guides/styling/",
+    "topics": [
+      "styling",
+      "components",
+      "layouts"
+    ]
+  },
+  {
+    "id": 341,
+    "type": "theoretical",
+    "question": "Que fait inferSize pour une image distante dans le composant Image ?",
+    "options": [
+      "Réduit l'original sur le CDN",
+      "Devine les dimensions depuis le nom de fichier",
+      "Récupère l'image distante pour déduire sa largeur et sa hauteur intrinsèques lorsqu'elles ne sont pas données, évitant une erreur de build",
+      "Supprime les attributs width/height de la sortie"
+    ],
+    "correctIndex": 2,
+    "explanation": "Les images distantes exigent une largeur et une hauteur explicites sauf si inferSize est défini, auquel cas Astro demande les métadonnées de l'image pour connaître sa taille.",
+    "docUrl": "https://docs.astro.build/en/guides/images/",
+    "topics": [
+      "images-and-assets",
+      "data-fetching"
+    ]
+  },
+  {
+    "id": 342,
+    "type": "theoretical",
+    "question": "Comment ClientRouter gère-t-il la position de défilement lors de la navigation ?",
+    "options": [
+      "Il recharge toujours la page complète",
+      "Il défile en haut pour les nouvelles navigations et restaure la position précédente pour les entrées d'historique retour/avant",
+      "Il désactive entièrement le défilement",
+      "Le défilement n'est géré que par l'adaptateur"
+    ],
+    "correctIndex": 1,
+    "explanation": "Le routeur imite le comportement familier du navigateur : les liens frais démarrent en haut tandis que la navigation d'historique revient là où l'utilisateur a quitté cette page.",
+    "docUrl": "https://docs.astro.build/en/guides/view-transitions/",
+    "topics": [
+      "view-transitions",
+      "routing"
+    ]
+  },
+  {
+    "id": 343,
+    "type": "theoretical",
+    "question": "Avec prefixDefaultLocale: false, comment construire les liens internes de locale ?",
+    "options": [
+      "Coder en dur /en/ sur chaque lien",
+      "Ne jamais lier entre locales",
+      "Toujours utiliser des URL absolues de production",
+      "Utiliser des aides comme getRelativeLocaleUrl pour que la locale par défaut reste sans préfixe et que les autres locales soient préfixées correctement"
+    ],
+    "correctIndex": 3,
+    "explanation": "Les préfixes codés en dur cassent lorsque la stratégie de routage change. Les aides de locale construisent des URL conforme au réglage prefixDefaultLocale configuré.",
+    "docUrl": "https://docs.astro.build/en/guides/internationalization/",
+    "topics": [
+      "i18n",
+      "routing"
+    ]
+  },
+  {
+    "id": 344,
+    "type": "theoretical",
+    "question": "Quelle est une utilisation statique typique d'un endpoint sitemap.xml.ts ?",
+    "options": [
+      "Générer une réponse XML de sitemap au moment du build à partir des routes connues ou des entrées de collection",
+      "Stocker les mots de passe utilisateurs",
+      "Hydrater des composants React",
+      "Remplacer la page 404"
+    ],
+    "correctIndex": 0,
+    "explanation": "Un endpoint peut renvoyer du XML généré avec le bon Content-Type, listant les URL pré-rendues pour les robots d'indexation sur un site statique.",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "endpoints",
+      "deployment"
+    ]
+  },
+  {
+    "id": 345,
+    "type": "theoretical",
+    "question": "Dans un middleware SSR, que fait le fait de renvoyer next() (ou de l'attendre) ?",
+    "options": [
+      "Termine la requête avec une réponse vide",
+      "Passe à la page, l'endpoint ou le gestionnaire d'action correspondant, en laissant éventuellement le middleware inspecter ou modifier la réponse",
+      "Redirige vers la page d'accueil",
+      "Ignore définitivement tous les middlewares suivants et le rendu"
+    ],
+    "correctIndex": 1,
+    "explanation": "next() transmet le contrôle. Un middleware qui renvoie lui-même une Response court-circuite, tandis qu'appeler next() laisse le gestionnaire produire la réponse.",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "ssr-and-adapters",
+      "astro-apis"
+    ]
+  },
+  {
+    "id": 346,
+    "type": "theoretical",
+    "question": "Que fait la fonction de préchargement d'Astro pour les liens ordinaires ?",
+    "options": [
+      "Exécute le frontmatter des pages liées dans le navigateur",
+      "Bloque la navigation jusqu'au chargement de tous les assets",
+      "Précharge les pages/assets liés avant un clic (configurable via la configuration prefetch ou data-astro-prefetch) pour que la navigation semble instantanée",
+      "Fonctionne uniquement sur les pages ClientRouter"
+    ],
+    "correctIndex": 2,
+    "explanation": "Le préchargement récupère les pages cibles en arrière-plan avant le clic. Il peut être activé dans la configuration ou par lien, indépendamment des view transitions.",
+    "docUrl": "https://docs.astro.build/en/reference/configuration-reference/",
+    "topics": [
+      "configuration",
+      "routing"
+    ]
+  },
+  {
+    "id": 347,
+    "type": "theoretical",
+    "question": "Pourquoi exécuter astro check en CI alors que astro build passe déjà ?",
+    "options": [
+      "Le build optimise les images, pas check",
+      "Check déploie automatiquement un aperçu",
+      "Le build exige un serveur de dev",
+      "Le bundler supprime les types sans les valider, donc des erreurs de types peuvent passer un build et échouer à astro check"
+    ],
+    "correctIndex": 3,
+    "explanation": "astro build transpile TypeScript en effaçant les types. astro check vérifie réellement les types du frontmatter, des props et de la configuration.",
+    "docUrl": "https://docs.astro.build/en/guides/typescript/",
+    "topics": [
+      "typescript",
+      "configuration"
+    ]
+  },
+  {
+    "id": 348,
+    "type": "theoretical",
+    "question": "Que produit un build avec un adaptateur Node standalone qu'un build statique ne produit pas ?",
+    "options": [
+      "Uniquement des fichiers HTML, aucun code serveur",
+      "Un point d'entrée serveur exécutable (par exemple dist/server/entry.mjs) qui doit être démarré avec Node pour traiter les requêtes",
+      "Un package d'application mobile",
+      "Des bundles JavaScript uniquement côté client sans HTML"
+    ],
+    "correctIndex": 1,
+    "explanation": "La sortie SSR standalone est un serveur que vous lancez. Elle rend les pages et exécute endpoints et actions à la demande sous Node.",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "deployment",
+      "ssr-and-adapters"
+    ]
+  },
+  {
+    "id": 349,
+    "type": "theoretical",
+    "question": "Qu'affiche normalement une island hydratée avant l'exécution de son JavaScript ?",
+    "options": [
+      "Rien, le serveur émet un espace réservé vide pour toutes les islands",
+      "Une page blanche jusqu'à la fin de l'hydratation",
+      "Uniquement un message d'erreur",
+      "Le HTML rendu côté serveur du composant de framework, qui semble déjà correct avant l'attachement de l'interactivité"
+    ],
+    "correctIndex": 3,
+    "explanation": "Les composants de framework sans client:only sont d'abord rendus côté serveur en HTML. L'hydratation attache ensuite le comportement à ce balisage existant.",
+    "docUrl": "https://docs.astro.build/en/concepts/islands/",
+    "topics": [
+      "islands-and-hydration"
+    ]
+  },
+  {
+    "id": 350,
+    "type": "theoretical",
+    "question": "Combien de directives client une instance de composant Astro peut-elle porter ?",
+    "options": [
+      "Autant que vous en listez ; la dernière gagne toujours silencieusement",
+      "Exactement deux, une pour le chargement et une pour la visibilité",
+      "Une stratégie d'hydratation par instance de composant, choisie selon où et quand elle doit devenir interactive",
+      "Les directives client ne sont autorisées que sur les composants .astro"
+    ],
+    "correctIndex": 2,
+    "explanation": "Chaque utilisation prend une seule directive comme client:load ou client:visible. Choisir la bonne par emplacement évite d'expédier du JS plus tôt que nécessaire.",
+    "docUrl": "https://docs.astro.build/en/reference/directives-reference/",
+    "topics": [
+      "client-directives",
+      "islands-and-hydration"
+    ]
+  },
+  {
+    "id": 351,
+    "type": "practical",
+    "question": "Étant donné\n\n```\nconst name = undefined;\n```\n\net <p>{name ?? 'Guest'}</p>, que s'affiche-t-il ?",
+    "options": [
+      "<p>Guest</p>",
+      "<p>undefined</p>",
+      "<p></p> avec une erreur de build",
+      "<p>null</p>"
+    ],
+    "correctIndex": 0,
+    "explanation": "L'opérateur de coalescence nulle substitue 'Guest' lorsque name vaut undefined, et cette chaîne est rendue dans le paragraphe.",
+    "docUrl": "https://docs.astro.build/en/basics/astro-syntax/",
+    "topics": [
+      "components"
+    ]
+  },
+  {
+    "id": 352,
+    "type": "practical",
+    "question": "Étant donné\n\n```\nconst user = null;\n```\n\net <p>{user ? user.name : 'Anonymous'}</p>, qu'est-ce qui s'affiche ?",
+    "options": [
+      "Une erreur d'accès à user.name",
+      "Anonymous",
+      "null",
+      "Un paragraphe vide"
+    ],
+    "correctIndex": 1,
+    "explanation": "La condition du ternaire est fausse pour null, donc la branche else rend 'Anonymous' et user.name n'est jamais évalué.",
+    "docUrl": "https://docs.astro.build/en/basics/astro-syntax/",
+    "topics": [
+      "components"
+    ]
+  },
+  {
+    "id": 353,
+    "type": "practical",
+    "question": "Le frontmatter lit const { pathname } = Astro.url; et le modèle affiche <span>{pathname}</span> lors d'une visite à /pricing. Qu'apparaît-il ?",
+    "options": [
+      "https://example.com/pricing",
+      "pricing sans barre oblique",
+      "/pricing",
+      "undefined"
+    ],
+    "correctIndex": 2,
+    "explanation": "Astro.url est un objet URL et pathname est sa partie chemin, donc le visiteur voit '/pricing'.",
+    "docUrl": "https://docs.astro.build/en/reference/api-reference/",
+    "topics": [
+      "astro-apis",
+      "routing"
+    ]
+  },
+  {
+    "id": 354,
+    "type": "practical",
+    "question": "public/favicon.svg existe et un layout écrit <link rel='icon' href='/favicon.svg' />. Que demande le navigateur ?",
+    "options": [
+      "Un asset haché sous /_astro/",
+      "/src/favicon.svg depuis l'arbre source de dev",
+      "Rien, les fichiers public/ exigent d'abord des imports JS",
+      "/favicon.svg, car les fichiers public/ sont copiés à la racine du site"
+    ],
+    "correctIndex": 3,
+    "explanation": "Le contenu de public/ se mappe inchangé à la racine, donc favicon.svg est servi à /favicon.svg en dev et dans la sortie construite.",
+    "docUrl": "https://docs.astro.build/en/basics/project-structure/",
+    "topics": [
+      "project-structure",
+      "images-and-assets"
+    ]
+  },
+  {
+    "id": 355,
+    "type": "practical",
+    "question": "Une page à src/pages/blog/post.astro importe un layout. Quel chemin relatif atteint src/layouts/Base.astro ?",
+    "options": [
+      "./layouts/Base.astro",
+      "../../layouts/Base.astro",
+      "../src/layouts/Base.astro",
+      "/layouts/Base.astro comme spécificateur de module"
+    ],
+    "correctIndex": 1,
+    "explanation": "Depuis src/pages/blog/, '../' atteint src/pages/ et '../../' atteint src/, puis layouts/Base.astro se résout correctement.",
+    "docUrl": "https://docs.astro.build/en/basics/project-structure/",
+    "topics": [
+      "project-structure",
+      "layouts"
+    ]
+  },
+  {
+    "id": 356,
+    "type": "practical",
+    "question": "src/pages/[lang]/index.astro contient <h1>{Astro.params.lang}</h1>. Un visiteur ouvre /fr. Que s'affiche-t-il ?",
+    "options": [
+      "<h1>fr</h1>",
+      "<h1>[lang]</h1>",
+      "<h1>index</h1>",
+      "Un 404, car les fichiers index ne peuvent pas être dynamiques"
+    ],
+    "correctIndex": 0,
+    "explanation": "Le segment [lang] capture 'fr' dans Astro.params.lang et le fichier index sert la route de ce dossier.",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "routing"
+    ]
+  },
+  {
+    "id": 357,
+    "type": "practical",
+    "question": "getStaticPaths renvoie params { slug: 'Hello World' } pour src/pages/blog/[slug].astro dans un build statique. Quelle URL est générée pour cet article ?",
+    "options": [
+      "/blog/Hello%20World, avec l'espace encodé en URL",
+      "/blog/Hello World avec un espace brut dans le chemin de fichier",
+      "/blog/hello-world slugifié automatiquement",
+      "Aucune URL, les espaces sont rejetés"
+    ],
+    "correctIndex": 0,
+    "explanation": "Astro encode en pourcentage les valeurs de paramètres lors de la construction des URL, donc l'espace devient %20 tandis qu'Astro.params.slug reçoit toujours la valeur décodée.",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "routing",
+      "data-fetching"
+    ]
+  },
+  {
+    "id": 358,
+    "type": "practical",
+    "question": "Un layout de base définit uniquement <footer><slot name='footer' /></footer>, et la page passe <p slot='foot'>Bye</p> dans le layout. Que devient 'Bye' ?",
+    "options": [
+      "Il apparaît dans le footer car les noms sont appariés approximativement",
+      "Il n'est placé dans aucun slot nommé, donc il est supprimé plutôt qu'affiché dans le footer",
+      "Il remplace tout le layout",
+      "Il apparaît dans le fallback du slot par défaut"
+    ],
+    "correctIndex": 1,
+    "explanation": "L'attribution aux slots se fait par nom exact. 'foot' ne correspond à aucun nom de slot, et ce layout n'a pas de slot par défaut pour le recevoir.",
+    "docUrl": "https://docs.astro.build/en/basics/layouts/",
+    "topics": [
+      "layouts",
+      "components"
+    ]
+  },
+  {
+    "id": 359,
+    "type": "practical",
+    "question": "Le layout de base a <main><slot /></main> et Mid (qui utilise Base) a <section><slot /></section>. Une page écrit <Mid><p>X</p></Mid>. Où X finit-il ?",
+    "options": [
+      "Uniquement à l'extérieur de l'élément <main>",
+      "Dans le <head> de la page",
+      "Nulle part, les slots imbriqués ne sont pas pris en charge",
+      "À l'intérieur de la section, qui est elle-même à l'intérieur du main de Base"
+    ],
+    "correctIndex": 3,
+    "explanation": "Chaque slot transmet ses enfants vers l'intérieur : le contenu de la page atterrit dans le slot section de Mid, et Mid lui-même est le contenu du slot de Base à l'intérieur de main.",
+    "docUrl": "https://docs.astro.build/en/basics/layouts/",
+    "topics": [
+      "layouts",
+      "components"
+    ]
+  },
+  {
+    "id": 360,
+    "type": "practical",
+    "question": "Une page a deux islands React <Counter /> séparées avec client:load. Cliquer trois fois sur le bouton + du premier compteur change les compteurs comment ?",
+    "options": [
+      "Les deux compteurs affichent 3",
+      "Le deuxième compteur s'incrémente aussi à 3",
+      "Seule la première island affiche 3 ; la deuxième garde son propre état",
+      "Les deux se réinitialisent car les islands synchronisent l'état"
+    ],
+    "correctIndex": 2,
+    "explanation": "Chaque island possède un état de composant séparé. Interagir avec une island ne change pas le compteur de l'autre island.",
+    "docUrl": "https://docs.astro.build/en/concepts/islands/",
+    "topics": [
+      "islands-and-hydration"
+    ]
+  },
+  {
+    "id": 361,
+    "type": "practical",
+    "question": "Un <Reviews client:load /> React sous la ligne de flottaison est très loin hors écran sur une longue page. Quand son JavaScript se charge-t-il ?",
+    "options": [
+      "Uniquement lorsqu'il défile dans la vue",
+      "Jamais, client:load est une directive serveur",
+      "Immédiatement avec le chargement initial de la page, même s'il est hors écran",
+      "Après le délai de toutes les autres islands"
+    ],
+    "correctIndex": 2,
+    "explanation": "client:load hydrate de façon avide au chargement de la page quelle que soit la position dans le viewport. Attendre la visibilité est exactement ce que client:visible ajoute.",
+    "docUrl": "https://docs.astro.build/en/reference/directives-reference/",
+    "topics": [
+      "client-directives"
+    ]
+  },
+  {
+    "id": 362,
+    "type": "practical",
+    "question": "Une island de menu mobile utilise client:media='(max-width: 600px)'. Sur un viewport bureau de 1280 px, que se passe-t-il ?",
+    "options": [
+      "Elle ne s'hydrate pas, car la media query ne correspond pas",
+      "Elle s'hydrate immédiatement comme client:load",
+      "Elle s'hydrate après 600 millisecondes",
+      "Elle ne rend qu'une erreur serveur"
+    ],
+    "correctIndex": 0,
+    "explanation": "client:media hydrate uniquement tant que sa media query correspond. Un bureau large ne correspond pas à max-width: 600px.",
+    "docUrl": "https://docs.astro.build/en/reference/directives-reference/",
+    "topics": [
+      "client-directives"
+    ]
+  },
+  {
+    "id": 363,
+    "type": "practical",
+    "question": "Étant donné const author = await getEntry('authors', 'ada'); et le modèle <p>{author.data.name}</p> où le frontmatter de ada.md a name: 'Ada Lovelace', que s'affiche-t-il ?",
+    "options": [
+      "<p>ada</p>",
+      "<p>Ada Lovelace</p>",
+      "<p>undefined</p>",
+      "Le corps brut du fichier Markdown"
+    ],
+    "correctIndex": 1,
+    "explanation": "getEntry renvoie l'entrée dont le frontmatter validé par le schéma se trouve sous .data, donc author.data.name vaut 'Ada Lovelace'.",
+    "docUrl": "https://docs.astro.build/en/guides/content-collections/",
+    "topics": [
+      "content-collections"
+    ]
+  },
+  {
+    "id": 364,
+    "type": "practical",
+    "question": "Un champ de schéma de blog author: reference('authors') contient 'ada' dans un article. Comment l'entrée auteur est-elle résolue dans le code ?",
+    "options": [
+      "author.data est déjà l'entrée auteur complète",
+      "Passer le slug de l'article à getEntry('blog', 'ada')",
+      "Lire author.name directement sur la référence",
+      "const authorEntry = await getEntry(post.data.author), donnant l'entrée authors"
+    ],
+    "correctIndex": 3,
+    "explanation": "reference() stocke un pointeur typé. getEntry accepte cet objet référence ou sa collection/id et renvoie l'entrée référencée complète.",
+    "docUrl": "https://docs.astro.build/en/guides/content-collections/",
+    "topics": [
+      "content-collections",
+      "typescript"
+    ]
+  },
+  {
+    "id": 365,
+    "type": "practical",
+    "question": "Un article .mdx importe un <Chart /> React et utilise <Chart data={[1, 2]} /> sans directive client. Que voit un visiteur ?",
+    "options": [
+      "Une erreur de build car MDX ne peut pas utiliser de composants",
+      "Du HTML de graphique rendu côté serveur qui est statique, car aucune directive client ne l'hydrate",
+      "Un graphique interactif hydraté par défaut",
+      "Uniquement le texte littéral '<Chart />'"
+    ],
+    "correctIndex": 1,
+    "explanation": "Sans directive client, aucune island JavaScript n'est créée. L'intégration de framework rend quand même en serveur le HTML initial du composant.",
+    "docUrl": "https://docs.astro.build/en/guides/markdown-content/",
+    "topics": [
+      "markdown-and-mdx",
+      "client-directives"
+    ]
+  },
+  {
+    "id": 366,
+    "type": "practical",
+    "question": "Un fichier MDX contient un bloc de code clôturé étiqueté jsx affichant '<Counter client:load />'. La visite de la page affiche :",
+    "options": [
+      "Un composant compteur hydraté",
+      "Une erreur de build sur la directive en double",
+      "Le texte du code dans un bloc <pre>, et non un composant actif",
+      "Rien, les clôtures suppriment leur contenu"
+    ],
+    "correctIndex": 2,
+    "explanation": "Les blocs clôturés sont des exemples de code littéraux. MDX ne compile en composants réels que le JSX situé hors des clôtures.",
+    "docUrl": "https://docs.astro.build/en/guides/markdown-content/",
+    "topics": [
+      "markdown-and-mdx"
+    ]
+  },
+  {
+    "id": 367,
+    "type": "practical",
+    "question": "Dans le frontmatter : const [a, b] = await Promise.all([fetch(urlA), fetch(urlB)]); avec deux API de 200 ms. La phase de fetch prend approximativement :",
+    "options": [
+      "400 ms, car les fetchs se sérialisent toujours",
+      "Instantanément, car fetch est simulée au build",
+      "200 ms, car les deux requêtes s'exécutent concurremment et Promise.all attend la paire",
+      "Elle planifie les deux dans le navigateur après le chargement"
+    ],
+    "correctIndex": 2,
+    "explanation": "Les deux appels fetch démarrent immédiatement, donc Promise.all se résout lorsque la réponse la plus lente (~200 ms) arrive, plutôt qu'après 400 ms séquentielles.",
+    "docUrl": "https://docs.astro.build/en/guides/data-fetching/",
+    "topics": [
+      "data-fetching"
+    ]
+  },
+  {
+    "id": 368,
+    "type": "practical",
+    "question": "Le frontmatter SSR fait : const res = await fetch(apiUrl); if (!res.ok) return new Response('Down', { status: 503 }); const data = await res.json(); Lorsque l'API est en panne, les visiteurs voient :",
+    "options": [
+      "503 avec le corps 'Down', car la page renvoie directement cette réponse",
+      "Une page réussie avec des données vides",
+      "Le JSON d'erreur de l'API analysé comme données",
+      "Un spinner de réessai côté client pour toujours"
+    ],
+    "correctIndex": 0,
+    "explanation": "Renvoyer une Response depuis le frontmatter court-circuite le rendu de la page avec ce statut et ce corps pour cette requête uniquement.",
+    "docUrl": "https://docs.astro.build/en/guides/data-fetching/",
+    "topics": [
+      "data-fetching",
+      "ssr-and-adapters"
+    ]
+  },
+  {
+    "id": 369,
+    "type": "practical",
+    "question": "Le style scopé d'un layout dit h1 { color: red; }. Une page utilisant ce layout écrit son propre <h1>Page title</h1> comme contenu de slot. De quelle couleur est le titre de page ?",
+    "options": [
+      "Pas rouge à cause de cette règle, car le balisage h1 a été écrit dans la page, hors des styles scopés du layout",
+      "Rouge, car les styles du layout cascades à tous les descendants",
+      "Rouge uniquement en mode sombre",
+      "Bleu, la valeur par défaut d'Astro"
+    ],
+    "correctIndex": 0,
+    "explanation": "Les styles scopés suivent l'auteur : la règle h1 du layout vise les éléments h1 du modèle du layout, et non le contenu de slot écrit par la page.",
+    "docUrl": "https://docs.astro.build/en/guides/styling/",
+    "topics": [
+      "styling",
+      "layouts"
+    ]
+  },
+  {
+    "id": 370,
+    "type": "practical",
+    "question": "Étant donné <div class:list={['btn', { active: true, hidden: false }, 'btn-primary']} />, quel attribut class en résulte ?",
+    "options": [
+      "btn hidden btn-primary",
+      "btn active hidden btn-primary",
+      "btn active btn-primary",
+      "btn-primary uniquement"
+    ],
+    "correctIndex": 2,
+    "explanation": "class:list inclut les chaînes et les clés d'objet dont les valeurs sont véridiques, donc active est conservée et hidden (false) est supprimée.",
+    "docUrl": "https://docs.astro.build/en/guides/styling/",
+    "topics": [
+      "styling",
+      "components"
+    ]
+  },
+  {
+    "id": 371,
+    "type": "practical",
+    "question": "Un Picture reçoit une source avec media='(max-width: 600px)' utilisant une image mobile recadrée, plus un défaut bureau. Sur un téléphone de 390 px, le navigateur affiche :",
+    "options": [
+      "Le défaut bureau, redimensionné",
+      "Une image cassée car les sources média exigent du JS",
+      "Les deux images empilées",
+      "L'image mobile recadrée, car sa media query correspond au viewport du téléphone"
+    ],
+    "correctIndex": 3,
+    "explanation": "Le navigateur choisit la première source Picture dont la condition média correspond, le téléphone reçoit donc le recadrage mobile.",
+    "docUrl": "https://docs.astro.build/en/guides/images/",
+    "topics": [
+      "images-and-assets"
+    ]
+  },
+  {
+    "id": 372,
+    "type": "practical",
+    "question": "Utiliser une image locale importée sans props width/height : <Image src={hero} alt='Team' /> où hero est importé depuis src/assets. Que se passe-t-il ?",
+    "options": [
+      "Le build échoue car les dimensions sont toujours obligatoires",
+      "Astro utilise les dimensions intrinsèques des métadonnées de l'image importée et émet des attributs width/height corrects",
+      "Astro émet width=100% et height=100%",
+      "L'image est entièrement ignorée"
+    ],
+    "correctIndex": 1,
+    "explanation": "Les images locales importées portent des métadonnées, Astro connaît donc leur taille naturelle et peut écrire width/height pour éviter le décalage de mise en page.",
+    "docUrl": "https://docs.astro.build/en/guides/images/",
+    "topics": [
+      "images-and-assets"
+    ]
+  },
+  {
+    "id": 373,
+    "type": "practical",
+    "question": "Une island compteur d'en-tête (état 5) est enveloppée dans un élément avec transition:persist. Avec ClientRouter actif, l'utilisateur navigue ailleurs puis revient. Le compteur affiche :",
+    "options": [
+      "0, car la navigation remonte tout",
+      "Une valeur aléatoire de la nouvelle page",
+      "Toujours 5, car le DOM persisté et l'état de l'island survivent à la navigation côté client",
+      "Non affiché, les éléments persistés sont supprimés"
+    ],
+    "correctIndex": 2,
+    "explanation": "transition:persist transporte l'élément (et l'état de son island hydratée) à travers les navigations par view-transition au lieu de le recréer.",
+    "docUrl": "https://docs.astro.build/en/guides/view-transitions/",
+    "topics": [
+      "view-transitions",
+      "islands-and-hydration"
+    ]
+  },
+  {
+    "id": 374,
+    "type": "practical",
+    "question": "Une page contient deux éléments différents portant tous deux transition:name='hero'. Naviguer vers une page dont le hero utilise aussi ce nom donne :",
+    "options": [
+      "Les deux éléments metamorphosent parfaitement",
+      "Un appariement ambigu pour le nom partagé, la transition peut donc avertir ou animer le mauvais élément",
+      "Astro renomme automatiquement les doublons",
+      "Un rechargement complet de page est forcé"
+    ],
+    "correctIndex": 1,
+    "explanation": "Les noms sont l'identité inter-pages pour le morphing. Dupliquer un nom sur une page rend l'appariement ambigu et peu fiable.",
+    "docUrl": "https://docs.astro.build/en/guides/view-transitions/",
+    "topics": [
+      "view-transitions"
+    ]
+  },
+  {
+    "id": 375,
+    "type": "practical",
+    "question": "La configuration a defaultLocale 'en' avec prefixDefaultLocale: false. getRelativeLocaleUrl('de', 'about') est appelé depuis n'importe quelle page. Il renvoie :",
+    "options": [
+      "/de/about",
+      "/about",
+      "de/about sans barre oblique initiale au sens href",
+      "https://example.com/de/about toujours"
+    ],
+    "correctIndex": 0,
+    "explanation": "L'allemand est une locale non par défaut, il reçoit donc son préfixe, et l'aide construit le chemin relatif à la racine /de/about.",
+    "docUrl": "https://docs.astro.build/en/guides/internationalization/",
+    "topics": [
+      "i18n",
+      "routing"
+    ]
+  },
+  {
+    "id": 376,
+    "type": "practical",
+    "question": "Les locales i18n sont ['en', 'fr'] et une page à /fr/about lit Astro.currentLocale. Quelle valeur obtient-elle ?",
+    "options": [
+      "en, toujours",
+      "undefined sur les routes index",
+      "/fr/about",
+      "'fr', déduit du préfixe de locale dans l'URL"
+    ],
+    "correctIndex": 3,
+    "explanation": "currentLocale reflète la section de locale de la route courante, donc /fr/about rapporte 'fr'.",
+    "docUrl": "https://docs.astro.build/en/guides/internationalization/",
+    "topics": [
+      "i18n",
+      "astro-apis"
+    ]
+  },
+  {
+    "id": 377,
+    "type": "practical",
+    "question": "Un formulaire envoie vers une action avec le schéma d'entrée z.object({ email: z.string().email() }) et le visiteur saisit 'not-an-email'. Que se passe-t-il ?",
+    "options": [
+      "Le gestionnaire s'exécute avec l'email invalide",
+      "La validation échoue avant le gestionnaire, et l'appelant reçoit une erreur de validation pour email",
+      "Astro corrige silencieusement l'adresse",
+      "Le navigateur bloque la soumission uniquement comme erreur native"
+    ],
+    "correctIndex": 1,
+    "explanation": "La validation du schéma s'exécute en premier ; en cas d'échec le gestionnaire n'est pas appelé et le résultat du formulaire porte l'erreur du champ.",
+    "docUrl": "https://docs.astro.build/en/guides/actions/",
+    "topics": [
+      "server-actions"
+    ]
+  },
+  {
+    "id": 378,
+    "type": "practical",
+    "question": "Code client : const result = await actions.login({ email: 'a@b.co' }); le gestionnaire renvoie { token: 't1' }. Que vaut result ?",
+    "options": [
+      "{ data: { token: 't1' } } avec error undefined",
+      "{ token: 't1' } au premier niveau sans enveloppe",
+      "Un objet Response HTTP brut",
+      "'' chaîne vide en cas de succès"
+    ],
+    "correctIndex": 0,
+    "explanation": "Appeler une action depuis du code se résout en un objet résultat : data contient la valeur renvoyée par le gestionnaire et error vaut undefined en cas de succès.",
+    "docUrl": "https://docs.astro.build/en/guides/actions/",
+    "topics": [
+      "server-actions",
+      "astro-apis"
+    ]
+  },
+  {
+    "id": 379,
+    "type": "practical",
+    "question": "Un endpoint GET fait return Response.json({ ok: true }). Un client qui le récupère reçoit par défaut :",
+    "options": [
+      "Le statut 201 et un corps text/plain",
+      "Le statut 404 avec du texte JSON",
+      "Une page HTML enveloppant le JSON",
+      "Le statut 200, Content-Type application/json, corps '{\"ok\":true}' comme texte JSON"
+    ],
+    "correctIndex": 3,
+    "explanation": "Response.json sérialise la valeur, définit le type de contenu JSON et utilise par défaut le statut 200 sauf indication contraire.",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "endpoints"
+    ]
+  },
+  {
+    "id": 380,
+    "type": "practical",
+    "question": "Un endpoint POST fait const form = await request.formData(); const name = form.get('name'); pour un envoi de formulaire HTML normal. Que vaut name ?",
+    "options": [
+      "Toujours null pour les envois de formulaire",
+      "L'URL de requête entière",
+      "La valeur soumise du champ 'name' comme chaîne (ou File pour les entrées de fichier)",
+      "Un objet analysé depuis du JSON"
+    ],
+    "correctIndex": 2,
+    "explanation": "request.formData() analyse les corps urlencoded ou multipart, et .get renvoie la valeur du champ.",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "endpoints",
+      "data-fetching"
+    ]
+  },
+  {
+    "id": 381,
+    "type": "practical",
+    "question": "Une page SSR (prerender = false) rend <time>{new Date().toISOString()}</time> dans le frontmatter. Deux requêtes à une seconde d'intervalle affichent :",
+    "options": [
+      "Des horodatages différents, car le frontmatter s'exécute à nouveau par requête",
+      "Le même horodatage du moment du build",
+      "Des éléments time vides à la deuxième visite",
+      "L'heure locale du client à la place"
+    ],
+    "correctIndex": 0,
+    "explanation": "Les pages à la demande exécutent le frontmatter pour chaque requête, un horodatage fraîchement calculé change donc entre les visites.",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "ssr-and-adapters",
+      "data-fetching"
+    ]
+  },
+  {
+    "id": 382,
+    "type": "practical",
+    "question": "Le middleware SSR pour /admin fait : if (!context.locals.user) return context.redirect('/login'); Une requête anonyme vers /admin obtient :",
+    "options": [
+      "La page admin avec une bannière d'avertissement",
+      "Une réponse vide 200",
+      "Une réponse de redirection vers /login, et le gestionnaire admin ne s'exécute jamais",
+      "Un push du routeur client vers /login"
+    ],
+    "correctIndex": 2,
+    "explanation": "Renvoyer une réponse de redirection depuis le middleware court-circuite la requête avant l'exécution du gestionnaire de page.",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "ssr-and-adapters",
+      "astro-apis"
+    ]
+  },
+  {
+    "id": 383,
+    "type": "practical",
+    "question": "La configuration définit site: 'https://example.com' et integrations: [sitemap()]. Après astro build, les robots peuvent récupérer le sitemap à :",
+    "options": [
+      "/sitemap.html",
+      "/robots.txt seule sortie générée sans site",
+      "/wp-sitemap.xml",
+      "/sitemap-index.xml, avec des URL absolues construites depuis site"
+    ],
+    "correctIndex": 3,
+    "explanation": "L'intégration sitemap écrit son index en utilisant l'URL site configurée pour que les emplacements soient absolus et corrects pour l'origine de déploiement.",
+    "docUrl": "https://docs.astro.build/en/reference/configuration-reference/",
+    "topics": [
+      "configuration",
+      "deployment"
+    ]
+  },
+  {
+    "id": 384,
+    "type": "practical",
+    "question": "La configuration a trailingSlash: 'ignore' et build.format: 'directory'. La route /about est émise comme :",
+    "options": [
+      "/about.html toujours",
+      "/about/ avec une redirection forcée depuis /about",
+      "/about (sans barre oblique finale) comme une erreur",
+      "La sortie d'index de répertoire /about/, sans qu'Astro force une redirection"
+    ],
+    "correctIndex": 3,
+    "explanation": "Le format répertoire émet about/index.html. 'ignore' signifie qu'Astro ne redirige pas entre les variantes avec ou sans barre oblique et sert simplement ce qui a été généré.",
+    "docUrl": "https://docs.astro.build/en/reference/configuration-reference/",
+    "topics": [
+      "configuration",
+      "routing"
+    ]
+  },
+  {
+    "id": 385,
+    "type": "practical",
+    "question": "Le frontmatter déclare const post: { title: string } = { title: 42 }; et la CI exécute astro check. Que signale-t-on ?",
+    "options": [
+      "Aucune erreur, les types ne sont que de la documentation",
+      "Une erreur d'exécution dans le navigateur",
+      "Un avertissement CSS",
+      "Une erreur de type : number n'est pas assignable à string pour title"
+    ],
+    "correctIndex": 3,
+    "explanation": "astro check vérifie les types du frontmatter, l'assignation incompatible est donc signalée même si le build par transpilation aurait supprimé l'annotation.",
+    "docUrl": "https://docs.astro.build/en/guides/typescript/",
+    "topics": [
+      "typescript"
+    ]
+  },
+  {
+    "id": 386,
+    "type": "practical",
+    "question": "Une page .astro passe tags={'a'} (une chaîne) à une island React dont le type de props est { tags: string[] }. astro check signale :",
+    "options": [
+      "Rien, les props ne sont pas typées entre frameworks",
+      "Une erreur de type, car string n'est pas assignable à string[] pour les props de l'island",
+      "Uniquement une indication de lint sans échec",
+      "Il convertit automatiquement la chaîne en tableau"
+    ],
+    "correctIndex": 1,
+    "explanation": "Les props des composants de framework sont typées au site d'utilisation. Passer une chaîne là où string[] est requis est une erreur au moment du check.",
+    "docUrl": "https://docs.astro.build/en/guides/typescript/",
+    "topics": [
+      "typescript",
+      "islands-and-hydration"
+    ]
+  },
+  {
+    "id": 387,
+    "type": "practical",
+    "question": "Un dépôt de site projet GitHub Pages est user.github.io/my-game et astro.config définit base: '/my-game'. Les URL d'assets construits sous /_astro sont demandées depuis :",
+    "options": [
+      "La racine du domaine, en ignorant base",
+      "Un chemin CDN aléatoire",
+      "/my-game/_astro/... pour que les assets se résolvent sous le sous-chemin du projet",
+      "src/assets/... en production"
+    ],
+    "correctIndex": 2,
+    "explanation": "La base préfixe les URL générées d'assets et de routes, correspondant au chemin /<repo>/ où vit un site projet Pages.",
+    "docUrl": "https://docs.astro.build/en/guides/deploy/",
+    "topics": [
+      "deployment",
+      "configuration"
+    ]
+  },
+  {
+    "id": 388,
+    "type": "practical",
+    "question": "Avec l'adaptateur Node standalone construit, vous démarrez la production avec node ./dist/server/entry.mjs. Les requêtes sont alors traitées par :",
+    "options": [
+      "Ce processus serveur Node qui rend les pages SSR et les endpoints à la demande",
+      "astro dev avec HMR",
+      "Uniquement le serveur de fichiers de l'hôte statique",
+      "Un worker de navigateur"
+    ],
+    "correctIndex": 0,
+    "explanation": "La sortie standalone est un serveur Node exécutable. Lancer son point d'entrée démarre le processus qui rend les pages par requête.",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "deployment",
+      "ssr-and-adapters"
+    ]
+  },
+  {
+    "id": 389,
+    "type": "practical",
+    "question": "Le même balisage d'island <Counter client:load /> est inclus deux fois sur une même page via un composant partagé. Chaque instance se comporte comme :",
+    "options": [
+      "Deux vues liées à un même objet d'état partagé",
+      "Une seule island ; la deuxième est dédupliquée",
+      "Une island séparée avec son propre état indépendant",
+      "Une image statique après la première utilisation"
+    ],
+    "correctIndex": 2,
+    "explanation": "Chaque utilisation de composant s'hydrate comme sa propre instance d'island. Inclure le composant deux fois crée deux compteurs à état indépendant.",
+    "docUrl": "https://docs.astro.build/en/concepts/islands/",
+    "topics": [
+      "islands-and-hydration",
+      "components"
+    ]
+  },
+  {
+    "id": 390,
+    "type": "practical",
+    "question": "Une page a un hero <Search client:load /> et un footer <Newsletter client:visible />. Au premier affichage avant défilement, le JS supplémentaire chargé sert principalement à :",
+    "options": [
+      "L'island de recherche du hero, car client:load hydrate immédiatement tandis que le footer attend la visibilité",
+      "Les deux islands également, car les directives partagent le moment du bundle",
+      "Aucune island, car les deux reportent",
+      "Uniquement la newsletter du footer"
+    ],
+    "correctIndex": 0,
+    "explanation": "client:load paie son coût d'hydratation au chargement. client:visible reporte l'island du footer jusqu'à son approche du viewport.",
+    "docUrl": "https://docs.astro.build/en/reference/directives-reference/",
+    "topics": [
+      "client-directives",
+      "islands-and-hydration"
+    ]
+  },
+  {
+    "id": 391,
+    "type": "practical",
+    "question": "Une collection de blog chargée par glob contient src/content/blog/first-post.md. Pour cette entrée, entry.id vaut par défaut :",
+    "options": [
+      "'src/content/blog/first-post.md'",
+      "'First Post'",
+      "[object Object]",
+      "'first-post', déduit du chemin de fichier relatif à la base de la collection sans son extension"
+    ],
+    "correctIndex": 3,
+    "explanation": "Le loader glob génère les ids depuis le chemin relatif (moins l'extension avec le generateId par défaut), faisant de 'first-post' la clé de recherche.",
+    "docUrl": "https://docs.astro.build/en/guides/content-collections/",
+    "topics": [
+      "content-collections"
+    ]
+  },
+  {
+    "id": 392,
+    "type": "practical",
+    "question": "Le frontmatter attend fetch A (300 ms) puis seulement démarre fetch B (200 ms), dans un build statique. Le temps total de fetch est d'environ :",
+    "options": [
+      "300 ms, le plus lent des deux",
+      "500 ms, car les awaits s'exécutent séquentiellement",
+      "200 ms, car B est préchargé",
+      "Sans borne, car les fetchs séquentiels se bloquent"
+    ],
+    "correctIndex": 1,
+    "explanation": "Les awaits séquentiels additionnent les latences. Promise.all les chevaucherait ; des instructions await séquentielles ordinaires non.",
+    "docUrl": "https://docs.astro.build/en/guides/data-fetching/",
+    "topics": [
+      "data-fetching"
+    ]
+  },
+  {
+    "id": 393,
+    "type": "practical",
+    "question": "Étant donné\n\n```\nconst accent = 'tomato';\n```\n\net <style define:vars={{ accent }}> h1 { color: var(--accent); } </style>, la couleur du h1 est :",
+    "options": [
+      "La couleur héritée du body, car define:vars n'atteint pas le CSS",
+      "Tomato, passée côté serveur comme propriété personnalisée CSS --accent",
+      "Invalide, define:vars ne sert qu'aux scripts",
+      "Rouge, la valeur par défaut des styles scopés"
+    ],
+    "correctIndex": 1,
+    "explanation": "define:vars sur une balise style expose les valeurs du frontmatter comme variables CSS, donc var(--accent) se résout en tomato dans la feuille de style générée.",
+    "docUrl": "https://docs.astro.build/en/guides/styling/",
+    "topics": [
+      "styling",
+      "components"
+    ]
+  },
+  {
+    "id": 394,
+    "type": "practical",
+    "question": "Étant donné <Picture src={hero} formats={['avif', 'webp']} /> dans un navigateur compatible AVIF, le format d'image servi est :",
+    "options": [
+      "Toujours le JPEG original",
+      "Web scenes uniquement, AVIF est ignoré",
+      "Aucune image, formats exige du JS client",
+      "AVIF, car le navigateur choisit la première source prise en charge dans l'élément picture généré"
+    ],
+    "correctIndex": 3,
+    "explanation": "Picture émet plusieurs sources ; le navigateur sélectionne le premier format qu'il prend en charge, préférant AVIF ici.",
+    "docUrl": "https://docs.astro.build/en/guides/images/",
+    "topics": [
+      "images-and-assets"
+    ]
+  },
+  {
+    "id": 395,
+    "type": "practical",
+    "question": "Un lien de navigation a data-astro-reload alors que ClientRouter est actif, et la page cible a une island compteur démarrant à 0. Cliquer le lien :",
+    "options": [
+      "Force un rechargement complet du document, réinitialisant l'état client comme le compteur à son rendu initial",
+      "Échange les pages côté client comme tout autre lien",
+      "Précharge uniquement la cible",
+      "Ouvre la cible dans un nouvel onglet"
+    ],
+    "correctIndex": 0,
+    "explanation": "data-astro-reload exclut cette navigation du routeur, le navigateur effectue donc un chargement complet normal et un état d'island frais.",
+    "docUrl": "https://docs.astro.build/en/guides/view-transitions/",
+    "topics": [
+      "view-transitions"
+    ]
+  },
+  {
+    "id": 396,
+    "type": "practical",
+    "question": "Un gestionnaire d'action de formulaire se termine par return Astro.redirect('/thanks'); après une soumission de formulaire sans JS réussie, le navigateur finit :",
+    "options": [
+      "Sur le même formulaire avec le corps de redirection comme texte",
+      "À /thanks uniquement si JavaScript intercepte la soumission",
+      "Navigué vers /thanks, suivant la réponse de redirection de l'action",
+      "Sur une page blanche car les actions ne peuvent pas rediriger"
+    ],
+    "correctIndex": 2,
+    "explanation": "Les actions de formulaire renvoient une réponse HTTP comme tout endpoint. Une réponse de redirection envoie le navigateur vers /thanks avec ou sans JS.",
+    "docUrl": "https://docs.astro.build/en/guides/actions/",
+    "topics": [
+      "server-actions",
+      "ssr-and-adapters"
+    ]
+  },
+  {
+    "id": 397,
+    "type": "practical",
+    "question": "Un endpoint dynamique src/pages/api/[id].ts exporte getStaticPaths renvoyant les ids 1 et 2 et est pré-rendu. Le build statique :",
+    "options": [
+      "Émet les fichiers de réponse /api/1 et /api/2 au moment du build",
+      "Rejette getStaticPaths dans les endpoints",
+      "Émet uniquement /api/ comme liste de répertoire",
+      "Exige client:load pour générer les fichiers"
+    ],
+    "correctIndex": 0,
+    "explanation": "Les endpoints dynamiques pré-rendus utilisent getStaticPaths comme les pages, produisant un fichier de réponse statique par ensemble de paramètres renvoyé.",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "endpoints",
+      "routing"
+    ]
+  },
+  {
+    "id": 398,
+    "type": "practical",
+    "question": "Une page statique entièrement pré-rendue lit Astro.locals.user pour personnaliser un message de bienvenue. En production, les locals pour cette page sont :",
+    "options": [
+      "Envoyés automatiquement depuis le navigateur de chaque visiteur",
+      "Disponibles car le middleware s'exécute au build pour chaque utilisateur",
+      "Pas des données par requête, car il n'y a pas de requête au moment du build pour peupler les locals",
+      "Chargés depuis localStorage par Astro"
+    ],
+    "correctIndex": 2,
+    "explanation": "Les pages pré-rendues sont construites une fois sans contexte visiteur. Les locals par requête exigent un rendu à la demande où le middleware s'exécute par requête.",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "ssr-and-adapters",
+      "astro-apis"
+    ]
+  },
+  {
+    "id": 399,
+    "type": "practical",
+    "question": "Dans le frontmatter SSR, import.meta.env.PUBLIC_API_URL est lu avec PUBLIC_API_URL=https://api.example.com déployé. Il s'évalue à :",
+    "options": [
+      "undefined, car les variables publiques sont uniquement côté navigateur",
+      "'https://api.example.com', exposée au code serveur et client par conception",
+      "Le texte littéral 'PUBLIC_API_URL'",
+      "Une fonction qui récupère l'API"
+    ],
+    "correctIndex": 1,
+    "explanation": "Les variables préfixées PUBLIC_ sont intentionnellement publiques : elles sont disponibles dans le frontmatter et expédiées aux bundles clients.",
+    "docUrl": "https://docs.astro.build/en/reference/configuration-reference/",
+    "topics": [
+      "configuration"
+    ]
+  },
+  {
+    "id": 400,
+    "type": "practical",
+    "question": "Un projet avec output laissé statique (sans adaptateur) ajoute une page avec export const prerender = false et aucun autre changement. astro build alors :",
+    "options": [
+      "La pré-rend silencieusement quand même",
+      "L'achemine vers une route uniquement client",
+      "L'héberge automatiquement sur le niveau serverless de l'hôte statique",
+      "Exige un adaptateur pour le rendu à la demande, le build ne peut donc pas se terminer comme un site purement statique"
+    ],
+    "correctIndex": 3,
+    "explanation": "Les pages à la demande ont besoin d'un runtime serveur. Sans adaptateur, le build statique n'a nulle part où exécuter les pages prerender = false.",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "deployment",
+      "ssr-and-adapters"
+    ]
+  },
+  {
+    "id": 401,
+    "type": "theoretical",
+    "question": "Les valeurs passées avec define:vars à une balise script doivent satisfaire quelle contrainte ?",
+    "options": [
+      "Elles peuvent contenir des fonctions actives et des nœuds DOM",
+      "Elles sont exécutées dans le navigateur comme du code serveur",
+      "Elles doivent être des valeurs sérialisables, car Astro les intègre comme données dans le script en ligne généré",
+      "Elles ne peuvent être que des nombres"
+    ],
+    "correctIndex": 2,
+    "explanation": "define:vars sérialise les valeurs du frontmatter dans la page pour que le script client puisse les lire. Les fonctions et les instances de classe ne peuvent pas franchir cette frontière de sérialisation.",
+    "docUrl": "https://docs.astro.build/en/basics/astro-syntax/",
+    "topics": [
+      "components",
+      "astro-apis"
+    ]
+  },
+  {
+    "id": 402,
+    "type": "theoretical",
+    "question": "Dans le frontmatter SSR, comment lire l'en-tête Host de la requête entrante ?",
+    "options": [
+      "Astro.request.headers.get('host') renvoie la valeur de l'en-tête Host",
+      "Astro.url.host est la seule option et les en-têtes sont inaccessibles",
+      "document.location.host dans le frontmatter",
+      "Astro.params.host"
+    ],
+    "correctIndex": 0,
+    "explanation": "Astro.request est l'objet Request du serveur, son API Headers expose donc host et tout autre en-tête de requête.",
+    "docUrl": "https://docs.astro.build/en/reference/api-reference/",
+    "topics": [
+      "astro-apis",
+      "ssr-and-adapters"
+    ]
+  },
+  {
+    "id": 403,
+    "type": "theoretical",
+    "question": "Que fait l'étalement des props sur un élément à l'intérieur d'un composant, comme dans <article {...Astro.props}> ?",
+    "options": [
+      "Il enregistre une directive client",
+      "Il convertit l'élément en web component",
+      "Il supprime les attributs en double",
+      "Il transmet chaque prop reçue comme attribut sur cet élément"
+    ],
+    "correctIndex": 3,
+    "explanation": "L'étalement d'attributs copie l'objet props sur l'élément, un motif courant pour les composants enveloppes qui transmettent des attributs comme class ou id.",
+    "docUrl": "https://docs.astro.build/en/basics/astro-components/",
+    "topics": [
+      "components"
+    ]
+  },
+  {
+    "id": 404,
+    "type": "theoretical",
+    "question": "Que fait généralement le tsconfig.json d'un projet starter pour les types Astro ?",
+    "options": [
+      "Il remplace entièrement astro.config",
+      "Il étend le tsconfig de base généré d'Astro (.astro/tsconfigs/base.json) pour que l'outillage de l'éditeur récupère les types d'Astro",
+      "Il désactive le mode strict globalement",
+      "Il liste explicitement chaque fichier de composant"
+    ],
+    "correctIndex": 1,
+    "explanation": "La configuration de base générée porte les options du compilateur Astro. L'étendre garde l'éditeur et astro check alignés sur les types générés.",
+    "docUrl": "https://docs.astro.build/en/guides/typescript/",
+    "topics": [
+      "typescript",
+      "project-structure"
+    ]
+  },
+  {
+    "id": 405,
+    "type": "theoretical",
+    "question": "Quels artefacts générés appartiennent au .gitignore d'un projet Astro typique ?",
+    "options": [
+      "src/pages/ et astro.config.mjs",
+      "package.json et topics.json",
+      "README.md uniquement",
+      "node_modules/, dist/ et le dossier généré .astro/ de types/cache"
+    ],
+    "correctIndex": 3,
+    "explanation": "Les dépendances, la sortie de build et les fichiers générés de types/cache sont reproductibles localement, le .gitignore du starter exclut donc les trois.",
+    "docUrl": "https://docs.astro.build/en/basics/project-structure/",
+    "topics": [
+      "project-structure",
+      "configuration"
+    ]
+  },
+  {
+    "id": 406,
+    "type": "theoretical",
+    "question": "src/pages/feed.astro et src/pages/feed.ts (un endpoint) peuvent-ils coexister comme routes ?",
+    "options": [
+      "Non, les deux se mappent sur /feed, créant un conflit de routage ; un chemin sert une page ou un endpoint",
+      "Oui, .astro gagne toujours silencieusement",
+      "Oui, l'endpoint gère le POST et la page le GET automatiquement",
+      "Uniquement si l'un utilise prerender = false"
+    ],
+    "correctIndex": 0,
+    "explanation": "Les routes sont résolues par chemin d'URL. Deux fichiers produisant /feed sont ambigus quelle que soit l'extension.",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "routing",
+      "endpoints"
+    ]
+  },
+  {
+    "id": 407,
+    "type": "theoretical",
+    "question": "Quel problème survient avec des routes dynamiques sœurs [id].astro et [slug].astro dans un même dossier ?",
+    "options": [
+      "Astro les fusionne en un seul paramètre",
+      "Elles s'imbriquent comme parent et enfant",
+      "Les deux correspondent au même segment unique, le routage est donc ambigu et l'une masque ou entre en conflit avec l'autre",
+      "Les segments dynamiques ne peuvent pas être sœurs du tout"
+    ],
+    "correctIndex": 2,
+    "explanation": "Deux paramètres nommés différemment au même niveau correspondent à des URL identiques. Astro ne peut pas savoir à quelle page une requête à un segment appartient.",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "routing"
+    ]
+  },
+  {
+    "id": 408,
+    "type": "theoretical",
+    "question": "Quel est un avantage de placer la récupération de données du site entier dans le frontmatter d'un layout ?",
+    "options": [
+      "Elle s'exécute dans le navigateur de chaque visiteur",
+      "Chaque page utilisant le layout obtient ces données de frontmatter (nav, config) sans répéter le fetch par page",
+      "Elle désactive le slot",
+      "Elle fait du layout une action serveur"
+    ],
+    "correctIndex": 1,
+    "explanation": "Le frontmatter du layout s'exécute partout où le layout est rendu, les données partagées de chrome sont donc définies une fois et réutilisées par toutes les pages adoptant le layout.",
+    "docUrl": "https://docs.astro.build/en/basics/layouts/",
+    "topics": [
+      "layouts",
+      "data-fetching"
+    ]
+  },
+  {
+    "id": 409,
+    "type": "theoretical",
+    "question": "Comment une page fournit-elle normalement son <title> et sa meta description lorsqu'elle utilise un layout partagé ?",
+    "options": [
+      "En modifiant le fichier du layout par page",
+      "Par un script côté client après le chargement",
+      "En plaçant du texte dans le slot par défaut",
+      "En passant des props title/description que le layout rend dans ses éléments head"
+    ],
+    "correctIndex": 3,
+    "explanation": "Les layouts reçoivent des props comme tout composant. Les pages passent title et description, et le layout les interpole dans les balises title et meta.",
+    "docUrl": "https://docs.astro.build/en/basics/layouts/",
+    "topics": [
+      "layouts",
+      "components"
+    ]
+  },
+  {
+    "id": 410,
+    "type": "theoretical",
+    "question": "Pourquoi client:only nuit-il au SEO et au rendu sans JS pour du contenu important ?",
+    "options": [
+      "Il chiffre le HTML",
+      "Il exige toujours un adaptateur SSR",
+      "Le serveur n'émet aucun HTML pour ce composant, les robots et les visiteurs sans JS ratent donc le contenu jusqu'à ce que/du JS s'exécute",
+      "Il désactive toutes les autres islands de la page"
+    ],
+    "correctIndex": 2,
+    "explanation": "client:only saute entièrement le rendu serveur. Le contenu important pour l'indexation ou le premier affichage doit plutôt hydrater une island rendue côté serveur.",
+    "docUrl": "https://docs.astro.build/en/concepts/islands/",
+    "topics": [
+      "islands-and-hydration",
+      "client-directives"
+    ]
+  },
+  {
+    "id": 411,
+    "type": "theoretical",
+    "question": "Quel mécanisme navigateur alimente le moment d'hydratation de client:visible ?",
+    "options": [
+      "Un IntersectionObserver surveillant l'élément de l'island, hydratant lorsqu'il approche ou entre dans le viewport",
+      "Un minuteur fixe de 2 secondes après le chargement",
+      "Uniquement les événements de redimensionnement de fenêtre",
+      "Des boucles requestAnimationFrame"
+    ],
+    "correctIndex": 0,
+    "explanation": "client:visible observe l'intersection de l'élément avec le viewport et hydrate lorsqu'il est (ou est sur le point d'être) visible.",
+    "docUrl": "https://docs.astro.build/en/reference/directives-reference/",
+    "topics": [
+      "client-directives"
+    ]
+  },
+  {
+    "id": 412,
+    "type": "theoretical",
+    "question": "Si la requête d'une island client:media ne correspond initialement pas mais se met à correspondre après redimensionnement de la fenêtre par l'utilisateur, Astro :",
+    "options": [
+      "L'hydrate lorsque la media query correspond",
+      "Ne l'hydrate jamais pour cette vue de page",
+      "Recharge toute la page",
+      "Supprime le composant du DOM"
+    ],
+    "correctIndex": 0,
+    "explanation": "Astro écoute les changements de media query, entrer dans la plage correspondante déclenche donc l'hydratation à ce moment.",
+    "docUrl": "https://docs.astro.build/en/reference/directives-reference/",
+    "topics": [
+      "client-directives"
+    ]
+  },
+  {
+    "id": 413,
+    "type": "theoretical",
+    "question": "Dans la Content Layer API, qu'est-ce qui identifie une entrée pour getEntry lorsqu'on utilise des loaders ?",
+    "options": [
+      "Uniquement son chemin de fichier absolu",
+      "Son id d'entrée (entry.id), que les loaders génèrent ou personnalisent, remplaçant l'ancienne recherche par slug",
+      "Le texte de son premier titre",
+      "Son numéro de ligne en base de données"
+    ],
+    "correctIndex": 1,
+    "explanation": "Les loaders attribuent à chaque entrée un id dans le magasin. getEntry(collection, id) et les champs reference() sont exprimés dans ces ids.",
+    "docUrl": "https://docs.astro.build/en/guides/content-collections/",
+    "topics": [
+      "content-collections"
+    ]
+  },
+  {
+    "id": 414,
+    "type": "theoretical",
+    "question": "Que peut accomplir une transformation de schéma Zod dans une collection de contenu, comme z.string().transform(s => new Date(s)) ?",
+    "options": [
+      "Elle réécrit le fichier source sur le disque",
+      "Elle récupère à nouveau l'entrée au moment de l'exécution",
+      "Elle rend le champ sans type",
+      "Les données de l'entrée exposent un vrai objet Date tandis que le frontmatter source reste une chaîne"
+    ],
+    "correctIndex": 3,
+    "explanation": "Les transformations s'exécutent pendant la validation, les consommateurs reçoivent donc le type transformé (Date) alors que les auteurs ont écrit des chaînes ISO dans le frontmatter.",
+    "docUrl": "https://docs.astro.build/en/guides/content-collections/",
+    "topics": [
+      "content-collections",
+      "typescript"
+    ]
+  },
+  {
+    "id": 415,
+    "type": "theoretical",
+    "question": "Qu'un fichier .mdx peut-il contenir qu'un fichier .md ne peut pas ?",
+    "options": [
+      "Un bloc ESM avec imports et exports en haut, plus des composants JSX et des expressions dans le corps",
+      "Du frontmatter YAML",
+      "Des titres Markdown",
+      "Des images"
+    ],
+    "correctIndex": 0,
+    "explanation": "MDX est compilé comme un module, les instructions import/export et les composants en ligne coexistent donc avec la prose Markdown.",
+    "docUrl": "https://docs.astro.build/en/guides/markdown-content/",
+    "topics": [
+      "markdown-and-mdx"
+    ]
+  },
+  {
+    "id": 416,
+    "type": "theoretical",
+    "question": "Dans le pipeline Markdown d'Astro, sur quoi les plugins remark et rehype opèrent-ils respectivement ?",
+    "options": [
+      "Remark transforme le CSS, rehype transforme le JavaScript",
+      "Les deux opèrent uniquement sur le frontmatter",
+      "Remark opère sur l'AST Markdown, rehype sur l'AST HTML résultant",
+      "Remark s'exécute dans le navigateur, rehype au build"
+    ],
+    "correctIndex": 2,
+    "explanation": "Les plugins Remark voient l'arbre Markdown avant la conversion HTML ; les plugins rehype voient l'arbre HTML ensuite, par exemple pour ajouter des ancres de titres.",
+    "docUrl": "https://docs.astro.build/en/guides/markdown-content/",
+    "topics": [
+      "markdown-and-mdx",
+      "configuration"
+    ]
+  },
+  {
+    "id": 417,
+    "type": "theoretical",
+    "question": "Quelle conséquence de déploiement a la récupération de données requises au moment du build sans replis ?",
+    "options": [
+      "Les visiteurs déclenchent automatiquement des réessais en direct",
+      "Une panne de la source de données fait échouer le build/déploiement au lieu de servir des pages, les déploiements révèlent donc tôt les données cassées",
+      "Astro utilise silencieusement du contenu de substitution",
+      "Le CDN sert indéfiniment des pages obsolètes"
+    ],
+    "correctIndex": 1,
+    "explanation": "Les builds statiques intègrent les données. Si la source est en panne et que rien ne gère l'échec, le build échoue plutôt que d'expédier des pages vides.",
+    "docUrl": "https://docs.astro.build/en/guides/data-fetching/",
+    "topics": [
+      "data-fetching",
+      "deployment"
+    ]
+  },
+  {
+    "id": 418,
+    "type": "theoretical",
+    "question": "Pourquoi paramétrer une URL de CMS du build avec une variable d'environnement comme PUBLIC_CMS_URL ?",
+    "options": [
+      "Cela accélère la résolution DNS du fetch",
+      "Les variables sont réécrites par le navigateur",
+      "Cela rend le CMS inscriptible publiquement",
+      "Différents environnements (preview/production) peuvent pointer le build vers différentes sources de données sans modifier le code"
+    ],
+    "correctIndex": 3,
+    "explanation": "Le build lit les valeurs d'environnement lors du rendu, les aperçus de staging peuvent donc être construits depuis des données brouillons tandis que la production utilise des données en direct.",
+    "docUrl": "https://docs.astro.build/en/guides/data-fetching/",
+    "topics": [
+      "data-fetching",
+      "configuration"
+    ]
+  },
+  {
+    "id": 419,
+    "type": "theoretical",
+    "question": "Que devient le CSS d'un bloc <style> de composant dans un build de production Astro ?",
+    "options": [
+      "Il est intégré comme balise <style> dans les images de public/",
+      "Il n'est envoyé au navigateur qu'après l'hydratation",
+      "Il est traité et regroupé dans le CSS de sortie, avec le scopage appliqué, les styles arrivent donc avec la page sans flash",
+      "Il est jeté sauf avec is:global"
+    ],
+    "correctIndex": 2,
+    "explanation": "Astro/Vite extraient et regroupent les styles des composants dans du CSS servi avec le HTML, en préservant les sélecteurs scopés.",
+    "docUrl": "https://docs.astro.build/en/guides/styling/",
+    "topics": [
+      "styling"
+    ]
+  },
+  {
+    "id": 420,
+    "type": "theoretical",
+    "question": "Qu'obtient-on en important un fichier *.module.css dans un composant Astro ?",
+    "options": [
+      "Une feuille de style globale incluse partout",
+      "Des actions serveur en CSS",
+      "Le mode sombre automatique",
+      "Des noms de classes localement scopés et hachés exportés comme un objet à appliquer dans le balisage"
+    ],
+    "correctIndex": 3,
+    "explanation": "Les CSS Modules hachent les noms de classes par fichier et exportent un mapping, évitant les collisions tout en gardant l'usage des classes explicite dans les modèles.",
+    "docUrl": "https://docs.astro.build/en/guides/styling/",
+    "topics": [
+      "styling"
+    ]
+  },
+  {
+    "id": 421,
+    "type": "theoretical",
+    "question": "Pourquoi une Image sous la ligne de flottaison utiliserait-elle délibérément loading='eager' ou pourquoi la valeur par défaut opposée serait-elle annulée pour un hero ?",
+    "options": [
+      "Les attributs de chargement modifient automatiquement les dimensions de l'image",
+      "Les images hero (LCP) bénéficient d'une priorité eager/élevée, tandis que les images sous la ligne de flottaison par défaut lazy ne doivent pas rivaliser avec le premier affichage",
+      "Les images lazy sont de meilleure qualité",
+      "Le chargement eager désactive l'optimisation"
+    ],
+    "correctIndex": 1,
+    "explanation": "Les images Astro ont des valeurs par défaut sensées pour le contenu à faire défiler. Les images hero critiques sont généralement marquées eager pour ne pas être reportées après le premier affichage.",
+    "docUrl": "https://docs.astro.build/en/guides/images/",
+    "topics": [
+      "images-and-assets"
+    ]
+  },
+  {
+    "id": 422,
+    "type": "theoretical",
+    "question": "Dans un <picture> généré, quelle source le navigateur choisit-il parmi plusieurs sources de format/media ?",
+    "options": [
+      "La première source dont il prend en charge les types et les conditions média et qui correspond",
+      "Toujours le fichier le plus gros",
+      "La dernière source listée",
+      "Une source prise en charge au hasard"
+    ],
+    "correctIndex": 0,
+    "explanation": "La sélection de source Picture est ordonnée : le navigateur parcourt les sources de haut en bas et utilise la première correspondance utilisable.",
+    "docUrl": "https://docs.astro.build/en/guides/images/",
+    "topics": [
+      "images-and-assets"
+    ]
+  },
+  {
+    "id": 423,
+    "type": "theoretical",
+    "question": "Quelle animation par défaut une navigation ClientRouter applique-t-elle à la racine de la page ?",
+    "options": [
+      "Un spinner de rechargement pleine page",
+      "Aucun changement visuel n'est possible",
+      "Seul l'en-tête s'anime",
+      "Un fondu enchaîné entre l'ancienne et la nouvelle page, sauf si des éléments optent pour des transitions spécifiques"
+    ],
+    "correctIndex": 3,
+    "explanation": "Le routeur enveloppe la navigation dans une View Transition ; par défaut la racine fonde entre les pages, les éléments nommés ou animés obtenant un mouvement plus riche.",
+    "docUrl": "https://docs.astro.build/en/guides/view-transitions/",
+    "topics": [
+      "view-transitions"
+    ]
+  },
+  {
+    "id": 424,
+    "type": "theoretical",
+    "question": "Que sélectionne transition:animate='slide' sur un élément ?",
+    "options": [
+      "Un worker d'animation côté serveur",
+      "Un fichier CSS nommé slide.css",
+      "Une animation slide nommée pour cet élément pendant la navigation du routeur, au lieu du fondu par défaut",
+      "Il désactive l'élément pendant les transitions"
+    ],
+    "correctIndex": 2,
+    "explanation": "transition:animate choisit des préréglages d'animation (none, initial, slide, fade, scale) pour les éléments appariés, remplaçant le comportement de fondu par défaut.",
+    "docUrl": "https://docs.astro.build/en/guides/view-transitions/",
+    "topics": [
+      "view-transitions"
+    ]
+  },
+  {
+    "id": 425,
+    "type": "theoretical",
+    "question": "Les entrées de locales i18n Astro forme { path: 'en', codes: ['en-US', 'en-GB'] } existent pour :",
+    "options": [
+      "Stocker des mots de passe par locale",
+      "Mapper un segment de chemin d'URL vers plusieurs codes de locale BCP-47 qu'il sert",
+      "Désactiver le routage de locale",
+      "Traduire les fichiers sur le disque"
+    ],
+    "correctIndex": 1,
+    "explanation": "Un chemin comme /en peut servir plusieurs codes régionaux. Astro.currentLocale se résout alors vers le code correspondant le mieux au visiteur.",
+    "docUrl": "https://docs.astro.build/en/guides/internationalization/",
+    "topics": [
+      "i18n",
+      "routing"
+    ]
+  },
+  {
+    "id": 426,
+    "type": "theoretical",
+    "question": "Quelle est la différence entre les stratégies de routage i18n comme prefix-always et prefix-other-locales ?",
+    "options": [
+      "Elles changent la langue par défaut de l'éditeur",
+      "Elles traduisent automatiquement les fichiers de contenu",
+      "Prefix-always met un préfixe de locale sur chaque locale y compris la défaut, tandis que prefix-other-locales laisse la locale par défaut à la racine",
+      "Elles n'affectent que la sortie du sitemap"
+    ],
+    "correctIndex": 2,
+    "explanation": "La stratégie de routage contrôle la forme des URL : /en/about pour toutes les locales contre /about pour l'anglais par défaut et /fr/about pour le français.",
+    "docUrl": "https://docs.astro.build/en/guides/internationalization/",
+    "topics": [
+      "i18n",
+      "routing"
+    ]
+  },
+  {
+    "id": 427,
+    "type": "theoretical",
+    "question": "Où les actions serveur sont-elles conventionnellement définies et exportées dans un projet Astro ?",
+    "options": [
+      "Dans src/actions/ (généralement src/actions/index.ts), exportées comme un objet actions importé par les pages et composants",
+      "Dans les balises <script> des composants",
+      "Uniquement dans les intégrations de astro.config.mjs",
+      "Dans public/ comme JSON statique"
+    ],
+    "correctIndex": 0,
+    "explanation": "Les appels defineAction sont collectés dans un objet actions côté serveur. Les pages importent cet objet pour utiliser les actions dans des formulaires ou des appels clients.",
+    "docUrl": "https://docs.astro.build/en/guides/actions/",
+    "topics": [
+      "server-actions",
+      "project-structure"
+    ]
+  },
+  {
+    "id": 428,
+    "type": "theoretical",
+    "question": "Avec accept: 'form', les valeurs soumises arrivent comme chaînes. Comment un champ quantité numérique est-il généralement traité dans le schéma d'entrée ?",
+    "options": [
+      "Astro analyse automatiquement toutes les chaînes en nombres",
+      "Forcer avec un schéma comme z.coerce.number() pour que '3' devienne 3 avant l'exécution du gestionnaire",
+      "Les gestionnaires reçoivent des objets File pour chaque champ",
+      "Les champs numériques sont interdits dans les actions de formulaire"
+    ],
+    "correctIndex": 1,
+    "explanation": "FormData est basé sur les chaînes. La coercition dans le schéma convertit le texte saisi vers le type attendu par le gestionnaire, avec des erreurs de validation sinon.",
+    "docUrl": "https://docs.astro.build/en/guides/actions/",
+    "topics": [
+      "server-actions",
+      "typescript"
+    ]
+  },
+  {
+    "id": 429,
+    "type": "theoretical",
+    "question": "Que fournit l'argument context d'un gestionnaire d'endpoint ?",
+    "options": [
+      "Les paramètres de route, la Request, les aides redirect/rewrite, les locals et les utilitaires par requête associés",
+      "Uniquement le texte du corps de réponse",
+      "Un objet props React",
+      "Le DOM côté client"
+    ],
+    "correctIndex": 0,
+    "explanation": "Les gestionnaires déstructurent les valeurs de context comme params et request au lieu d'utiliser les API de style global d'Astro, utile pour les routes API dynamiques.",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "endpoints",
+      "astro-apis"
+    ]
+  },
+  {
+    "id": 430,
+    "type": "theoretical",
+    "question": "Pour un fichier d'endpoint src/pages/feed.xml.ts, quelle route et quelle responsabilité a-t-il ?",
+    "options": [
+      "Il crée les routes enfants /feed.xml/x",
+      "Les fichiers XML ne peuvent pas être des endpoints dans Astro",
+      "Il rend feed.xml comme modèle de composant",
+      "Il sert GET /feed.xml en renvoyant un corps Response XML avec un type de contenu XML"
+    ],
+    "correctIndex": 3,
+    "explanation": "La partie .xml fait partie de l'URL. Le gestionnaire renvoie du texte XML brut, généralement un flux généré depuis des collections ou des routes.",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "endpoints",
+      "routing"
+    ]
+  },
+  {
+    "id": 431,
+    "type": "theoretical",
+    "question": "Dans un site Astro majoritairement statique avec un adaptateur, comment les pages à la demande coexistent-elles avec les pages pré-rendues ?",
+    "options": [
+      "La sortie doit être server pour chaque page",
+      "Les routes dynamiques sont interdites dans les sites statiques",
+      "Par défaut les pages sont du HTML statique pré-rendu, et des pages individuelles optent pour le rendu au moment de la requête avec prerender = false",
+      "Chaque page a besoin de son propre adaptateur"
+    ],
+    "correctIndex": 2,
+    "explanation": "Le défaut reste SSG. Seules les pages exportant prerender = false sont rendues à la demande par l'adaptateur au moment de la requête.",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "ssr-and-adapters",
+      "deployment"
+    ]
+  },
+  {
+    "id": 432,
+    "type": "theoretical",
+    "question": "Conceptuellement, que stocke la fonctionnalité sessions intégrée d'Astro pour les applications SSR ?",
+    "options": [
+      "Uniquement des données localStorage côté client",
+      "Des données de session clé/valeur côté serveur associées à un cookie de session envoyé au visiteur",
+      "Des identifiants de base de données dans des fichiers publics",
+      "Du HTML statique dans dist/"
+    ],
+    "correctIndex": 1,
+    "explanation": "Les sessions gardent l'état par visiteur côté serveur (adossé à un stockage) et l'identifient avec un cookie, plutôt que de faire confiance à des données dans le navigateur.",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "ssr-and-adapters",
+      "astro-apis"
+    ]
+  },
+  {
+    "id": 433,
+    "type": "theoretical",
+    "question": "Où les plugins Markdown remark/rehype sont-ils enregistrés dans astro.config ?",
+    "options": [
+      "Sous server.headers",
+      "Dans le corps de chaque fichier Markdown",
+      "Sous les tableaux markdown.remarkPlugins et markdown.rehypePlugins dans la configuration",
+      "Comme directives client"
+    ],
+    "correctIndex": 2,
+    "explanation": "La clé de configuration markdown alimente les plugins unified dans le pipeline d'Astro : les plugins remark traitent le Markdown, les plugins rehype traitent l'arbre HTML.",
+    "docUrl": "https://docs.astro.build/en/reference/configuration-reference/",
+    "topics": [
+      "configuration",
+      "markdown-and-mdx"
+    ]
+  },
+  {
+    "id": 434,
+    "type": "theoretical",
+    "question": "À quoi sert la configuration image domains / remotePatterns ?",
+    "options": [
+      "Restyler les images distantes",
+      "Choisir le format d'image par défaut",
+      "Augmenter les délais d'image",
+      "Mettre en liste blanche les hôtes distants que le composant Image peut optimiser, en rejetant les autres pour la sécurité"
+    ],
+    "correctIndex": 3,
+    "explanation": "L'optimisation distante est une liste blanche : seuls les domaines ou motifs configurés peuvent être récupérés et traités, évitant un proxy d'URL arbitraire.",
+    "docUrl": "https://docs.astro.build/en/guides/images/",
+    "topics": [
+      "configuration",
+      "images-and-assets"
+    ]
+  },
+  {
+    "id": 435,
+    "type": "theoretical",
+    "question": "Quel bénéfice de typage les types de contenu générés apportent-ils aux résultats de getCollection ?",
+    "options": [
+      "Ils sont toujours any",
+      "Les données d'entrée sont typées depuis votre schéma, accéder à un champ de frontmatter mal orthographié est donc signalé par astro check",
+      "Ils suppriment le besoin de schémas",
+      "Ils convertissent les entrées en props React"
+    ],
+    "correctIndex": 1,
+    "explanation": "Les déclarations générées lient les noms de collections et les formes de données d'entrée au schéma, donnant une vérification éditeur et CI sur l'accès au contenu.",
+    "docUrl": "https://docs.astro.build/en/guides/content-collections/",
+    "topics": [
+      "typescript",
+      "content-collections"
+    ]
+  },
+  {
+    "id": 436,
+    "type": "theoretical",
+    "question": "Comment étendre src/env.d.ts pour des variables d'environnement personnalisées ?",
+    "options": [
+      "En déclarant une augmentation d'interface ImportMetaEnv avec les types de vos variables PUBLIC_",
+      "En les ajoutant à topics.json",
+      "En renommant astro.config",
+      "Les variables personnalisées ne peuvent pas être typées"
+    ],
+    "correctIndex": 0,
+    "explanation": "Augmenter ImportMetaEnv indique à TypeScript la forme de import.meta.env, les variables personnalisées obtiennent donc autocomplétion et erreurs de type en cas de mauvais usage.",
+    "docUrl": "https://docs.astro.build/en/guides/typescript/",
+    "topics": [
+      "typescript",
+      "configuration"
+    ]
+  },
+  {
+    "id": 437,
+    "type": "theoretical",
+    "question": "Lors d'un déploiement sur un domaine personnalisé, pourquoi définir site sur l'origine de production ?",
+    "options": [
+      "Cela active le SSR dans les déploiements statiques",
+      "Les liens canoniques, les emplacements de sitemap et les URL absolues générées par les intégrations l'utilisent, ils pointent donc vers le vrai domaine",
+      "Les navigateurs l'exigent pour charger le CSS",
+      "Cela remplace le chemin de base"
+    ],
+    "correctIndex": 1,
+    "explanation": "site est l'origine canonique. Sitemaps, flux et aides d'URL absolues construisent des URL de production correctes depuis lui au lieu de localhost.",
+    "docUrl": "https://docs.astro.build/en/guides/deploy/",
+    "topics": [
+      "deployment",
+      "configuration"
+    ]
+  },
+  {
+    "id": 438,
+    "type": "theoretical",
+    "question": "Quel avantage opérationnel un build statique dist/ donne-t-il aux rollbacks ?",
+    "options": [
+      "Aucun rollback n'est jamais nécessaire",
+      "Les bases de données migrent automatiquement en arrière",
+      "Redéployer l'artefact dist/ précédent restaure instantanément le site précédent exact, sans aucun état serveur impliqué",
+      "Le rollback exige astro dev"
+    ],
+    "correctIndex": 2,
+    "explanation": "Un build statique est un artefact autonome. Publier le dossier de build précédent échange tout le site atomiquement sur la plupart des hôtes.",
+    "docUrl": "https://docs.astro.build/en/guides/deploy/",
+    "topics": [
+      "deployment"
+    ]
+  },
+  {
+    "id": 439,
+    "type": "theoretical",
+    "question": "Étant donné <input type='checkbox' checked={isOn} /> avec isOn faux dans un modèle .astro, que s'affiche-t-il ?",
+    "options": [
+      "checked='false' comme attribut chaîne",
+      "Le mot false dans la balise",
+      "Une erreur, les booléens sont des attributs invalides",
+      "Aucun attribut checked, car Astro omet les attributs booléens dont la valeur est false"
+    ],
+    "correctIndex": 3,
+    "explanation": "Astro traite spécialement les attributs booléens : true rend l'attribut nu et false l'omet, conformément à la sémantique HTML.",
+    "docUrl": "https://docs.astro.build/en/basics/astro-syntax/",
+    "topics": [
+      "components"
+    ]
+  },
+  {
+    "id": 440,
+    "type": "theoretical",
+    "question": "Quel effet a import './card.css' dans le frontmatter d'un composant, contrairement à son bloc <style> ?",
+    "options": [
+      "La feuille de style importée est globale (non scopée au composant), tandis que le contenu <style> est scopé",
+      "Elle supprime les styles du composant",
+      "Elle exécute le CSS comme du JavaScript",
+      "Le CSS importé ne fonctionne que dans public/"
+    ],
+    "correctIndex": 0,
+    "explanation": "Le CSS importé ordinaire entre dans la cascade globale. Le scopage est une fonctionnalité des blocs <style> à l'intérieur des composants .astro.",
+    "docUrl": "https://docs.astro.build/en/guides/styling/",
+    "topics": [
+      "styling",
+      "components"
+    ]
+  },
+  {
+    "id": 441,
+    "type": "theoretical",
+    "question": "En SSR, à quoi Astro.url.origin est-il utile ?",
+    "options": [
+      "Définir l'hôte de la base de données",
+      "Lire le corps de la requête",
+      "Choisir un préprocesseur CSS",
+      "Construire des URL absolues pour l'origine courante, comme les liens canoniques, depuis le schéma plus l'hôte"
+    ],
+    "correctIndex": 3,
+    "explanation": "origin combine le protocole et l'hôte de l'URL entrante, ce qui est utile lorsqu'une page doit émettre des liens absolus pour le déploiement qu'elle sert.",
+    "docUrl": "https://docs.astro.build/en/reference/api-reference/",
+    "topics": [
+      "astro-apis",
+      "ssr-and-adapters"
+    ]
+  },
+  {
+    "id": 442,
+    "type": "theoretical",
+    "question": "Pour une page [...slug], getStaticPaths renvoie params { slug: 'guides/astro/start' }. Quelles URL cela génère-t-il ?",
+    "options": [
+      "/guides/astro/start sous le préfixe de la page, avec les barres obliques préservées comme segments imbriqués",
+      "/guides-astro-start aplati",
+      "Uniquement /guides",
+      "Un 404 car les paramètres ne peuvent pas contenir de barres obliques"
+    ],
+    "correctIndex": 0,
+    "explanation": "Les paramètres rest acceptent des valeurs jointes par des barres obliques, chaque slug renvoyé devient donc un chemin imbriqué sous le préfixe de route.",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "routing",
+      "data-fetching"
+    ]
+  },
+  {
+    "id": 443,
+    "type": "theoretical",
+    "question": "Dans un fichier MDX, une variable déclarée dans le bloc ESM du haut (export const title = 'Hi') utilisée comme {title} dans la prose rend :",
+    "options": [
+      "Le texte littéral {title}",
+      "'Hi', car les expressions MDX évaluent les valeurs du périmètre du module",
+      "Une erreur de compilation, les expressions exigent un frontmatter",
+      "La valeur du frontmatter à la place"
+    ],
+    "correctIndex": 1,
+    "explanation": "MDX compile le fichier comme un module ; les trous d'expression s'évaluent dans ce périmètre, les constantes exportées ou déclarées se rendent donc dans la prose.",
+    "docUrl": "https://docs.astro.build/en/guides/markdown-content/",
+    "topics": [
+      "markdown-and-mdx"
+    ]
+  },
+  {
+    "id": 444,
+    "type": "theoretical",
+    "question": "Dans un fichier CSS pur importé par Astro, où les règles @import doivent-elles apparaître pour être valides ?",
+    "options": [
+      "N'importe où dans le fichier",
+      "Uniquement dans les media queries",
+      "En haut du fichier, avant les autres règles hormis les instructions @charset/@layer",
+      "Uniquement dans les blocs <style is:global>"
+    ],
+    "correctIndex": 2,
+    "explanation": "Le CSS exige @import au début d'une feuille de style. Astro regroupe le CSS importé via Vite, qui respecte les règles de placement normales du CSS.",
+    "docUrl": "https://docs.astro.build/en/guides/styling/",
+    "topics": [
+      "styling",
+      "configuration"
+    ]
+  },
+  {
+    "id": 445,
+    "type": "theoretical",
+    "question": "Que se passe-t-il lorsqu'un SVG vectoriel de src/ est utilisé via Image d'astro:assets ?",
+    "options": [
+      "Astro le rastérise en PNG à 3 tailles",
+      "Échec car SVG n'est pas pris en charge",
+      "Astro transmet le SVG comme vecteur scalable sans générer de variantes raster srcset",
+      "Il le convertit en web component"
+    ],
+    "correctIndex": 2,
+    "explanation": "Les SVG se scalent sans perte, Astro sert donc le vecteur lui-même plutôt que d'inventer des variantes raster pour un format qui n'a pas besoin de redimensionnement.",
+    "docUrl": "https://docs.astro.build/en/guides/images/",
+    "topics": [
+      "images-and-assets"
+    ]
+  },
+  {
+    "id": 446,
+    "type": "theoretical",
+    "question": "Mécaniquement, que met transition:name='hero' sur l'élément ?",
+    "options": [
+      "Une clé React pour la réconciliation",
+      "Un view-transition-name correspondant à cette valeur, pour que les instantanés ancienne et nouvelle page portant le même nom puissent metamorphoser",
+      "Un id de session serveur",
+      "Une classe CSS Modules"
+    ],
+    "correctIndex": 1,
+    "explanation": "La directive définit le view-transition-name CSS. Le routeur apparie les éléments sortant et entrant partageant un nom pour l'animation d'élément partagé.",
+    "docUrl": "https://docs.astro.build/en/guides/view-transitions/",
+    "topics": [
+      "view-transitions"
+    ]
+  },
+  {
+    "id": 447,
+    "type": "theoretical",
+    "question": "Qu'est-ce qui correspond à la meilleure locale d'un visiteur depuis son en-tête Accept-Language dans Astro i18n ?",
+    "options": [
+      "Les navigateurs l'envoient uniquement aux journaux du CDN",
+      "Rien ; les locales correspondent uniquement par URL",
+      "Astro.params.locale",
+      "Astro.preferredLocale rapporte la locale configurée la mieux correspondante pour les décisions de redirection ou de rendu"
+    ],
+    "correctIndex": 3,
+    "explanation": "preferredLocale effectue une négociation par rapport aux locales configurées, permettant à une route d'entrée de rediriger les visiteurs vers leur langue.",
+    "docUrl": "https://docs.astro.build/en/guides/internationalization/",
+    "topics": [
+      "i18n",
+      "astro-apis"
+    ]
+  },
+  {
+    "id": 448,
+    "type": "theoretical",
+    "question": "Dans un site adossé à un adaptateur, un endpoint avec export const prerender = true se comporte comment ?",
+    "options": [
+      "Sa réponse est générée au moment du build et servie comme fichier statique, même si le site prend en charge le SSR ailleurs",
+      "Il s'exécute à chaque requête comme prerender = false",
+      "Il est supprimé de la sortie",
+      "Il devient un service worker côté client"
+    ],
+    "correctIndex": 0,
+    "explanation": "prerender = true épingle cet endpoint au moment du build. Le reste du site peut toujours se rendre à la demande là où les pages s'en excluent.",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "endpoints",
+      "ssr-and-adapters"
+    ]
+  },
+  {
+    "id": 449,
+    "type": "theoretical",
+    "question": "Pourquoi le modèle islands garde-t-il le JavaScript expédié proportionnel aux zones interactives ?",
+    "options": [
+      "Chaque island expédie uniquement le runtime et le code dont son composant de framework a besoin, tandis que les régions statiques n'en expédient aucun, le coût JS suit donc l'interactivité plutôt que la taille de page",
+      "Astro interdit le JavaScript au-delà d'une limite de taille de page",
+      "Toutes les islands partagent un runtime minuscule quel que soit le framework",
+      "Le HTML statique est servi depuis du JavaScript"
+    ],
+    "correctIndex": 0,
+    "explanation": "L'interactivité se paie par island. Une page majoritairement informative expédie presque aucun JS même si elle est très longue.",
+    "docUrl": "https://docs.astro.build/en/concepts/islands/",
+    "topics": [
+      "islands-and-hydration",
+      "client-directives"
+    ]
+  },
+  {
+    "id": 450,
+    "type": "theoretical",
+    "question": "Quels composants peuvent porter des directives client dans Astro ?",
+    "options": [
+      "Uniquement les composants .astro, car ce sont les islands",
+      "Uniquement des éléments HTML comme <div>",
+      "N'importe quel fichier, y compris .css",
+      "Des composants de framework/UI (par exemple .tsx, .jsx, .vue, .svelte), et non des composants .astro ordinaires"
+    ],
+    "correctIndex": 3,
+    "explanation": "L'hydratation attache un runtime de framework à un composant UI. Les composants .astro ordinaires sont des modèles serveur sans cycle de vie client à hydrater.",
+    "docUrl": "https://docs.astro.build/en/reference/directives-reference/",
+    "topics": [
+      "client-directives",
+      "components"
+    ]
+  },
+  {
+    "id": 451,
+    "type": "practical",
+    "question": "Étant donné\n\n```\nconst isAdmin = false;\n```\n\net <input type='checkbox' checked={isAdmin} readOnly />, à quoi ressemble l'entrée rendue ?",
+    "options": [
+      "L'attribut checked='false' présent",
+      "Aucun attribut checked, car une valeur booléenne fausse l'omet",
+      "L'attribut checked présent avec la valeur false",
+      "L'entrée est entièrement supprimée"
+    ],
+    "correctIndex": 1,
+    "explanation": "Les attributs booléens se rendent nus lorsque vrais et sont omis lorsque faux, isAdmin faux produit donc une case à cocher non cochée.",
+    "docUrl": "https://docs.astro.build/en/basics/astro-syntax/",
+    "topics": [
+      "components"
+    ]
+  },
+  {
+    "id": 452,
+    "type": "practical",
+    "question": "Wrapper.astro a <section {...Astro.props}><slot /></section> et une page utilise <Wrapper id='hero' class='banner'>Hi</Wrapper>. Que s'affiche-t-il ?",
+    "options": [
+      "Une section avec les props comme contenu textuel",
+      "Une erreur car Astro.props ne peut pas s'étaler",
+      "<section id='hero' class='banner'>Hi</section>",
+      "Une section sans attributs, les props sont avalées"
+    ],
+    "correctIndex": 2,
+    "explanation": "Étaler Astro.props transmet les attributs de l'appelant sur la section, et le slot fournit les enfants 'Hi'.",
+    "docUrl": "https://docs.astro.build/en/basics/astro-components/",
+    "topics": [
+      "components",
+      "astro-apis"
+    ]
+  },
+  {
+    "id": 453,
+    "type": "practical",
+    "question": "Le frontmatter calcule const origin = Astro.url.origin; sur une requête vers https://example.com/pricing. Que vaut origin ?",
+    "options": [
+      "https://example.com/pricing",
+      "example.com/pricing",
+      "https://example.com",
+      "undefined dans le frontmatter"
+    ],
+    "correctIndex": 2,
+    "explanation": "URL.origin est le schéma plus l'hôte, chemin et requête exclus.",
+    "docUrl": "https://docs.astro.build/en/reference/api-reference/",
+    "topics": [
+      "astro-apis",
+      "routing"
+    ]
+  },
+  {
+    "id": 454,
+    "type": "practical",
+    "question": "Un fichier de page est renommé de src/pages/blog.astro à src/pages/news.astro, sans redirections configurées. Visiter /blog maintenant :",
+    "options": [
+      "Renvoie 404 (ou la page 404 personnalisée), tandis que /news sert la page déplacée",
+      "Redirige automatiquement vers /news",
+      "Sert la page aux deux URL",
+      "Sert le contenu de src/pages/index.astro"
+    ],
+    "correctIndex": 0,
+    "explanation": "Les routes suivent les chemins de fichiers. Renommer déplace la route ; l'ancienne URL disparaît sauf ajout d'une redirection ou réécriture.",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "project-structure",
+      "routing"
+    ]
+  },
+  {
+    "id": 455,
+    "type": "practical",
+    "question": "Le frontmatter fait import faqs from '../data/faqs.json'; puis rend {faqs.length} FAQs où le tableau JSON a 4 objets. Qu'est-ce qui s'affiche ?",
+    "options": [
+      "Une erreur, le JSON ne peut pas être importé dans Astro",
+      "4",
+      "undefined",
+      "Le texte JSON brut"
+    ],
+    "correctIndex": 1,
+    "explanation": "Vite analyse les imports JSON en valeurs JavaScript côté serveur, .length lit donc la longueur du tableau.",
+    "docUrl": "https://docs.astro.build/en/guides/data-fetching/",
+    "topics": [
+      "project-structure",
+      "data-fetching"
+    ]
+  },
+  {
+    "id": 456,
+    "type": "practical",
+    "question": "src/pages/[...path].astro rend {Astro.params.path ?? 'home'} comme titre. Un visiteur ouvre /. Que s'affiche-t-il ?",
+    "options": [
+      "Un 404 car les routes rest exigent un segment",
+      "Le texte littéral [...path]",
+      "Un titre vide avec une erreur",
+      "'home', car le paramètre rest vaut undefined à la racine"
+    ],
+    "correctIndex": 3,
+    "explanation": "Le catch-all correspond à zéro segment à /, laissant params.path indéfini, le repli nul fournit donc 'home'.",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "routing"
+    ]
+  },
+  {
+    "id": 457,
+    "type": "practical",
+    "question": "Les fichiers existent : src/pages/about.astro (titre 'About us') et src/pages/[page].astro (titre depuis Astro.params.page). Visiter /contact rend :",
+    "options": [
+      "Le titre About us",
+      "La page dynamique avec page = 'contact'",
+      "Un 404",
+      "Les deux titres concaténés"
+    ],
+    "correctIndex": 1,
+    "explanation": "Aucun contact.astro statique n'existe, la route dynamique [page] correspond donc et reçoit 'contact'.",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "routing"
+    ]
+  },
+  {
+    "id": 458,
+    "type": "practical",
+    "question": "Un layout rend <title>{title}</title> depuis Props, et une page utilise le layout sans passer title. L'onglet du navigateur montre :",
+    "options": [
+      "Le nom du fichier du layout",
+      "'undefined' comme texte du titre",
+      "Le premier titre de la page automatiquement",
+      "Un titre vide, car l'expression ne rend rien pour undefined"
+    ],
+    "correctIndex": 3,
+    "explanation": "Les expressions indéfinies se rendent comme un texte vide (et non le mot 'undefined'), l'élément title finit donc vide.",
+    "docUrl": "https://docs.astro.build/en/basics/layouts/",
+    "topics": [
+      "layouts",
+      "components"
+    ]
+  },
+  {
+    "id": 459,
+    "type": "practical",
+    "question": "Outer a <div><slot name='content' /></div>. Mid rend <Outer><div slot='content'><slot /></div></Outer>. Une page écrit <Mid>HELLO</Mid>. HELLO apparaît :",
+    "options": [
+      "À l'intérieur du slot content du div extérieur, enveloppé par le div interne de Mid",
+      "Uniquement dans <head>",
+      "Nulle part, les slots nommés imbriqués perdent le contenu par défaut",
+      "Comme texte de la balise du composant Outer"
+    ],
+    "correctIndex": 0,
+    "explanation": "Le slot par défaut de Mid reçoit HELLO, et Mid place son enveloppe de slot par défaut dans le slot content nommé d'Outer.",
+    "docUrl": "https://docs.astro.build/en/basics/layouts/",
+    "topics": [
+      "layouts",
+      "components"
+    ]
+  },
+  {
+    "id": 460,
+    "type": "practical",
+    "question": "Une island React <Price client:load /> avec un prix de 9 $ est rendue côté serveur. Avant le chargement de son JS, un visiteur à connexion lente voit :",
+    "options": [
+      "Le prix de 9 $ dans le HTML serveur, car le composant se rend d'abord côté serveur",
+      "Un trou blanc là où l'island se montera",
+      "Un espace réservé d'erreur",
+      "Du code source JavaScript comme texte"
+    ],
+    "correctIndex": 0,
+    "explanation": "Les islands sans client:only émettent du vrai HTML depuis le serveur. L'hydratation rend ensuite ce balisage interactif.",
+    "docUrl": "https://docs.astro.build/en/concepts/islands/",
+    "topics": [
+      "islands-and-hydration"
+    ]
+  },
+  {
+    "id": 461,
+    "type": "practical",
+    "question": "Un <Reviews client:visible /> se trouve 3000 px sous la ligne de flottaison d'un long article. Immédiatement après le premier affichage, son état est :",
+    "options": [
+      "Pas encore hydraté, son JS se charge lorsque l'utilisateur défile près du viewport",
+      "Hydraté, car visible n'affecte que le CSS",
+      "Hydraté après 3000 ms",
+      "En erreur serveur car il est hors écran"
+    ],
+    "correctIndex": 0,
+    "explanation": "client:visible attend la proximité du viewport. Très sous la ligne de flottaison, le JS de l'island n'a pas encore été demandé au premier affichage.",
+    "docUrl": "https://docs.astro.build/en/reference/directives-reference/",
+    "topics": [
+      "client-directives"
+    ]
+  },
+  {
+    "id": 462,
+    "type": "practical",
+    "question": "<ThemePicker client:media='(prefers-color-scheme: dark)' /> chez un visiteur dont le système d'exploitation est en mode clair. Hydratation :",
+    "options": [
+      "S'exécute immédiatement quelle que soit la media",
+      "S'exécute uniquement après un clic de l'utilisateur",
+      "Ne s'exécute pas tant que la media query ne correspond pas, jusqu'à ce que le système passe en sombre",
+      "S'exécute avec une pénalité de taille de bundle propre au mode clair"
+    ],
+    "correctIndex": 2,
+    "explanation": "La directive hydrate uniquement lorsque sa media query correspond. Le mode clair ne correspond pas à prefers-color-scheme: dark.",
+    "docUrl": "https://docs.astro.build/en/reference/directives-reference/",
+    "topics": [
+      "client-directives"
+    ]
+  },
+  {
+    "id": 463,
+    "type": "practical",
+    "question": "Les entrées ont publishedAt 2024-01-01 ('Old'), 2026-05-01 ('Newest'), 2025-01-01 ('Middle'). Le frontmatter trie par ordre décroissant de publishedAt et rend sorted[0].data.title. Qu'est-ce qui s'affiche ?",
+    "options": [
+      "Old",
+      "Middle",
+      "Le fichier qui se charge en premier",
+      "Newest"
+    ],
+    "correctIndex": 3,
+    "explanation": "L'ordre décroissant des dates place l'entrée de 2026 en premier, l'index 0 est donc 'Newest'.",
+    "docUrl": "https://docs.astro.build/en/guides/content-collections/",
+    "topics": [
+      "content-collections",
+      "data-fetching"
+    ]
+  },
+  {
+    "id": 464,
+    "type": "practical",
+    "question": "Une page de détail fait const entry = await getEntry('blog', Astro.params.slug); if (!entry) return Astro.redirect('/blog'); et le slug vaut 'missing'. Les visiteurs SSR obtiennent :",
+    "options": [
+      "Un crash à la lecture de entry.data",
+      "Une réponse de redirection vers /blog, car getEntry s'est résolu en undefined",
+      "Une page vide 200",
+      "Le dernier article du blog comme repli automatique"
+    ],
+    "correctIndex": 1,
+    "explanation": "getEntry renvoie undefined pour les ids inconnus. Renvoyer Astro.redirect envoie la redirection par requête au lieu de rendre.",
+    "docUrl": "https://docs.astro.build/en/guides/content-collections/",
+    "topics": [
+      "content-collections",
+      "astro-apis"
+    ]
+  },
+  {
+    "id": 465,
+    "type": "practical",
+    "question": "Un fichier MDX commence par export const year = 2026; et la prose lit 'Copyright {year}'. La page rendue affiche :",
+    "options": [
+      "Copyright {year} littéralement",
+      "Une erreur de build pour les exports dans la prose",
+      "Copyright undefined",
+      "Copyright 2026"
+    ],
+    "correctIndex": 3,
+    "explanation": "L'export ESM est dans le périmètre du module, le trou d'expression interpole donc 2026 dans le paragraphe.",
+    "docUrl": "https://docs.astro.build/en/guides/markdown-content/",
+    "topics": [
+      "markdown-and-mdx"
+    ]
+  },
+  {
+    "id": 466,
+    "type": "practical",
+    "question": "Une entrée .mdx importe un <Faq client:visible /> Vue et le rend au milieu de l'article via <Content />. Au chargement, la FAQ :",
+    "options": [
+      "Échoue car le contenu MDX ne peut pas s'hydrater",
+      "Se rend côté serveur, puis s'hydrate lorsqu'elle défile dans la vue selon client:visible",
+      "S'hydrate de façon avide, les directives sont ignorées en MDX",
+      "Se rend comme texte de code échappé"
+    ],
+    "correctIndex": 1,
+    "explanation": "MDX compile en un arbre de composants, les composants de framework importés gardent donc leurs directives client lorsqu'ils sont rendus avec Content.",
+    "docUrl": "https://docs.astro.build/en/guides/markdown-content/",
+    "topics": [
+      "markdown-and-mdx",
+      "client-directives",
+      "content-collections"
+    ]
+  },
+  {
+    "id": 467,
+    "type": "practical",
+    "question": "Le frontmatter récupère un tableau JSON [{t:'A'},{t:'B'},{t:'C'}] et le mappe en éléments <li>{item.t}</li> joints dans une liste. La liste contient :",
+    "options": [
+      "Les éléments A, B et C dans l'ordre",
+      "Uniquement 'A', la récupération s'arrête à un",
+      "La chaîne JSON brute dans un élément",
+      "Trois éléments vides car .t n'est pas data.t"
+    ],
+    "correctIndex": 0,
+    "explanation": "Les objets JSON simples récupérés sont utilisés directement (contrairement aux entrées de collection), item.t lit donc le champ t de chaque objet.",
+    "docUrl": "https://docs.astro.build/en/guides/data-fetching/",
+    "topics": [
+      "data-fetching"
+    ]
+  },
+  {
+    "id": 468,
+    "type": "practical",
+    "question": "Promise.all([fetchSlow(), fetchFast()]) se résout dans le frontmatter. L'ordre déstructuré [slowRes, fastRes] est :",
+    "options": [
+      "Fast en premier, car il a terminé en premier",
+      "Aléatoire à chaque exécution",
+      "L'ordre d'entrée : slowRes est la réponse du premier fetch même s'il a terminé plus tard",
+      "Indéfini, Promise.all supprime les résultats lents"
+    ],
+    "correctIndex": 2,
+    "explanation": "Promise.all préserve l'ordre d'entrée dans son tableau de résultats quelle que soit l'ordre d'achèvement.",
+    "docUrl": "https://docs.astro.build/en/guides/data-fetching/",
+    "topics": [
+      "data-fetching",
+      "typescript"
+    ]
+  },
+  {
+    "id": 469,
+    "type": "practical",
+    "question": "Le style scopé de Card.astro définit .card { border: 1px solid; }. Une page a aussi son propre <div class='card'>Outside</div> hors de tout Card. Ce div externe obtient :",
+    "options": [
+      "La bordure, car les noms de classes sont globaux par nom",
+      "Une bordure uniquement en dev",
+      "Aucune bordure de la règle de Card, car l'élément n'a pas été écrit dans Card.astro",
+      "Une bordure doublée des deux fichiers"
+    ],
+    "correctIndex": 2,
+    "explanation": "Les styles scopés s'attachent uniquement au balisage écrit dans ce composant, les classes de même nom ailleurs ne sont donc pas affectées.",
+    "docUrl": "https://docs.astro.build/en/guides/styling/",
+    "topics": [
+      "styling",
+      "components"
+    ]
+  },
+  {
+    "id": 470,
+    "type": "practical",
+    "question": "Étant donné <span class:list={[['chip', 'chip-sm'], { active: true, disabled: false }]} />, la classe du span est :",
+    "options": [
+      "chip chip-sm active",
+      "chip chip-sm active disabled",
+      "active uniquement",
+      "chip-sm active"
+    ],
+    "correctIndex": 0,
+    "explanation": "Les tableaux imbriqués s'aplatissent et les clés d'objet aux valeurs véridiques sont incluses, disabled (false) est donc exclu.",
+    "docUrl": "https://docs.astro.build/en/guides/styling/",
+    "topics": [
+      "styling",
+      "components"
+    ]
+  },
+  {
+    "id": 471,
+    "type": "practical",
+    "question": "Étant donné <Image src={hero} alt='' widths={[300, 600]} sizes='100vw' /> dans un viewport téléphone de 320 px avec DPR 2, le navigateur choisira très probablement :",
+    "options": [
+      "Le candidat 300w, car il est premier",
+      "Le candidat 600w, car 320 px CSS à DPR 2 exige ~640 px d'image et 600 est le candidat suffisant le plus proche",
+      "Le fichier original pleine taille intact",
+      "Aucun srcset, sizes désactive la réactivité"
+    ],
+    "correctIndex": 1,
+    "explanation": "Avec sizes=100vw l'emplacement fait 320 px CSS ; à DPR 2 cela veut environ 640 px d'image, le navigateur choisit donc le candidat 600w.",
+    "docUrl": "https://docs.astro.build/en/guides/images/",
+    "topics": [
+      "images-and-assets"
+    ]
+  },
+  {
+    "id": 472,
+    "type": "practical",
+    "question": "La configuration met en liste blanche cdn.example.com et le code écrit <Image src='https://cdn.example.com/a.jpg' width={800} height={400} alt='A' />. Le build :",
+    "options": [
+      "Le rejette car les images distantes sont interdites",
+      "L'émet non optimisé avec un avertissement et sans dimensions",
+      "Le récupère uniquement dans le navigateur au moment de l'exécution",
+      "L'optimise et émet les attributs width=800 height=400 pour éviter le décalage de mise en page"
+    ],
+    "correctIndex": 3,
+    "explanation": "Une image distante en liste blanche avec des dimensions explicites est traitée comme une image locale et réserve la bonne boîte d'aspect.",
+    "docUrl": "https://docs.astro.build/en/guides/images/",
+    "topics": [
+      "images-and-assets",
+      "configuration"
+    ]
+  },
+  {
+    "id": 473,
+    "type": "practical",
+    "question": "Sur /list une miniature a transition:name='cover-7' ; sur /item/7 la grande couverture a le même transition:name. Cliquer avec ClientRouter :",
+    "options": [
+      "Recharge entièrement et ignore les noms",
+      "Transforme la miniature en grande couverture via le view-transition-name partagé",
+      "Duplique les deux images à l'écran",
+      "Masque la couverture jusqu'au survol"
+    ],
+    "correctIndex": 1,
+    "explanation": "Les noms correspondants apparient les éléments sortant et entrant pour que le routeur anime l'un vers l'autre.",
+    "docUrl": "https://docs.astro.build/en/guides/view-transitions/",
+    "topics": [
+      "view-transitions",
+      "images-and-assets"
+    ]
+  },
+  {
+    "id": 474,
+    "type": "practical",
+    "question": "Avec ClientRouter installé, un utilisateur clique <a href='https://other.example/page'>. La navigation :",
+    "options": [
+      "Est interceptée et échangée sur place",
+      "Échoue car l'inter-origine est bloquée",
+      "Ouvre une modale dans la page",
+      "Effectue une navigation complète normale hors du site"
+    ],
+    "correctIndex": 3,
+    "explanation": "Le routeur n'améliore que les liens même origine. Les URL externes retombent sur la navigation standard du navigateur.",
+    "docUrl": "https://docs.astro.build/en/guides/view-transitions/",
+    "topics": [
+      "view-transitions",
+      "routing"
+    ]
+  },
+  {
+    "id": 475,
+    "type": "practical",
+    "question": "Configuration : defaultLocale 'en', prefixDefaultLocale false. Sur une page racine /en (currentLocale 'en'), getRelativeLocaleUrl(Astro.currentLocale, 'contact') renvoie :",
+    "options": [
+      "/en/contact",
+      "en/contact comme chemin de fichier relatif",
+      "/contact",
+      "https://example.com/contact"
+    ],
+    "correctIndex": 2,
+    "explanation": "La locale par défaut est sans préfixe avec cette stratégie, l'URL de contact anglaise est donc simplement /contact.",
+    "docUrl": "https://docs.astro.build/en/guides/internationalization/",
+    "topics": [
+      "i18n",
+      "astro-apis"
+    ]
+  },
+  {
+    "id": 476,
+    "type": "practical",
+    "question": "Un gestionnaire d'action de formulaire renvoie { message: 'Subscribed' } et le code client fait const res = await actions.subscribe(data); if (res.data) show(res.data.message). En cas de succès l'utilisateur voit :",
+    "options": [
+      "'Subscribed', lu depuis les données du résultat de l'action",
+      "Le code source de la fonction gestionnaire",
+      "Une bannière vide car data est masquée",
+      "Un rechargement complet de page requis pour la lire"
+    ],
+    "correctIndex": 0,
+    "explanation": "Les appels d'action programmatiques se résolvent en { data, error } ; en cas de succès data porte l'objet renvoyé par le gestionnaire.",
+    "docUrl": "https://docs.astro.build/en/guides/actions/",
+    "topics": [
+      "server-actions"
+    ]
+  },
+  {
+    "id": 477,
+    "type": "practical",
+    "question": "Un gestionnaire d'action vérifie ctx.locals.user et, n'en trouvant aucun, lève new ActionError({ code: 'UNAUTHORIZED', message: 'Log in first' }). Une page de formulaire inspectant le résultat voit :",
+    "options": [
+      "Un résultat vide réussi",
+      "error.code 'UNAUTHORIZED' avec le message 'Log in first', et la logique de succès du gestionnaire ne s'est jamais exécutée",
+      "Un message de bienvenue 200",
+      "Uniquement un avertissement dans la console du navigateur"
+    ],
+    "correctIndex": 1,
+    "explanation": "ActionError remonte comme result.error avec son code et son message, laissant la page rendre une invite de connexion.",
+    "docUrl": "https://docs.astro.build/en/guides/actions/",
+    "topics": [
+      "server-actions",
+      "ssr-and-adapters"
+    ]
+  },
+  {
+    "id": 478,
+    "type": "practical",
+    "question": "Code d'endpoint : return Response.json({ error: 'Not found' }, { status: 404 }); Le fetch client vérifie res.status. Il lit :",
+    "options": [
+      "200, car JSON force le succès",
+      "201 créé",
+      "404, avec le corps d'erreur JSON toujours analysable",
+      "500, car les corps d'erreur deviennent des erreurs serveur"
+    ],
+    "correctIndex": 2,
+    "explanation": "Response.json honore l'option status, les clients reçoivent donc un vrai 404 dont le corps peut toujours être analysé comme JSON.",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "endpoints"
+    ]
+  },
+  {
+    "id": 479,
+    "type": "practical",
+    "question": "Un gestionnaire d'endpoint fait const q = new URL(request.url).searchParams.get('q'); pour un appel à /api/search?q=astro. q vaut :",
+    "options": [
+      "'search'",
+      "undefined, les endpoints ne peuvent pas lire les requêtes",
+      "La chaîne d'URL complète",
+      "'astro', décodé depuis la chaîne de requête"
+    ],
+    "correctIndex": 3,
+    "explanation": "L'URL de la Request porte la requête, searchParams.get('q') renvoie donc 'astro' pour cet appel.",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "endpoints",
+      "astro-apis"
+    ]
+  },
+  {
+    "id": 480,
+    "type": "practical",
+    "question": "Un middleware définit context.locals.role = 'editor'. Une page rend <p>{Astro.locals.role}</p>. Le visiteur voit :",
+    "options": [
+      "undefined, les locals sont réservés au middleware",
+      "'editor', car les locals définis dans le middleware sont lisibles dans la requête de la page",
+      "'role'",
+      "Une erreur de build, les locals exigent une base de données"
+    ],
+    "correctIndex": 1,
+    "explanation": "Middleware et gestionnaire partagent le même objet locals par requête, les valeurs définies dans onRequest sont donc disponibles pour la page.",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "ssr-and-adapters",
+      "astro-apis"
+    ]
+  },
+  {
+    "id": 481,
+    "type": "practical",
+    "question": "Dans un site à sortie server, une page exporte prerender = true et rend <time>{new Date().toISOString()}</time>. Deux visiteurs à une heure d'intervalle voient :",
+    "options": [
+      "Leurs propres heures de requête",
+      "Des heures à une heure d'intervalle",
+      "Aucun élément time",
+      "Le même horodatage du moment du build, car cette page a été rendue une fois au build"
+    ],
+    "correctIndex": 3,
+    "explanation": "prerender = true épingle la page à la sortie du build. Son frontmatter s'est exécuté pendant le build, et non à chaque visite.",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "ssr-and-adapters",
+      "deployment"
+    ]
+  },
+  {
+    "id": 482,
+    "type": "practical",
+    "question": "PUBLIC_BACKEND_URL=https://old.example est intégré dans un build de production ; l'équipe modifie .env en https://new.example et redéploie sans reconstruire. Le code client appelant import.meta.env.PUBLIC_BACKEND_URL utilise toujours :",
+    "options": [
+      "https://new.example automatiquement au moment de l'exécution",
+      "https://old.example, car les valeurs d'environnement sont intégrées au moment du build et une reconstruction est requise",
+      "Une chaîne vide jusqu'au redémarrage des navigateurs des visiteurs",
+      "L'environnement de processus courant du serveur par requête"
+    ],
+    "correctIndex": 1,
+    "explanation": "Les valeurs d'environnement publiques sont substituées dans le bundle pendant le build. Modifier .env ne prend effet qu'au prochain build.",
+    "docUrl": "https://docs.astro.build/en/reference/configuration-reference/",
+    "topics": [
+      "configuration",
+      "deployment"
+    ]
+  },
+  {
+    "id": 483,
+    "type": "practical",
+    "question": "La configuration définit site 'https://example.com' et base '/docs', avec l'intégration sitemap. L'emplacement sitemap de /about est :",
+    "options": [
+      "https://example.com/docs/about/, honorant site et base",
+      "https://example.com/about/ ignorant base",
+      "/about relatif",
+      "https://localhost/docs/about/"
+    ],
+    "correctIndex": 0,
+    "explanation": "Les URL du sitemap sont absolues depuis site et incluent le chemin base configuré où le site est servi.",
+    "docUrl": "https://docs.astro.build/en/reference/configuration-reference/",
+    "topics": [
+      "configuration",
+      "deployment"
+    ]
+  },
+  {
+    "id": 484,
+    "type": "practical",
+    "question": "Un composant bouton déclare Props { variant?: 'primary' | 'secondary' } et une page écrit <Btn variant='danger' />. astro check signale :",
+    "options": [
+      "Rien jusqu'à l'exécution",
+      "Uniquement une erreur CSS",
+      "Une erreur de type : 'danger' n'est pas assignable à 'primary' | 'secondary' pour variant",
+      "Il corrige automatiquement danger en primary"
+    ],
+    "correctIndex": 2,
+    "explanation": "Les types de props en union littérale sont vérifiés aux sites d'utilisation, une chaîne hors union fait donc échouer astro check.",
+    "docUrl": "https://docs.astro.build/en/guides/typescript/",
+    "topics": [
+      "typescript",
+      "components"
+    ]
+  },
+  {
+    "id": 485,
+    "type": "practical",
+    "question": "Les Props du layout déclarent { title: string } (requis) et une page passe title={123}. Que se passe-t-il sous astro check ?",
+    "options": [
+      "123 est converti en chaîne silencieusement et passe",
+      "title devient optionnel automatiquement",
+      "Une erreur de type, car number n'est pas assignable à la prop string",
+      "Le layout rend 123 sans diagnostic nulle part"
+    ],
+    "correctIndex": 2,
+    "explanation": "Les props string requises rejettent les nombres au moment du check, attrapant l'erreur avant que le rendu d'exécution ne convertisse quoi que ce soit.",
+    "docUrl": "https://docs.astro.build/en/guides/typescript/",
+    "topics": [
+      "typescript",
+      "layouts"
+    ]
+  },
+  {
+    "id": 486,
+    "type": "practical",
+    "question": "Après un astro build réussi, un développeur exécute npm run preview et ouvre /about. Le serveur :",
+    "options": [
+      "Sert la page /about construite depuis la sortie dist/ localement",
+      "Démarre astro dev avec HMR à la place",
+      "Téléverse dist/ vers l'hôte",
+      "Reconstruit depuis src/ à chaque requête"
+    ],
+    "correctIndex": 0,
+    "explanation": "preview sert le dossier de sortie de production pour vérifier exactement ce qui sera déployé.",
+    "docUrl": "https://docs.astro.build/en/reference/cli-reference/",
+    "topics": [
+      "deployment",
+      "configuration"
+    ]
+  },
+  {
+    "id": 487,
+    "type": "practical",
+    "question": "Un projet utilise adapter: vercel() avec output 'server'. Déployer signifie que les pages et endpoints au moment de la requête s'exécutent comme :",
+    "options": [
+      "Des fichiers statiques uniquement ; l'adaptateur est ignoré",
+      "Des fonctions serverless/edge créées par l'adaptateur pour le rendu à la demande",
+      "Un serveur de dev sur la machine du visiteur",
+      "Des workers Astro côté client"
+    ],
+    "correctIndex": 1,
+    "explanation": "Les adaptateurs de plateforme empaquettent le rendu à la demande dans le runtime de fonctions de cette plateforme tandis que la sortie pré-rendue reste statique.",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "deployment",
+      "ssr-and-adapters"
+    ]
+  },
+  {
+    "id": 488,
+    "type": "practical",
+    "question": "Une page passe une prop objet Date non sérialisable à une island React hydratée qui attend appeler date.getFullYear(). L'island reçoit :",
+    "options": [
+      "La même instance Date du serveur",
+      "Une poignée de base de données côté serveur",
+      "Une fonction qui recrée la Date à la demande",
+      "Pas une Date fonctionnelle (les props doivent être sérialisables), l'island casse donc ou avertit au lieu d'appeler des méthodes sur une vraie Date"
+    ],
+    "correctIndex": 3,
+    "explanation": "Les props d'island franchissent une frontière de sérialisation vers le navigateur. Les objets riches comme les instances Date ne la survivent pas intacts, passez donc des chaînes ou des horodatages et reconstruisez côté client.",
+    "docUrl": "https://docs.astro.build/en/concepts/islands/",
+    "topics": [
+      "islands-and-hydration",
+      "client-directives"
+    ]
+  },
+  {
+    "id": 489,
+    "type": "practical",
+    "question": "Le bouton d'un widget <Chat client:idle /> est tapé immédiatement sur une page lente et occupée avant l'hydratation idle. L'expérience probable est :",
+    "options": [
+      "Une réponse instantanée, idle signifie préchargée",
+      "Le tap ne fait rien pour l'instant car l'island n'est pas hydratée ; elle devient interactive pendant une période idle ultérieure",
+      "Un rechargement complet de page",
+      "Le serveur rend une session de chat instantanément"
+    ],
+    "correctIndex": 1,
+    "explanation": "client:idle reporte délibérément l'hydratation pour les widgets non critiques, échangeant une interactivité immédiate contre un chargement initial plus léger.",
+    "docUrl": "https://docs.astro.build/en/reference/directives-reference/",
+    "topics": [
+      "client-directives",
+      "islands-and-hydration"
+    ]
+  },
+  {
+    "id": 490,
+    "type": "practical",
+    "question": "<Map client:only='vue' /> est utilisé pour une bibliothèque de cartographie uniquement navigateur dépendant de window. Le HTML initial contient :",
+    "options": [
+      "Des tuiles de carte entièrement rendues depuis le serveur",
+      "La carte plus les contrôles hydratés",
+      "Du contenu HTML statique de repli depuis le SSR Vue",
+      "Aucun HTML de carte, car client:only saute le rendu serveur et Vue le monte entièrement dans le navigateur"
+    ],
+    "correctIndex": 3,
+    "explanation": "client:only réserve le rendu au client, ce qui est exactement juste pour les widgets dépendant de window et faux pour le contenu critique pour le SEO.",
+    "docUrl": "https://docs.astro.build/en/reference/directives-reference/",
+    "topics": [
+      "client-directives",
+      "islands-and-hydration"
+    ]
+  },
+  {
+    "id": 491,
+    "type": "practical",
+    "question": "Une entrée de blog omet le champ requis du schéma title: z.string(). Construction du site :",
+    "options": [
+      "Remplace title par le nom de fichier par défaut",
+      "Omet silencieusement l'entrée sans erreur",
+      "Échoue à la validation du contenu, rapportant quelle entrée et quel champ sont invalides",
+      "Définit title à null et rend 'null'"
+    ],
+    "correctIndex": 2,
+    "explanation": "Les champs requis sans valeurs par défaut sont validés pour chaque entrée. Un title manquant est une erreur de schéma au moment du build nommant l'entrée.",
+    "docUrl": "https://docs.astro.build/en/guides/content-collections/",
+    "topics": [
+      "content-collections",
+      "typescript"
+    ]
+  },
+  {
+    "id": 492,
+    "type": "practical",
+    "question": "Le loader glob base './src/content/blog' charge '2024/hello.md' au premier niveau avec le motif '**/*.md'. Son id d'entrée généré est :",
+    "options": [
+      "'2024/hello', incluant le chemin de dossier imbriqué relatif à la base",
+      "'hello' uniquement, dossiers ignorés",
+      "'src/content/blog/2024/hello.md'",
+      "Un UUID aléatoire par build"
+    ],
+    "correctIndex": 0,
+    "explanation": "Les ids glob par défaut préservent le chemin relatif à la base du loader (moins l'extension), les fichiers imbriqués gardent donc leur préfixe de dossier.",
+    "docUrl": "https://docs.astro.build/en/guides/content-collections/",
+    "topics": [
+      "content-collections",
+      "project-structure"
+    ]
+  },
+  {
+    "id": 493,
+    "type": "practical",
+    "question": "Une entrée .mdx rendue avec <Content /> importe Signoff.astro et place <Signoff /> deux fois. La page rendue montre :",
+    "options": [
+      "Deux blocs Signoff rendus, car les utilisations de composants MDX se compilent normalement",
+      "Un bloc, les doublons sont dédupliqués",
+      "Le texte échappé <Signoff /> deux fois",
+      "Une erreur de build, .astro ne peut pas être utilisé en MDX"
+    ],
+    "correctIndex": 0,
+    "explanation": "MDX traite le contenu comme un arbre de composants, les composants Astro importés se rendent donc partout où ils sont placés dans l'entrée.",
+    "docUrl": "https://docs.astro.build/en/guides/markdown-content/",
+    "topics": [
+      "markdown-and-mdx",
+      "components",
+      "content-collections"
+    ]
+  },
+  {
+    "id": 494,
+    "type": "practical",
+    "question": "Frontmatter de build : const res = await fetch(cms); if (!res.ok) throw new Error('CMS failed'); puis utilise res.json(). Le CMS renvoie 500 pendant le déploiement. Résultat :",
+    "options": [
+      "Le build réussit avec un contenu vide",
+      "Les visiteurs voient une ancienne page en cache",
+      "Le build astro échoue avec 'CMS failed' et rien de nouveau n'est publié",
+      "Le navigateur réessaie le CMS par visiteur"
+    ],
+    "correctIndex": 2,
+    "explanation": "fetch se résout sur un HTTP 500, la vérification explicite ok lève donc. Une exception non interceptée avorte le build avant l'expédition d'une sortie cassée.",
+    "docUrl": "https://docs.astro.build/en/guides/data-fetching/",
+    "topics": [
+      "data-fetching",
+      "deployment"
+    ]
+  },
+  {
+    "id": 495,
+    "type": "practical",
+    "question": "Étant donné\n\n```\nconst theme = 'dark';\n```\n\net <script define:vars={{ theme }}>console.log(theme);</script>, la console du navigateur affiche :",
+    "options": [
+      "undefined, define:vars ne sert qu'aux styles",
+      "L'objet frontmatter entier",
+      "Une erreur de référence, theme n'existe que côté serveur",
+      "'dark', injectée comme variable par Astro dans le script"
+    ],
+    "correctIndex": 3,
+    "explanation": "define:vars sur les scripts émet des déclarations des valeurs sérialisées, theme vaut donc 'dark' dans le périmètre du script du navigateur.",
+    "docUrl": "https://docs.astro.build/en/basics/astro-syntax/",
+    "topics": [
+      "styling",
+      "components"
+    ]
+  },
+  {
+    "id": 496,
+    "type": "practical",
+    "question": "Étant donné <Picture src={hero} formats={['webp']} /> visité dans un navigateur sans prise en charge WebP, le navigateur affiche :",
+    "options": [
+      "Une icône d'image cassée",
+      "L'image de repli au format original depuis l'élément picture généré",
+      "Rien, les formats non pris en charge suppriment l'image",
+      "Une conversion AVIF faite à la volée"
+    ],
+    "correctIndex": 1,
+    "explanation": "Le picture généré garde l'image originale comme source de repli, les formats non pris en charge dégradent donc vers l'image de base plutôt que de casser.",
+    "docUrl": "https://docs.astro.build/en/guides/images/",
+    "topics": [
+      "images-and-assets"
+    ]
+  },
+  {
+    "id": 497,
+    "type": "practical",
+    "question": "Une island badge de panier (état 3) se trouve dans un en-tête transition:persist. L'utilisateur recharge la page en dur (F5). Le badge affiche maintenant :",
+    "options": [
+      "3, persisté aussi à travers les rechargements",
+      "Une erreur, persist interdit les rechargements",
+      "Rien jusqu'à la reconnexion WebSocket",
+      "La valeur initiale rendue côté serveur du nouveau document, car persist ne survit qu'aux navigations du routeur côté client"
+    ],
+    "correctIndex": 3,
+    "explanation": "transition:persist transporte le DOM à travers les navigations interceptées dans une session de document. Un vrai rechargement démarre un document frais et un état d'island frais.",
+    "docUrl": "https://docs.astro.build/en/guides/view-transitions/",
+    "topics": [
+      "view-transitions",
+      "islands-and-hydration"
+    ]
+  },
+  {
+    "id": 498,
+    "type": "practical",
+    "question": "Le fallback i18n mappe fr vers en, et /fr/pricing n'a pas de page française tandis que /pricing (anglais) existe. Visiter /fr/pricing :",
+    "options": [
+      "Renvoie 404 car la page française est manquante",
+      "Sert la page de tarification anglaise à l'URL /fr/pricing via le fallback",
+      "Redirige définitivement vers /pricing",
+      "Traduit automatiquement la page anglaise"
+    ],
+    "correctIndex": 1,
+    "explanation": "Le fallback sert le contenu de la locale de secours à la place, l'URL française rend donc la page anglaise au lieu d'un 404.",
+    "docUrl": "https://docs.astro.build/en/guides/internationalization/",
+    "topics": [
+      "i18n",
+      "routing"
+    ]
+  },
+  {
+    "id": 499,
+    "type": "practical",
+    "question": "Une zone de recherche a besoin de résultats GET mis en cache auxquels d'autres pages font des liens (URL de style /?q=astro), tandis qu'un formulaire de paiement mute des commandes. Choisir :",
+    "options": [
+      "Un endpoint pour les requêtes de recherche, une action serveur pour la mutation de commande",
+      "Des actions pour les deux, les liens ne peuvent pas pointer vers des actions",
+      "Des endpoints pour les deux, les actions ne peuvent pas valider",
+      "Ni l'un ni l'autre ; les deux doivent être des fetchs clients vers des API publiques"
+    ],
+    "correctIndex": 0,
+    "explanation": "Les lectures partageables et mises en cache appartiennent aux endpoints ou pages ; les soumissions modifiant l'état avec validation typée appartiennent aux actions.",
+    "docUrl": "https://docs.astro.build/en/guides/actions/",
+    "topics": [
+      "server-actions",
+      "endpoints"
+    ]
+  },
+  {
+    "id": 500,
+    "type": "practical",
+    "question": "La sortie du site est 'server' avec un adaptateur Node. La route /feed.xml.ts a prerender = true, tandis que /account a prerender = false. Au moment de l'exécution :",
+    "options": [
+      "Les deux se rendent par requête de façon identique",
+      "Aucun n'est servi sans navigateur",
+      "Le flux est servi depuis la sortie du moment du build tandis que /account se rend à la demande par requête",
+      "Le flux se rend par requête et /account est statique"
+    ],
+    "correctIndex": 2,
+    "explanation": "prerender est par route : le flux a été généré au build, et la page compte exécute le frontmatter fraîchement pour chaque requête authentifiée.",
+    "docUrl": "https://docs.astro.build/en/basics/astro-pages/",
+    "topics": [
+      "ssr-and-adapters",
+      "endpoints"
     ]
   }
 ];
