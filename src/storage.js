@@ -6,6 +6,7 @@ export const STORAGE_KEYS = {
   questionMode: 'astro-test-game-question-mode',
   questionTopics: 'astro-test-game-question-topics',
   gameMode: 'astro-test-game-game-mode',
+  timer: 'astro-test-game-timer',
 };
 
 export function readStoredValue(key) {
